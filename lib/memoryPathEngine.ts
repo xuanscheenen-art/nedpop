@@ -107,6 +107,9 @@ const badOutputPatterns = [
   /^(De|Het)\s+.+\s+is hier\.?$/i,
   /^Ik vraag naar\s+(de|het|een)?\s*.+\.?$/i,
   /\b(ik|jij|je|u|hij|zij|ze|wij|we|jullie)\s+\1\b/i,
+  // Catch-all templates that produced nonsense for most nouns
+  // ("Ik gebruik de wond in een gewone situatie.", "Ik leg de monteur duidelijk uit.").
+  /\bin een gewone situatie\.?$/i,
 ];
 
 const looksLikeAnalyticGloss = (value?: string) => {
@@ -833,16 +836,10 @@ function cleanPhraseChunks(word: WordItem, context: MemoryPathContext) {
   const fromPreferred = (preferredMemoryPhraseChunks[key] ?? [])
     .filter((chunk) => isPhraseChunkLine(chunk) && textContainsTargetUse(word, chunk))
     .map(localizedPhrase);
-  const fromContext = (context.phraseChunks ?? [])
-    .filter((chunk) => isPhraseChunkLine(chunk.dutch) && !looksLikePlaceholderChunk(chunk.dutch) && (
-      (Array.isArray(chunk.relatedWords) && chunk.relatedWords.map(normalizeWordText).includes(key)) ||
-      textContainsTargetUse(word, chunk.dutch)
-    ) && textContainsTargetUse(word, chunk.dutch))
-    .map((chunk) => ({
-      dutch: chunk.dutch,
-      meaningZh: chunk.meaning.zh,
-      meaningEn: chunk.meaning.en,
-    }));
+  // Memory paths must not depend on which daily pack the word is shown in:
+  // borrowing chunks from the active pack made the same word show different
+  // (and sometimes unrelated) chunks on different days. Only the word's own
+  // seeds and phrase chunks are used.
   const fromWord = (word.phraseChunks ?? [])
     .filter((chunk) =>
       chunk &&
@@ -868,7 +865,7 @@ function cleanPhraseChunks(word: WordItem, context: MemoryPathContext) {
       meaningEn: chunk.meaningEn,
     }));
 
-  const uniqueChunks = [...fromSeed, ...fromActionObject, ...fromPreferred, ...fromContext, ...fromWord, ...fromWholePhrase, ...fromExplicitComponents]
+  const uniqueChunks = [...fromSeed, ...fromActionObject, ...fromPreferred, ...fromWord, ...fromWholePhrase, ...fromExplicitComponents]
     .filter((chunk) => !isIncompletePhraseChunk(chunk.dutch))
     .filter((chunk, index, chunks) => chunks.findIndex((item) => normalizeWordText(item.dutch) === normalizeWordText(chunk.dutch)) === index);
   const chunksWithWordMeanings = uniqueChunks.map((chunk) => {
@@ -1613,10 +1610,15 @@ function broadTopicNounSentence(word: WordItem, tags: string) {
     if (/(afval|energie|water|stroom)$/.test(key)) {
       return { dutch: `Ik gebruik minder ${word.dutch}.`, meaningZh: `我少用${zh}。`, meaningEn: `I use less ${en}.`, trustedTargetUse: true };
     }
-    return { dutch: `${capitalizedDutch(articlePhrase)} verandert snel.`, meaningZh: `${zh}变化很快。`, meaningEn: `The ${en} changes quickly.`, trustedTargetUse: true };
+    if (/(weer|klimaat|temperatuur|maatschappij|samenleving|situatie|markt|prijs|prijzen|wereld)$/.test(key)) {
+      return { dutch: `${capitalizedDutch(articlePhrase)} verandert snel.`, meaningZh: `${zh}变化很快。`, meaningEn: `The ${en} changes quickly.`, trustedTargetUse: true };
+    }
+    return undefined;
   }
 
-  if (/(opinion|society|problem|complaint|safety)/.test(tags) || /(argument|reden|voordeel|nadeel|conclusie|oorzaak|gevolg|probleem|oplossing)$/.test(key)) {
+  // Only for things you can actually explain (a reason, a problem, a plan);
+  // a tag match alone produced "Ik leg de monteur/schimmel/toekomst duidelijk uit."
+  if (word.article && /(argument|reden|voordeel|nadeel|conclusie|oorzaak|gevolg|probleem|oplossing|regel|procedure|plan|keuze|mening|standpunt|situatie|klacht)$/.test(key)) {
     return { dutch: `Ik leg ${articlePhrase} duidelijk uit.`, meaningZh: `我清楚说明${zh}。`, meaningEn: `I explain the ${en} clearly.`, trustedTargetUse: true };
   }
 
@@ -2327,12 +2329,7 @@ function nounFallbackSentence(word: WordItem, tags: string) {
     return { dutch: `Ik loop langs ${articlePhrase}.`, meaningZh: `我从${zh}旁边经过。`, meaningEn: `I walk past the ${en}.`, trustedTargetUse: true };
   }
 
-  return {
-    dutch: `Ik gebruik ${articlePhrase} in een gewone situatie.`,
-    meaningZh: `我在普通情境里用到${zh}。`,
-    meaningEn: `I use the ${en} in an ordinary situation.`,
-    trustedTargetUse: true,
-  };
+  return undefined;
 }
 
 function outputFromSentenceLikePhrase(word: WordItem, context: MemoryPathContext) {
