@@ -1,5 +1,4 @@
 import { badGenericTargetTemplateIssue, isKnownBadLearnerLine } from "@/lib/exampleQualityRules";
-import { verbFormsForWord } from "@/lib/exampleTemplates";
 import type { WordItem } from "@/types/vocabulary";
 
 type WordSentenceSource = {
@@ -649,23 +648,9 @@ const themeLines: Record<string, (word: WordSentenceSource) => string[]> = {
   help: (word) => [`Kunt u mij helpen?`, `Ik heb hulp nodig.`, `Kunt u dat uitleggen?`],
 };
 
-// A theme line is only a usable example for this word when the word actually
-// appears in it. Without this check every insurance word got "Ik bel de
-// verzekering." and every health word got "Ik ben ziek." as its example.
-const lineMentionsWord = (word: WordSentenceSource, line: string) => {
-  const tokens = line.toLowerCase().match(/[a-zà-ÿ'’-]+/g) ?? [];
-  const head = word.dutch.trim().toLowerCase().split(/\s+/)[0] ?? "";
-  const forms = new Set<string>([head]);
-  const verbForms = verbFormsForWord(word.dutch);
-  if (verbForms) [verbForms.infinitive, verbForms.ik, verbForms.jij, verbForms.hij, verbForms.wij].forEach((form) => forms.add(form.toLowerCase()));
-  return tokens.some((token) =>
-    [...forms].some((form) => form.length >= 2 && (token === form || (form.length >= 4 && token.startsWith(form)))),
-  );
-};
-
 function linesFromTheme(word: WordSentenceSource) {
   const keys = [word.theme, ...(word.scenarioTags ?? [])].filter(Boolean) as string[];
-  return keys.flatMap((key) => themeLines[key]?.(word) ?? []).filter((line) => lineMentionsWord(word, line));
+  return keys.flatMap((key) => themeLines[key]?.(word) ?? []);
 }
 
 function lineFromPhrase(phrase: string) {
