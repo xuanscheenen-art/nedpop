@@ -952,11 +952,6 @@
   },
   "bubbles": [
    {
-    "nl": "is",
-    "relation": "同一动词",
-    "why": "hij/zij/het 用 is"
-   },
-   {
     "nl": "ik",
     "relation": "固定搭配",
     "why": "ik ben 总是一起出现"
@@ -2842,11 +2837,6 @@
   },
   "bubbles": [
    {
-    "nl": "ben",
-    "relation": "同一动词",
-    "why": "ik ben / hij is"
-   },
-   {
     "nl": "dit",
     "relation": "常用搭配",
     "why": "Dit is... 这是……"
@@ -3048,11 +3038,6 @@
   },
   "bubbles": [
    {
-    "nl": "hebben",
-    "relation": "同一动词",
-    "why": "原形 hebben"
-   },
-   {
     "nl": "geen",
     "relation": "常用搭配",
     "why": "Ik heb geen... 我没有……"
@@ -3089,11 +3074,6 @@
    "zh": "我们有一个孩子。"
   },
   "bubbles": [
-   {
-    "nl": "heb",
-    "relation": "同一动词",
-    "why": "ik heb"
-   },
    {
     "nl": "geen",
     "relation": "常用搭配",
@@ -3588,11 +3568,6 @@
   },
   "bubbles": [
    {
-    "nl": "kan",
-    "relation": "同一动词",
-    "why": "ik kan / u kunt"
-   },
-   {
     "nl": "helpen",
     "relation": "常用搭配",
     "why": "Kunt u mij helpen?"
@@ -3921,11 +3896,6 @@
   },
   "bubbles": [
    {
-    "nl": "komen",
-    "relation": "动词原形",
-    "why": "komen"
-   },
-   {
     "nl": "uit",
     "relation": "搭配词",
     "why": "uit 从……"
@@ -3969,11 +3939,6 @@
    "zh": "我住在代尔夫特。"
   },
   "bubbles": [
-   {
-    "nl": "wonen",
-    "relation": "动词原形",
-    "why": "wonen"
-   },
    {
     "nl": "kom uit",
     "relation": "同类",
@@ -5185,14 +5150,9 @@
   },
   "bubbles": [
    {
-    "nl": "ga",
-    "relation": "动词形式",
-    "why": "ik ga"
-   },
-   {
     "nl": "ga weg",
-    "relation": "同一动词",
-    "why": "ga weg 走开"
+    "relation": "同动词短语",
+    "why": "都用 gaan：ga naar 去某处，ga weg 走开"
    }
   ]
  },
@@ -5310,11 +5270,6 @@
    "zh": "我明天能来。"
   },
   "bubbles": [
-   {
-    "nl": "kunt u",
-    "relation": "同一动词",
-    "why": "Kunt u...? 您能……吗"
-   },
    {
     "nl": "wil",
     "relation": "同类",
@@ -5817,11 +5772,6 @@
    "zh": "明天见。"
   },
   "bubbles": [
-   {
-    "nl": "zien",
-    "relation": "动词原形",
-    "why": "zien"
-   },
    {
     "nl": "tot ziens",
     "relation": "词族",
@@ -6780,11 +6730,6 @@
     "nl": "geen probleem",
     "relation": "近义",
     "why": "geen probleem 没问题"
-   },
-   {
-    "nl": "maken",
-    "relation": "动词原形",
-    "why": "maken 做"
    }
   ]
  },
@@ -6975,11 +6920,6 @@
     "nl": "ga weg",
     "relation": "反义",
     "why": "kom hier 过来，ga weg 走开"
-   },
-   {
-    "nl": "komen",
-    "relation": "动词原形",
-    "why": "komen 来"
    }
   ]
  },
@@ -7014,11 +6954,6 @@
     "nl": "kom hier",
     "relation": "反义",
     "why": "ga weg 走开，kom hier 过来"
-   },
-   {
-    "nl": "ga",
-    "relation": "动词形式",
-    "why": "ik ga"
    }
   ]
  },
@@ -7089,11 +7024,6 @@
   },
   "bubbles": [
    {
-    "nl": "kijken",
-    "relation": "动词原形",
-    "why": "kijken 看"
-   },
-   {
     "nl": "kom hier",
     "relation": "同结构",
     "why": "动词 + hier"
@@ -7126,13 +7056,7 @@
    "nl": "Zeg maar, wat wilt u?",
    "zh": "您说，想要什么？"
   },
-  "bubbles": [
-   {
-    "nl": "zeggen",
-    "relation": "动词原形",
-    "why": "zeggen 说"
-   }
-  ]
+  "bubbles": []
  },
  {
   "id": "public-a0-a0-survival-basic-actions-extra-2-geven",
