@@ -1116,7 +1116,7 @@ function WordLinkContent() {
   };
   // 有手写定稿的词：记忆路径、能说的一句、联想泡泡都只读定稿（只在中文界面）。
   const curatedCard = language === "zh" ? curatedWordCardFor(selected.id) : undefined;
-  const isNumberMemoryPath = !curatedCard && memoryPath.wordType === "number";
+  const isNumberMemoryPath = memoryPath.wordType === "number";
   const memoryStepLabels = stepLabelsForStrategy(memoryPath.strategy, language);
   const visibleMemoryPhraseChunks = memoryPath.phraseChunks.filter((chunk) => isDisplayPhraseChunk(chunk.dutch));
   const visibleMemoryOutputSentences = memoryPath.outputSentences.filter((sentence) =>
@@ -1134,7 +1134,7 @@ function WordLinkContent() {
   const visiblePhraseChunkDetails = (selectedBubble?.phraseChunkDetails ?? []).filter((chunk) =>
     isDisplayPhraseChunk(chunk.dutch)
   );
-  const memoryExplanation = curatedCard ? "" : language === "zh" ? memoryPath.explanationZh : memoryPath.explanationEn;
+  const memoryExplanation = curatedCard ? curatedCard.memoryPath.explanation : language === "zh" ? memoryPath.explanationZh : memoryPath.explanationEn;
   const firstPhraseChunk = visibleMemoryPhraseChunks[0];
   const fallbackOutputSentence = visibleExampleSentences[0]
     ? {
@@ -1144,7 +1144,7 @@ function WordLinkContent() {
       }
     : undefined;
   const firstOutputSentence = curatedCard
-    ? { dutch: curatedCard.sayIt.nl, meaningZh: curatedCard.sayIt.zh, meaningEn: curatedCard.sayIt.zh }
+    ? (curatedCard.sayIt ? { dutch: curatedCard.sayIt.nl, meaningZh: curatedCard.sayIt.zh, meaningEn: curatedCard.sayIt.zh } : undefined)
     : visibleMemoryOutputSentences[0] ?? fallbackOutputSentence;
   const todayPhraseChunkTexts = (visiblePhraseChunkDetails.length
     ? visiblePhraseChunkDetails.map((chunk) => chunk.dutch)
@@ -1561,7 +1561,7 @@ function WordLinkContent() {
                     </h3>
                   </div>
                   <div className="min-w-20 shrink-0 whitespace-nowrap rounded-2xl bg-white px-4 py-3 text-center text-sm font-black leading-6 text-ocean shadow-sm">
-                    {curatedCard ? curatedCard.memoryPath.strategyZh : language === "zh" ? memoryPath.titleZh : memoryPath.titleEn}
+                    {curatedCard ? curatedCard.memoryPath.title : language === "zh" ? memoryPath.titleZh : memoryPath.titleEn}
                   </div>
                 </div>
 

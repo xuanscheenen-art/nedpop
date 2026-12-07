@@ -3,24 +3,20 @@ import type { WordItem } from "@/types/vocabulary";
 import type { WordAssociation } from "@/lib/wordAssociations";
 import type { MemoryRelationType } from "@/lib/relationEngine";
 
-// 手写定稿词卡（记忆路径 + 能说的一句 + 联想泡泡）。
-// 单词页对有定稿的词只读这里的内容，不再现场生成；界面不变，只换数据来源。
-// 定稿目前只有中文说明，所以只在中文界面使用。
+// 定稿词卡：记忆路径、我能说的一句、联想泡泡存成固定数据，页面只读这里，不再现场生成。
+// A0 的底稿是原来页面上显示的内容（2026-12-07 抓取），之后只在这个底稿上做有记录的修改。
+// 界面不变，只换数据来源。内容是中文说明，所以只在中文界面使用。
 
 export type CuratedWordCard = {
   id: string;
   nl: string;
-  article: string;
-  zh: string;
-  en: string;
-  level: string;
   memoryPath: {
-    strategy: string;
-    strategyZh: string;
+    title: string;
+    explanation: string;
     steps: { label: string; text: string }[];
   };
-  sayIt: { nl: string; zh: string };
-  bubbles: { nl: string; relation: string; why: string }[];
+  sayIt: { nl: string; zh: string } | null;
+  bubbles: { nl: string; label: string; why: string; meaning?: string }[];
 };
 
 const cards = new Map<string, CuratedWordCard>();
@@ -30,17 +26,23 @@ export function curatedWordCardFor(wordId: string | undefined) {
   return wordId ? cards.get(wordId) : undefined;
 }
 
-// 只用来选泡泡颜色，标签文字直接用定稿里写的关系名。
-function bubbleToneType(relation: string): MemoryRelationType {
-  if (/反义|反向/.test(relation)) return "opposite";
-  if (/近义/.test(relation)) return "synonym";
-  if (/易混/.test(relation)) return "confusion-pair";
-  if (/构词|词族|词根|拆词|复合|部件/.test(relation)) return "word-family";
-  if (/动词|比较级|原级/.test(relation)) return "verb-form";
-  if (/同类|下位|上位|同规则|同结构|问句/.test(relation)) return "category-member";
-  if (/动作|对象|搭配|工具|放/.test(relation)) return "action-object";
-  return "scenario-word";
-}
+// 泡泡颜色沿用原来的关系类型。
+const toneByLabel: Record<string, MemoryRelationType> = {
+  "系列关系": "semantic-series",
+  "同词族": "word-family",
+  "词里小块": "compound-part",
+  "反义/对比": "opposite",
+  "反义词": "opposite",
+  "短语组成": "part-related",
+  "短语小块": "part-related",
+  "代词家族": "pronoun-family",
+  "同义词": "synonym",
+  "同组拼词": "compound-family",
+  "易混词": "confusion-pair",
+  "词族联想": "verb-noun-pair",
+  "比较级 / 最高级": "comparative-superlative",
+  "时间对照": "time-contrast",
+};
 
 const stripArticle = (value: string) => value.trim().toLowerCase().replace(/^(de|het)\s+/, "");
 
@@ -51,10 +53,10 @@ export function curatedBubbleLinks(card: CuratedWordCard, allWords: WordItem[]):
     return {
       dutch: bubble.nl,
       wordId: target?.id,
-      meaning: target?.meaning,
+      meaning: bubble.meaning ? { zh: bubble.meaning, en: bubble.meaning } : undefined,
       targetExistsInVocabulary: Boolean(target),
-      type: bubbleToneType(bubble.relation),
-      kind: { zh: bubble.relation, en: bubble.relation },
+      type: toneByLabel[bubble.label] ?? "scenario-word",
+      kind: { zh: bubble.label, en: bubble.label },
       reason: { zh: bubble.why, en: bubble.why },
     };
   });
