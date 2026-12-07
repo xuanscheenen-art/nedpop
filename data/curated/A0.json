@@ -849,7 +849,11 @@
    "steps": [
     {
      "label": "句中作用",
-     "text": "u 是礼貌的“您”，对陌生人、医生、店员用。"
+     "text": "u 是礼貌的“您”，对陌生人、医生、店员用。“您”做宾语也还是 u：Ik help u。"
+    },
+    {
+     "label": "别混淆",
+     "text": "“您的”是 uw，不是 u：uw naam = 您的名字。"
     },
     {
      "label": "使用提醒",
@@ -896,11 +900,15 @@
    "steps": [
     {
      "label": "句中规则",
-     "text": "“叫（名字）”。专门用来说名字。"
+     "text": "“叫（名字）”，专门用来说名字：Ik heet Lin。"
+    },
+    {
+     "label": "变位",
+     "text": "ik heet、jij heet（已有 t 不再加）、hij heet、wij heten。"
     },
     {
      "label": "使用提醒",
-     "text": "Ik heet Lin. 问别人：Hoe heet jij? / Hoe heet u?"
+     "text": "问别人：Hoe heet jij? / Hoe heet u?"
     }
    ]
   },
@@ -938,11 +946,15 @@
    "steps": [
     {
      "label": "回到原形",
-     "text": "ben 是 zijn（是）的变位。"
+     "text": "ben 是 zijn 的 ik 形式：ik ben、jij bent、hij is、wij zijn。"
     },
     {
-     "label": "变位规则",
-     "text": "zijn 不规则：ik ben、jij bent、hij is、wij zijn。"
+     "label": "zijn 看位置",
+     "text": "跟在主语后是“是/在”；放在名词前是“他的”；er zijn 是“有”。"
+    },
+    {
+     "label": "三种用法",
+     "text": "Wij zijn thuis = 我们在家；zijn fiets = 他的自行车；Er zijn twee ramen = 有两扇窗。"
     }
    ]
   },
@@ -1144,11 +1156,15 @@
    "steps": [
     {
      "label": "句中作用",
-     "text": "“从……出来/来自”。自我介绍里和 komen 连用。"
+     "text": "核心是“从里面出来”，“来自”只是其中一种：Ik kom uit China。"
+    },
+    {
+     "label": "看后面接什么",
+     "text": "uit + 国家 = 来自；uit de trein / Ik stap hier uit = 下车；uit + 包、房子 = 拿出、出去。"
     },
     {
      "label": "使用提醒",
-     "text": "Ik kom uit China. 不用 van。"
+     "text": "说来自哪里用 uit，不用 van。"
     }
    ]
   },
@@ -1190,8 +1206,8 @@
      "text": "“在……里面”，和英文 in 一样。"
     },
     {
-     "label": "使用提醒",
-     "text": "住在城市、国家都用 in：in Amsterdam、in Nederland。"
+     "label": "看后面接什么",
+     "text": "in + 城市/国家：in Amsterdam；in + 容器：in mijn tas；in + 月份/季节：in januari、in de zomer。"
     }
    ]
   },
@@ -2823,11 +2839,15 @@
    "steps": [
     {
      "label": "回到原形",
-     "text": "is 是 zijn（是）的变位，和英文 is 一样。"
+     "text": "is 是 zijn 的 hij/zij/het 形式：ik ben、jij bent、hij is，和英文 is 一样。"
     },
     {
-     "label": "变位规则",
-     "text": "ik ben、jij bent、hij/zij/het is。"
+     "label": "zijn 看位置",
+     "text": "跟在主语后是“是/在”；放在名词前是“他的”；er zijn 是“有”。"
+    },
+    {
+     "label": "三种用法",
+     "text": "Hij is thuis = 他在家；zijn fiets = 他的自行车；Er is een probleem = 有个问题。"
     }
    ]
   },
@@ -2860,7 +2880,11 @@
    "steps": [
     {
      "label": "几个意思",
-     "text": "① het 词的冠词（het boek）② “它”（Het is koud）。"
+     "text": "① het 词的冠词：het boek ② 动词后指“它/这件事”：Ik begrijp het niet ③ 开头说天气和情况：Het is koud。"
+    },
+    {
+     "label": "怎么分",
+     "text": "名词前是冠词；动词后是“这件事”；Het is... 开头是在说天气、时间、状态。"
     },
     {
      "label": "别混淆",
@@ -3024,11 +3048,15 @@
    "steps": [
     {
      "label": "回到原形",
-     "text": "heb 是 hebben（有）的变位：ik heb。"
+     "text": "heb 是 hebben（有）的 ik 形式。"
     },
     {
      "label": "变位规则",
-     "text": "hebben 不规则：ik heb、jij hebt、hij heeft。"
+     "text": "hebben 不规则：ik heb、jij hebt、hij heeft、wij hebben。"
+    },
+    {
+     "label": "常用搭配",
+     "text": "tijd hebben = 有时间；een vraag hebben = 有个问题；een afspraak hebben = 有预约。"
     }
    ]
   },
@@ -3066,6 +3094,10 @@
     {
      "label": "差异提醒",
      "text": "不规则：ik heb、hij heeft。年龄不用 hebben，用 zijn：Ik ben twintig。"
+    },
+    {
+     "label": "常用搭配",
+     "text": "tijd hebben = 有时间；honger hebben = 饿了。"
     }
    ]
   },
@@ -5298,7 +5330,7 @@
     },
     {
      "label": "差异提醒",
-     "text": "ik maak；“做饭”是 eten maken，“做作业”是 huiswerk maken。"
+     "text": "ik maak；最常用的是 een afspraak maken（约时间/预约），还有 eten maken、huiswerk maken。"
     }
    ]
   },
@@ -5888,7 +5920,7 @@
     },
     {
      "label": "差异提醒",
-     "text": "mijn vriend 也可能是“我男朋友”，看语境。"
+     "text": "mijn vriend 常被听成“我男朋友”；说普通朋友用 een vriend van mij。"
     }
    ]
   },
@@ -5932,7 +5964,11 @@
     },
     {
      "label": "词形怎么长出来",
-     "text": "vriend + -in = 女性朋友，-in 是表示女性的后缀。mijn vriendin 也可能是“我女朋友”。"
+     "text": "vriend + -in = 女性朋友，-in 是表示女性的后缀。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "mijn vriendin 常指“我女朋友”；普通女性朋友说 een vriendin van mij。"
     }
    ]
   },
