@@ -1,0 +1,7586 @@
+[
+ {
+  "id": "word-hallo",
+  "nl": "hallo",
+  "article": "",
+  "zh": "你好",
+  "en": "hello",
+  "level": "A0",
+  "days": [
+   "A0 第1天",
+   "A1 第13天"
+  ],
+  "memoryPath": {
+   "strategy": "english-bridge",
+   "strategyZh": "英文桥梁",
+   "steps": [
+    {
+     "label": "英文桥梁",
+     "text": "hallo ≈ hello，e 换成 a。"
+    },
+    {
+     "label": "差异提醒",
+     "text": "见面才说；分开说 dag 或 tot ziens。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Hallo, ik ben Lin.",
+   "zh": "你好，我是 Lin。"
+  },
+  "bubbles": [
+   {
+    "nl": "dag",
+    "relation": "近义",
+    "why": "dag 也能打招呼，而且还能用来道别"
+   },
+   {
+    "nl": "goedemorgen",
+    "relation": "同类",
+    "why": "按时间打招呼：早上用 goedemorgen"
+   },
+   {
+    "nl": "tot ziens",
+    "relation": "反向场合",
+    "why": "见面说 hallo，分开说 tot ziens"
+   }
+  ]
+ },
+ {
+  "id": "word-dag",
+  "nl": "dag",
+  "article": "",
+  "zh": "你好/再见/天",
+  "en": "hello/bye/day",
+  "level": "A0",
+  "days": [],
+  "memoryPath": {
+   "strategy": "multi-meaning",
+   "strategyZh": "多义词",
+   "steps": [
+    {
+     "label": "几个意思",
+     "text": "① 一天/白天 ② 单独说 Dag! = 你好或再见。"
+    },
+    {
+     "label": "怎么分",
+     "text": "前面有冠词是“天”：de dag、elke dag；单独喊是打招呼。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Dag, tot morgen!",
+   "zh": "再见，明天见！"
+  },
+  "bubbles": [
+   {
+    "nl": "hallo",
+    "relation": "近义",
+    "why": "都能打招呼；dag 还能道别"
+   },
+   {
+    "nl": "morgen",
+    "relation": "同类",
+    "why": "dag、morgen、avond 都是一天里的时间"
+   },
+   {
+    "nl": "goedemiddag",
+    "relation": "拆词部件",
+    "why": "goedemiddag 里有“一天的中间”这层意思"
+   }
+  ]
+ },
+ {
+  "id": "word-ja",
+  "nl": "ja",
+  "article": "",
+  "zh": "是/对",
+  "en": "yes",
+  "level": "A0",
+  "days": [
+   "A0 第8天",
+   "A1 第14天"
+  ],
+  "memoryPath": {
+   "strategy": "fixed-expression",
+   "strategyZh": "固定表达",
+   "steps": [
+    {
+     "label": "表达功能",
+     "text": "回答“是/对/好”。"
+    },
+    {
+     "label": "记忆重点",
+     "text": "读作“呀”，和德语 ja 一样。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ja, dat klopt.",
+   "zh": "对，没错。"
+  },
+  "bubbles": [
+   {
+    "nl": "nee",
+    "relation": "反义",
+    "why": "ja 是是，nee 是不"
+   },
+   {
+    "nl": "ja hoor",
+    "relation": "常用搭配",
+    "why": "加 hoor 更口语：当然好呀"
+   }
+  ]
+ },
+ {
+  "id": "word-nee",
+  "nl": "nee",
+  "article": "",
+  "zh": "不/不是",
+  "en": "no",
+  "level": "A0",
+  "days": [
+   "A0 第8天",
+   "A1 第14天"
+  ],
+  "memoryPath": {
+   "strategy": "fixed-expression",
+   "strategyZh": "固定表达",
+   "steps": [
+    {
+     "label": "表达功能",
+     "text": "回答“不/不是”。"
+    },
+    {
+     "label": "记忆重点",
+     "text": "发音像英文 nay，开头 n 和 no 一样。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Nee, dank je.",
+   "zh": "不用了，谢谢。"
+  },
+  "bubbles": [
+   {
+    "nl": "ja",
+    "relation": "反义",
+    "why": "nee 和 ja 一对"
+   },
+   {
+    "nl": "niet",
+    "relation": "易混词",
+    "why": "nee 单独回答；niet 放在句子里否定动作"
+   },
+   {
+    "nl": "nee hoor",
+    "relation": "常用搭配",
+    "why": "nee hoor：不用不用／没有啦"
+   }
+  ]
+ },
+ {
+  "id": "word-ik",
+  "nl": "ik",
+  "article": "",
+  "zh": "我",
+  "en": "I",
+  "level": "A0",
+  "days": [
+   "A0 第2天",
+   "A1 第1天",
+   "B1 第1天"
+  ],
+  "memoryPath": {
+   "strategy": "function-word",
+   "strategyZh": "功能词",
+   "steps": [
+    {
+     "label": "句中作用",
+     "text": "“我”，放在句首说自己。和英文 I 一样永远指说话的人。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "ik 后面的动词用词干：ik woon、ik heet、ik ben。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik woon in Utrecht.",
+   "zh": "我住在乌得勒支。"
+  },
+  "bubbles": [
+   {
+    "nl": "mijn",
+    "relation": "词族",
+    "why": "ik 是“我”，mijn 是“我的”"
+   },
+   {
+    "nl": "jij",
+    "relation": "同类",
+    "why": "ik 我、jij 你、u 您"
+   },
+   {
+    "nl": "ik ook",
+    "relation": "常用搭配",
+    "why": "ik ook：我也是"
+   }
+  ]
+ },
+ {
+  "id": "word-jij",
+  "nl": "jij",
+  "article": "",
+  "zh": "你",
+  "en": "you",
+  "level": "A0",
+  "days": [
+   "A0 第2天",
+   "A1 第1天",
+   "B1 第1天"
+  ],
+  "memoryPath": {
+   "strategy": "function-word",
+   "strategyZh": "功能词",
+   "steps": [
+    {
+     "label": "句中作用",
+     "text": "“你”，对熟人、同学、小孩说。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "问句里动词放前面时去掉 -t：Woon jij hier?（不是 woont jij）"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Waar woon jij?",
+   "zh": "你住在哪里？"
+  },
+  "bubbles": [
+   {
+    "nl": "u",
+    "relation": "易混词",
+    "why": "jij 对熟人；u 是礼貌的“您”"
+   },
+   {
+    "nl": "jouw",
+    "relation": "词族",
+    "why": "jij 是“你”，jouw 是“你的”"
+   },
+   {
+    "nl": "ik",
+    "relation": "同类",
+    "why": "ik 我、jij 你"
+   }
+  ]
+ },
+ {
+  "id": "word-naam",
+  "nl": "naam",
+  "article": "de",
+  "zh": "名字",
+  "en": "name",
+  "level": "A0",
+  "days": [
+   "A0 第2天",
+   "A0 第18天",
+   "A1 第1天",
+   "B1 第1天"
+  ],
+  "memoryPath": {
+   "strategy": "english-bridge",
+   "strategyZh": "英文桥梁",
+   "steps": [
+    {
+     "label": "英文桥梁",
+     "text": "naam ≈ name，意思完全一样。"
+    },
+    {
+     "label": "差异提醒",
+     "text": "写成两个 a，读长音“纳姆”。冠词是 de naam。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Mijn naam is Lin.",
+   "zh": "我的名字是 Lin。"
+  },
+  "bubbles": [
+   {
+    "nl": "voornaam",
+    "relation": "复合词",
+    "why": "voor + naam = 名（不含姓）"
+   },
+   {
+    "nl": "naamkaartje",
+    "relation": "复合词",
+    "why": "naam + kaartje = 名牌"
+   },
+   {
+    "nl": "heten",
+    "relation": "近义表达",
+    "why": "Ik heet Lin = Mijn naam is Lin"
+   }
+  ]
+ },
+ {
+  "id": "word-wonen",
+  "nl": "wonen",
+  "article": "",
+  "zh": "居住",
+  "en": "live",
+  "level": "A0",
+  "days": [
+   "A0 第8天",
+   "A1 第10天",
+   "A2 第22天"
+  ],
+  "memoryPath": {
+   "strategy": "verb-sentence",
+   "strategyZh": "动词句中规则",
+   "steps": [
+    {
+     "label": "句中规则",
+     "text": "“住、居住”。说自己住哪儿时用。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "几乎总是接 in + 地方：ik woon in Den Haag。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik woon in Rotterdam.",
+   "zh": "我住在鹿特丹。"
+  },
+  "bubbles": [
+   {
+    "nl": "woon in",
+    "relation": "常用搭配",
+    "why": "woon in + 城市 = 住在……"
+   },
+   {
+    "nl": "stad",
+    "relation": "常见对象",
+    "why": "住在哪个 stad（城市）"
+   },
+   {
+    "nl": "komen",
+    "relation": "同类问句",
+    "why": "Waar woon je? / Waar kom je vandaan? 自我介绍两大问"
+   }
+  ]
+ },
+ {
+  "id": "word-komen",
+  "nl": "komen",
+  "article": "",
+  "zh": "来/来自",
+  "en": "come",
+  "level": "A0",
+  "days": [
+   "A0 第2天",
+   "A0 第18天",
+   "A1 第2天",
+   "B1 第1天"
+  ],
+  "memoryPath": {
+   "strategy": "english-bridge",
+   "strategyZh": "英文桥梁",
+   "steps": [
+    {
+     "label": "英文桥梁",
+     "text": "komen ≈ come，c 换成 k。"
+    },
+    {
+     "label": "差异提醒",
+     "text": "“我来”是 ik kom，不是 ik komen。说来自哪里用 komen uit。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik kom uit China.",
+   "zh": "我来自中国。"
+  },
+  "bubbles": [
+   {
+    "nl": "kom uit",
+    "relation": "常用搭配",
+    "why": "kom uit + 国家 = 来自……"
+   },
+   {
+    "nl": "gaan",
+    "relation": "反义",
+    "why": "komen 来，gaan 去"
+   },
+   {
+    "nl": "kom hier",
+    "relation": "常用搭配",
+    "why": "Kom hier! 过来！"
+   }
+  ]
+ },
+ {
+  "id": "word-goed",
+  "nl": "goed",
+  "article": "",
+  "zh": "好",
+  "en": "good",
+  "level": "A0",
+  "days": [
+   "A0 第1天",
+   "A1 第14天"
+  ],
+  "memoryPath": {
+   "strategy": "english-bridge",
+   "strategyZh": "英文桥梁",
+   "steps": [
+    {
+     "label": "英文桥梁",
+     "text": "goed ≈ good，oe 读“乌”。"
+    },
+    {
+     "label": "差异提醒",
+     "text": "回答 Hoe gaat het? 用 Goed!；放在名词前常变 goede。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Het gaat goed.",
+   "zh": "我很好。"
+  },
+  "bubbles": [
+   {
+    "nl": "goedemorgen",
+    "relation": "复合词",
+    "why": "goede + morgen = 早上好"
+   },
+   {
+    "nl": "prima",
+    "relation": "近义",
+    "why": "prima 也是“很好、可以”"
+   },
+   {
+    "nl": "fout",
+    "relation": "反义",
+    "why": "goed 对，fout 错"
+   }
+  ]
+ },
+ {
+  "id": "word-goedemorgen",
+  "nl": "goedemorgen",
+  "article": "",
+  "zh": "早上好",
+  "en": "good morning",
+  "level": "A0",
+  "days": [
+   "A0 第1天",
+   "A1 第15天"
+  ],
+  "memoryPath": {
+   "strategy": "word-breakdown",
+   "strategyZh": "拆词",
+   "steps": [
+    {
+     "label": "拆开看",
+     "text": "goede（好的）+ morgen（早上）"
+    },
+    {
+     "label": "意思怎么合起来",
+     "text": "“好的早上”= 早上好，和 good morning 一样的构造。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Goedemorgen, meneer!",
+   "zh": "先生，早上好！"
+  },
+  "bubbles": [
+   {
+    "nl": "goed",
+    "relation": "拆词部件",
+    "why": "goed 好"
+   },
+   {
+    "nl": "goedemiddag",
+    "relation": "同类",
+    "why": "按时间打招呼：下午"
+   },
+   {
+    "nl": "goedenavond",
+    "relation": "同类",
+    "why": "按时间打招呼：晚上"
+   }
+  ]
+ },
+ {
+  "id": "word-goedemiddag",
+  "nl": "goedemiddag",
+  "article": "",
+  "zh": "下午好",
+  "en": "good afternoon",
+  "level": "A0",
+  "days": [
+   "A0 第1天",
+   "A0 第17天",
+   "A1 第15天"
+  ],
+  "memoryPath": {
+   "strategy": "word-breakdown",
+   "strategyZh": "拆词",
+   "steps": [
+    {
+     "label": "拆开看",
+     "text": "goede（好的）+ middag（中午/下午）"
+    },
+    {
+     "label": "意思怎么合起来",
+     "text": "middag 原意是“一天的中间”，所以是下午好，大约 12 点到 6 点。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Goedemiddag, kan ik u helpen?",
+   "zh": "下午好，有什么可以帮您？"
+  },
+  "bubbles": [
+   {
+    "nl": "goedemorgen",
+    "relation": "同类",
+    "why": "早上好"
+   },
+   {
+    "nl": "goedenavond",
+    "relation": "同类",
+    "why": "晚上好"
+   },
+   {
+    "nl": "dag",
+    "relation": "拆词线索",
+    "why": "mid-dag：一天的中间"
+   }
+  ]
+ },
+ {
+  "id": "word-goedenavond",
+  "nl": "goedenavond",
+  "article": "",
+  "zh": "晚上好",
+  "en": "good evening",
+  "level": "A0",
+  "days": [
+   "A0 第1天",
+   "A0 第17天",
+   "A1 第15天"
+  ],
+  "memoryPath": {
+   "strategy": "word-breakdown",
+   "strategyZh": "拆词",
+   "steps": [
+    {
+     "label": "拆开看",
+     "text": "goeden（好的）+ avond（晚上）"
+    },
+    {
+     "label": "意思怎么合起来",
+     "text": "好的晚上 = 晚上好。注意中间多一个 n：goeden-avond。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Goedenavond, welkom!",
+   "zh": "晚上好，欢迎！"
+  },
+  "bubbles": [
+   {
+    "nl": "goedemorgen",
+    "relation": "同类",
+    "why": "早上好"
+   },
+   {
+    "nl": "goedemiddag",
+    "relation": "同类",
+    "why": "下午好"
+   },
+   {
+    "nl": "tot morgen",
+    "relation": "场合",
+    "why": "晚上道别常说 tot morgen"
+   }
+  ]
+ },
+ {
+  "id": "word-tot-ziens",
+  "nl": "tot ziens",
+  "article": "",
+  "zh": "再见",
+  "en": "see you",
+  "level": "A0",
+  "days": [
+   "A0 第1天",
+   "A0 第17天",
+   "A1 第16天"
+  ],
+  "memoryPath": {
+   "strategy": "fixed-expression",
+   "strategyZh": "固定表达",
+   "steps": [
+    {
+     "label": "表达功能",
+     "text": "正式一点的“再见”，在店里、诊所离开时说。"
+    },
+    {
+     "label": "记忆重点",
+     "text": "tot = 直到，ziens 来自 zien（见）：直到再见面。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Dank u, tot ziens!",
+   "zh": "谢谢您，再见！"
+  },
+  "bubbles": [
+   {
+    "nl": "zien",
+    "relation": "词族",
+    "why": "ziens 来自 zien（看见）"
+   },
+   {
+    "nl": "tot morgen",
+    "relation": "同类",
+    "why": "tot + 时间：明天见"
+   },
+   {
+    "nl": "tot straks",
+    "relation": "同类",
+    "why": "tot + 时间：一会儿见"
+   }
+  ]
+ },
+ {
+  "id": "word-dank-je",
+  "nl": "dank je",
+  "article": "",
+  "zh": "谢谢",
+  "en": "thank you",
+  "level": "A0",
+  "days": [
+   "A0 第1天",
+   "A1 第16天"
+  ],
+  "memoryPath": {
+   "strategy": "fixed-expression",
+   "strategyZh": "固定表达",
+   "steps": [
+    {
+     "label": "表达功能",
+     "text": "对熟人说“谢谢”。"
+    },
+    {
+     "label": "记忆重点",
+     "text": "dank ≈ thank，je = 你：thank you 一一对应。对陌生人说 dank u。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Dank je wel!",
+   "zh": "非常感谢！"
+  },
+  "bubbles": [
+   {
+    "nl": "bedankt",
+    "relation": "近义",
+    "why": "bedankt 也是谢谢，不分正式不正式"
+   },
+   {
+    "nl": "alsjeblieft",
+    "relation": "回应",
+    "why": "别人说 dank je，你可以回 alsjeblieft／graag gedaan"
+   },
+   {
+    "nl": "jij",
+    "relation": "词族",
+    "why": "je 就是 jij 的弱读形式"
+   }
+  ]
+ },
+ {
+  "id": "word-bedankt",
+  "nl": "bedankt",
+  "article": "",
+  "zh": "谢谢",
+  "en": "thanks",
+  "level": "A0",
+  "days": [
+   "A0 第1天",
+   "A1 第16天"
+  ],
+  "memoryPath": {
+   "strategy": "word-formation",
+   "strategyZh": "构词",
+   "steps": [
+    {
+     "label": "基础词",
+     "text": "dank（感谢）"
+    },
+    {
+     "label": "词形怎么长出来",
+     "text": "be + dank + t，“被感谢了”= 谢谢。对谁都能说。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Bedankt voor je hulp!",
+   "zh": "谢谢你的帮助！"
+  },
+  "bubbles": [
+   {
+    "nl": "dank je",
+    "relation": "近义",
+    "why": "同样是谢谢"
+   },
+   {
+    "nl": "helpen",
+    "relation": "常见场合",
+    "why": "被帮忙后说 bedankt"
+   }
+  ]
+ },
+ {
+  "id": "word-alsjeblieft",
+  "nl": "alsjeblieft",
+  "article": "",
+  "zh": "请/给你",
+  "en": "please/here you are",
+  "level": "A0",
+  "days": [
+   "A0 第1天",
+   "A1 第17天"
+  ],
+  "memoryPath": {
+   "strategy": "fixed-expression",
+   "strategyZh": "固定表达",
+   "steps": [
+    {
+     "label": "表达功能",
+     "text": "两种用法：请求时说“请”，递东西时说“给你”。"
+    },
+    {
+     "label": "记忆重点",
+     "text": "als-je-blieft = 如果你乐意。对陌生人用 alstublieft。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Een koffie, alsjeblieft.",
+   "zh": "请给我一杯咖啡。"
+  },
+  "bubbles": [
+   {
+    "nl": "alstublieft",
+    "relation": "正式形式",
+    "why": "对“您”说时用 alstublieft"
+   },
+   {
+    "nl": "dank je",
+    "relation": "回应",
+    "why": "递东西说 alsjeblieft，对方回 dank je"
+   }
+  ]
+ },
+ {
+  "id": "word-sorry",
+  "nl": "sorry",
+  "article": "",
+  "zh": "抱歉",
+  "en": "sorry",
+  "level": "A0",
+  "days": [
+   "A0 第4天",
+   "A1 第17天"
+  ],
+  "memoryPath": {
+   "strategy": "english-bridge",
+   "strategyZh": "英文桥梁",
+   "steps": [
+    {
+     "label": "英文桥梁",
+     "text": "sorry 和英文完全一样，意思也一样。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "撞到人、没听清都可以说：Sorry, wat zegt u?"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Sorry, ik begrijp het niet.",
+   "zh": "抱歉，我不明白。"
+  },
+  "bubbles": [
+   {
+    "nl": "geen probleem",
+    "relation": "回应",
+    "why": "别人道歉你可以回 geen probleem"
+   },
+   {
+    "nl": "maakt niet uit",
+    "relation": "回应",
+    "why": "也可以回“没关系”"
+   }
+  ]
+ },
+ {
+  "id": "word-u",
+  "nl": "u",
+  "article": "",
+  "zh": "您",
+  "en": "formal you",
+  "level": "A0",
+  "days": [
+   "A0 第8天",
+   "A1 第17天"
+  ],
+  "memoryPath": {
+   "strategy": "function-word",
+   "strategyZh": "功能词",
+   "steps": [
+    {
+     "label": "句中作用",
+     "text": "u 是礼貌的“您”，对陌生人、医生、店员用。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "u 后面动词带 -t：u woont、u heeft，和 jij 一样。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Kunt u mij helpen?",
+   "zh": "您能帮我吗？"
+  },
+  "bubbles": [
+   {
+    "nl": "jij",
+    "relation": "易混词",
+    "why": "jij 对熟人，u 对陌生人"
+   },
+   {
+    "nl": "kunt u",
+    "relation": "常用搭配",
+    "why": "Kunt u...? 您能……吗？"
+   },
+   {
+    "nl": "alstublieft",
+    "relation": "词族",
+    "why": "alstublieft 里的 u 就是“您”"
+   }
+  ]
+ },
+ {
+  "id": "word-heten",
+  "nl": "heten",
+  "article": "",
+  "zh": "叫",
+  "en": "am/is called",
+  "level": "A0",
+  "days": [
+   "A0 第9天",
+   "A1 第18天"
+  ],
+  "memoryPath": {
+   "strategy": "verb-sentence",
+   "strategyZh": "动词句中规则",
+   "steps": [
+    {
+     "label": "句中规则",
+     "text": "“叫（名字）”。专门用来说名字。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "Ik heet Lin. 问别人：Hoe heet jij? / Hoe heet u?"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik heet Lin.",
+   "zh": "我叫 Lin。"
+  },
+  "bubbles": [
+   {
+    "nl": "naam",
+    "relation": "近义表达",
+    "why": "Ik heet Lin = Mijn naam is Lin"
+   },
+   {
+    "nl": "voornaam",
+    "relation": "常见对象",
+    "why": "问名字时常问 voornaam"
+   }
+  ]
+ },
+ {
+  "id": "word-ben",
+  "nl": "ben",
+  "article": "",
+  "zh": "是",
+  "en": "am",
+  "level": "A0",
+  "days": [
+   "A0 第9天",
+   "A1 第18天"
+  ],
+  "memoryPath": {
+   "strategy": "verb-infinitive",
+   "strategyZh": "动词原形",
+   "steps": [
+    {
+     "label": "回到原形",
+     "text": "ben 是 zijn（是）的变位。"
+    },
+    {
+     "label": "变位规则",
+     "text": "zijn 不规则：ik ben、jij bent、hij is、wij zijn。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik ben student.",
+   "zh": "我是学生。"
+  },
+  "bubbles": [
+   {
+    "nl": "is",
+    "relation": "同一动词",
+    "why": "hij/zij/het 用 is"
+   },
+   {
+    "nl": "ik",
+    "relation": "固定搭配",
+    "why": "ik ben 总是一起出现"
+   }
+  ]
+ },
+ {
+  "id": "word-mijn",
+  "nl": "mijn",
+  "article": "",
+  "zh": "我的",
+  "en": "my",
+  "level": "A0",
+  "days": [
+   "A0 第9天",
+   "A1 第18天"
+  ],
+  "memoryPath": {
+   "strategy": "function-word",
+   "strategyZh": "功能词",
+   "steps": [
+    {
+     "label": "句中作用",
+     "text": "“我的”，放在名词前。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "de 和 het 词前都用 mijn：mijn naam、mijn boek。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Mijn naam is Lin.",
+   "zh": "我的名字是 Lin。"
+  },
+  "bubbles": [
+   {
+    "nl": "ik",
+    "relation": "词族",
+    "why": "ik 我 → mijn 我的"
+   },
+   {
+    "nl": "jouw",
+    "relation": "同类",
+    "why": "mijn 我的、jouw 你的"
+   }
+  ]
+ },
+ {
+  "id": "word-jouw",
+  "nl": "jouw",
+  "article": "",
+  "zh": "你的",
+  "en": "your",
+  "level": "A0",
+  "days": [
+   "A0 第9天",
+   "A1 第19天"
+  ],
+  "memoryPath": {
+   "strategy": "function-word",
+   "strategyZh": "功能词",
+   "steps": [
+    {
+     "label": "句中作用",
+     "text": "“你的”，对熟人用。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "对陌生人说“您的”用 uw：Wat is uw naam?"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Wat is jouw naam?",
+   "zh": "你叫什么名字？"
+  },
+  "bubbles": [
+   {
+    "nl": "jij",
+    "relation": "词族",
+    "why": "jij 你 → jouw 你的"
+   },
+   {
+    "nl": "mijn",
+    "relation": "同类",
+    "why": "mijn 我的、jouw 你的"
+   }
+  ]
+ },
+ {
+  "id": "word-wie",
+  "nl": "wie",
+  "article": "",
+  "zh": "谁",
+  "en": "who",
+  "level": "A0",
+  "days": [
+   "A0 第9天",
+   "A1 第19天"
+  ],
+  "memoryPath": {
+   "strategy": "function-word",
+   "strategyZh": "功能词",
+   "steps": [
+    {
+     "label": "句中作用",
+     "text": "问“谁”。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "读音像英文 we，但意思是 who。别和 wij（我们）混。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Wie is dat?",
+   "zh": "那是谁？"
+  },
+  "bubbles": [
+   {
+    "nl": "wat",
+    "relation": "同类",
+    "why": "疑问词：wie 谁、wat 什么"
+   },
+   {
+    "nl": "persoon",
+    "relation": "回答对象",
+    "why": "wie 问的是人"
+   }
+  ]
+ },
+ {
+  "id": "word-wat",
+  "nl": "wat",
+  "article": "",
+  "zh": "什么",
+  "en": "what",
+  "level": "A0",
+  "days": [
+   "A0 第9天",
+   "A1 第19天"
+  ],
+  "memoryPath": {
+   "strategy": "function-word",
+   "strategyZh": "功能词",
+   "steps": [
+    {
+     "label": "句中作用",
+     "text": "问“什么”。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "Wat? 单独说不礼貌，没听清说 Sorry, wat zegt u?"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Wat is dat?",
+   "zh": "那是什么？"
+  },
+  "bubbles": [
+   {
+    "nl": "wie",
+    "relation": "同类",
+    "why": "疑问词：wie 谁、wat 什么"
+   },
+   {
+    "nl": "dat",
+    "relation": "常用搭配",
+    "why": "Wat is dat? 那是什么？"
+   }
+  ]
+ },
+ {
+  "id": "word-uit",
+  "nl": "uit",
+  "article": "",
+  "zh": "从/来自",
+  "en": "from",
+  "level": "A0",
+  "days": [
+   "A0 第9天",
+   "A1 第10天",
+   "A2 第22天"
+  ],
+  "memoryPath": {
+   "strategy": "function-word",
+   "strategyZh": "功能词",
+   "steps": [
+    {
+     "label": "句中作用",
+     "text": "“从……出来/来自”。自我介绍里和 komen 连用。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "Ik kom uit China. 不用 van。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik kom uit China.",
+   "zh": "我来自中国。"
+  },
+  "bubbles": [
+   {
+    "nl": "in",
+    "relation": "反义",
+    "why": "uit 从里面出来，in 在里面"
+   },
+   {
+    "nl": "kom uit",
+    "relation": "常用搭配",
+    "why": "kom uit + 国家"
+   }
+  ]
+ },
+ {
+  "id": "word-in",
+  "nl": "in",
+  "article": "",
+  "zh": "在……里",
+  "en": "in",
+  "level": "A0",
+  "days": [
+   "A0 第9天",
+   "A1 第10天",
+   "A2 第23天"
+  ],
+  "memoryPath": {
+   "strategy": "function-word",
+   "strategyZh": "功能词",
+   "steps": [
+    {
+     "label": "句中作用",
+     "text": "“在……里面”，和英文 in 一样。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "住在城市、国家都用 in：in Amsterdam、in Nederland。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik woon in Nederland.",
+   "zh": "我住在荷兰。"
+  },
+  "bubbles": [
+   {
+    "nl": "uit",
+    "relation": "反义",
+    "why": "in 进来/在里面，uit 出去"
+   },
+   {
+    "nl": "woon in",
+    "relation": "常用搭配",
+    "why": "woon in + 地方"
+   }
+  ]
+ },
+ {
+  "id": "word-china",
+  "nl": "China",
+  "article": "",
+  "zh": "中国",
+  "en": "China",
+  "level": "A0",
+  "days": [
+   "A0 第9天",
+   "A1 第11天",
+   "A2 第23天"
+  ],
+  "memoryPath": {
+   "strategy": "category-rule",
+   "strategyZh": "类别规则",
+   "steps": [
+    {
+     "label": "先看类别",
+     "text": "国家名，和英文写法一样，读“希纳”。"
+    },
+    {
+     "label": "别混淆",
+     "text": "国家 China，语言是 Chinees。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik kom uit China.",
+   "zh": "我来自中国。"
+  },
+  "bubbles": [
+   {
+    "nl": "Chinees",
+    "relation": "词族",
+    "why": "国家 China → 语言 Chinees"
+   },
+   {
+    "nl": "Nederland",
+    "relation": "同类",
+    "why": "国家名"
+   },
+   {
+    "nl": "land",
+    "relation": "上位词",
+    "why": "China 是一个 land（国家）"
+   }
+  ]
+ },
+ {
+  "id": "word-nederland",
+  "nl": "Nederland",
+  "article": "het",
+  "zh": "荷兰",
+  "en": "the Netherlands",
+  "level": "A0",
+  "days": [
+   "A0 第10天",
+   "A1 第11天",
+   "A2 第23天"
+  ],
+  "memoryPath": {
+   "strategy": "category-rule",
+   "strategyZh": "类别规则",
+   "steps": [
+    {
+     "label": "先看类别",
+     "text": "国家名。语言加 -s：Nederlands。"
+    },
+    {
+     "label": "类别规则",
+     "text": "neder（低）+ land（国家）= 低地之国，和 the Netherlands 同义。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik woon in Nederland.",
+   "zh": "我住在荷兰。"
+  },
+  "bubbles": [
+   {
+    "nl": "land",
+    "relation": "拆词部件",
+    "why": "land 国家"
+   },
+   {
+    "nl": "Nederlands",
+    "relation": "词族",
+    "why": "国家 Nederland → 语言 Nederlands"
+   },
+   {
+    "nl": "China",
+    "relation": "同类",
+    "why": "国家名"
+   }
+  ]
+ },
+ {
+  "id": "word-stad",
+  "nl": "stad",
+  "article": "de",
+  "zh": "城市",
+  "en": "city",
+  "level": "A0",
+  "days": [
+   "A0 第10天",
+   "A1 第11天",
+   "A2 第24天"
+  ],
+  "memoryPath": {
+   "strategy": "no-strong-association",
+   "strategyZh": "第一生活画面",
+   "steps": [
+    {
+     "label": "第一生活画面",
+     "text": "有火车站、商店街和很多房子的地方，比如 Amsterdam、Utrecht，就是 stad。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Utrecht is een mooie stad.",
+   "zh": "乌得勒支是一座漂亮的城市。"
+  },
+  "bubbles": [
+   {
+    "nl": "land",
+    "relation": "同类",
+    "why": "stad 城市、land 国家"
+   },
+   {
+    "nl": "wonen",
+    "relation": "常见动作",
+    "why": "in een stad wonen 住在城市里"
+   }
+  ]
+ },
+ {
+  "id": "word-land",
+  "nl": "land",
+  "article": "het",
+  "zh": "国家",
+  "en": "country",
+  "level": "A0",
+  "days": [
+   "A0 第10天",
+   "A1 第12天",
+   "A2 第24天"
+  ],
+  "memoryPath": {
+   "strategy": "english-bridge",
+   "strategyZh": "英文桥梁",
+   "steps": [
+    {
+     "label": "英文桥梁",
+     "text": "land 和英文 land 同源，荷兰语里主要意思是“国家”。"
+    },
+    {
+     "label": "差异提醒",
+     "text": "冠词 het land；复数 landen。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Uit welk land kom je?",
+   "zh": "你来自哪个国家？"
+  },
+  "bubbles": [
+   {
+    "nl": "Nederland",
+    "relation": "复合词",
+    "why": "Neder + land = 荷兰"
+   },
+   {
+    "nl": "stad",
+    "relation": "同类",
+    "why": "land 国家、stad 城市"
+   },
+   {
+    "nl": "taal",
+    "relation": "搭配",
+    "why": "每个 land 有自己的 taal"
+   }
+  ]
+ },
+ {
+  "id": "word-hier",
+  "nl": "hier",
+  "article": "",
+  "zh": "这里",
+  "en": "here",
+  "level": "A0",
+  "days": [
+   "A0 第10天",
+   "A1 第12天",
+   "A2 第24天"
+  ],
+  "memoryPath": {
+   "strategy": "function-word",
+   "strategyZh": "功能词",
+   "steps": [
+    {
+     "label": "句中作用",
+     "text": "“这里”，和 daar（那里）成对。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "形和音都接近英文 here；Hier is... 递东西时说。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik woon hier.",
+   "zh": "我住在这里。"
+  },
+  "bubbles": [
+   {
+    "nl": "daar",
+    "relation": "反义",
+    "why": "hier 这里，daar 那里"
+   },
+   {
+    "nl": "kom hier",
+    "relation": "常用搭配",
+    "why": "Kom hier! 过来！"
+   },
+   {
+    "nl": "hier is",
+    "relation": "常用搭配",
+    "why": "Hier is je koffie. 这是你的咖啡"
+   }
+  ]
+ },
+ {
+  "id": "word-daar",
+  "nl": "daar",
+  "article": "",
+  "zh": "那里",
+  "en": "there",
+  "level": "A0",
+  "days": [
+   "A0 第10天",
+   "A1 第12天",
+   "A2 第25天"
+  ],
+  "memoryPath": {
+   "strategy": "function-word",
+   "strategyZh": "功能词",
+   "steps": [
+    {
+     "label": "句中作用",
+     "text": "“那里”，和 hier（这里）成对。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "接近英文 there；Daar is... 指远处的东西。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Daar is het station.",
+   "zh": "车站在那儿。"
+  },
+  "bubbles": [
+   {
+    "nl": "hier",
+    "relation": "反义",
+    "why": "hier 这里，daar 那里"
+   },
+   {
+    "nl": "daar is",
+    "relation": "常用搭配",
+    "why": "Daar is...：……在那里"
+   }
+  ]
+ },
+ {
+  "id": "word-spreken",
+  "nl": "spreken",
+  "article": "",
+  "zh": "说",
+  "en": "speak",
+  "level": "A0",
+  "days": [
+   "A0 第10天",
+   "A1 第20天"
+  ],
+  "memoryPath": {
+   "strategy": "english-bridge",
+   "strategyZh": "英文桥梁",
+   "steps": [
+    {
+     "label": "英文桥梁",
+     "text": "spreken ≈ speak，sp 开头、k 结尾都对得上。"
+    },
+    {
+     "label": "差异提醒",
+     "text": "说语言用 spreken：Ik spreek Chinees。“说一句话”用 zeggen。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik spreek een beetje Nederlands.",
+   "zh": "我会说一点荷兰语。"
+  },
+  "bubbles": [
+   {
+    "nl": "zeggen",
+    "relation": "易混词",
+    "why": "spreken 讲语言/说话，zeggen 说具体内容"
+   },
+   {
+    "nl": "taal",
+    "relation": "常见对象",
+    "why": "een taal spreken 说一种语言"
+   },
+   {
+    "nl": "Nederlands",
+    "relation": "常见对象",
+    "why": "Nederlands spreken"
+   }
+  ]
+ },
+ {
+  "id": "word-nederlands",
+  "nl": "Nederlands",
+  "article": "het",
+  "zh": "荷兰语",
+  "en": "Dutch",
+  "level": "A0",
+  "days": [
+   "A0 第10天",
+   "A1 第20天"
+  ],
+  "memoryPath": {
+   "strategy": "category-rule",
+   "strategyZh": "类别规则",
+   "steps": [
+    {
+     "label": "先看类别",
+     "text": "语言名 = 国家名 + -s：Nederland → Nederlands。"
+    },
+    {
+     "label": "别混淆",
+     "text": "het Nederlands 是语言；“荷兰人”是 Nederlander，不是 Nederlands 的复数。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik leer Nederlands.",
+   "zh": "我学荷兰语。"
+  },
+  "bubbles": [
+   {
+    "nl": "Nederland",
+    "relation": "词族",
+    "why": "国家 → 语言"
+   },
+   {
+    "nl": "Engels",
+    "relation": "同类",
+    "why": "语言名"
+   },
+   {
+    "nl": "taal",
+    "relation": "上位词",
+    "why": "Nederlands 是一种 taal"
+   }
+  ]
+ },
+ {
+  "id": "word-chinees",
+  "nl": "Chinees",
+  "article": "het",
+  "zh": "中文",
+  "en": "Chinese",
+  "level": "A0",
+  "days": [
+   "A0 第10天",
+   "A1 第20天"
+  ],
+  "memoryPath": {
+   "strategy": "category-rule",
+   "strategyZh": "类别规则",
+   "steps": [
+    {
+     "label": "先看类别",
+     "text": "语言名：中文。和国家 China 同一个词根。"
+    },
+    {
+     "label": "别混淆",
+     "text": "Chinees 也可以指“中国人”或“中国的”，看语境。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik spreek Chinees.",
+   "zh": "我说中文。"
+  },
+  "bubbles": [
+   {
+    "nl": "China",
+    "relation": "词族",
+    "why": "国家 China → 语言 Chinees"
+   },
+   {
+    "nl": "Engels",
+    "relation": "同类",
+    "why": "语言名"
+   },
+   {
+    "nl": "Nederlands",
+    "relation": "同类",
+    "why": "语言名"
+   }
+  ]
+ },
+ {
+  "id": "word-engels",
+  "nl": "Engels",
+  "article": "het",
+  "zh": "英语",
+  "en": "English",
+  "level": "A0",
+  "days": [
+   "A0 第10天",
+   "A1 第21天"
+  ],
+  "memoryPath": {
+   "strategy": "category-rule",
+   "strategyZh": "类别规则",
+   "steps": [
+    {
+     "label": "先看类别",
+     "text": "语言名：英语。"
+    },
+    {
+     "label": "别混淆",
+     "text": "het Engels 是语言，不要说 Engelsen 当复数。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Spreekt u Engels?",
+   "zh": "您说英语吗？"
+  },
+  "bubbles": [
+   {
+    "nl": "Nederlands",
+    "relation": "同类",
+    "why": "语言名"
+   },
+   {
+    "nl": "Chinees",
+    "relation": "同类",
+    "why": "语言名"
+   },
+   {
+    "nl": "spreken",
+    "relation": "常见动作",
+    "why": "Engels spreken"
+   }
+  ]
+ },
+ {
+  "id": "word-een-beetje",
+  "nl": "een beetje",
+  "article": "",
+  "zh": "一点点",
+  "en": "a little",
+  "level": "A0",
+  "days": [
+   "A0 第11天",
+   "A1 第21天"
+  ],
+  "memoryPath": {
+   "strategy": "phrase-based",
+   "strategyZh": "整块表达",
+   "steps": [
+    {
+     "label": "记忆入口",
+     "text": "een beetje = 一点点，固定两个词一起用。"
+    },
+    {
+     "label": "为什么这样记",
+     "text": "beetje 来自 beet（一口），一小口就是一点点，和英文 a bit 同源。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik spreek een beetje Nederlands.",
+   "zh": "我会说一点荷兰语。"
+  },
+  "bubbles": [
+   {
+    "nl": "veel",
+    "relation": "反义",
+    "why": "een beetje 一点，veel 很多"
+   },
+   {
+    "nl": "weinig",
+    "relation": "近义",
+    "why": "weinig 也是少，但语气更像“不够”"
+   }
+  ]
+ },
+ {
+  "id": "word-niet",
+  "nl": "niet",
+  "article": "",
+  "zh": "不",
+  "en": "not",
+  "level": "A0",
+  "days": [
+   "A0 第11天",
+   "A1 第21天"
+  ],
+  "memoryPath": {
+   "strategy": "function-word",
+   "strategyZh": "功能词",
+   "steps": [
+    {
+     "label": "句中作用",
+     "text": "“不”，否定动作或形容词。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "否定名词用 geen：Ik begrijp het niet，但 Ik heb geen geld。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik begrijp het niet.",
+   "zh": "我不明白。"
+  },
+  "bubbles": [
+   {
+    "nl": "geen",
+    "relation": "易混词",
+    "why": "niet 否定动作，geen 否定名词"
+   },
+   {
+    "nl": "nee",
+    "relation": "易混词",
+    "why": "nee 单独回答，niet 放进句子"
+   },
+   {
+    "nl": "ik niet",
+    "relation": "常用搭配",
+    "why": "Ik niet. 我不"
+   }
+  ]
+ },
+ {
+  "id": "word-begrijpen",
+  "nl": "begrijpen",
+  "article": "",
+  "zh": "理解",
+  "en": "understand",
+  "level": "A0",
+  "days": [
+   "A0 第11天",
+   "A1 第22天"
+  ],
+  "memoryPath": {
+   "strategy": "word-formation",
+   "strategyZh": "构词",
+   "steps": [
+    {
+     "label": "基础词",
+     "text": "grijpen（抓住）"
+    },
+    {
+     "label": "词形怎么长出来",
+     "text": "be + grijpen：把意思抓住 = 理解，和英文 grasp 一个思路。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik begrijp het niet.",
+   "zh": "我不明白。"
+  },
+  "bubbles": [
+   {
+    "nl": "herhalen",
+    "relation": "场合",
+    "why": "听不懂时请对方 herhalen"
+   },
+   {
+    "nl": "langzaam",
+    "relation": "场合",
+    "why": "Kunt u langzaam praten? 请说慢点"
+   },
+   {
+    "nl": "pakken",
+    "relation": "近义部件",
+    "why": "grijpen 和 pakken 都是“抓”"
+   }
+  ]
+ },
+ {
+  "id": "word-taal",
+  "nl": "taal",
+  "article": "de",
+  "zh": "语言",
+  "en": "language",
+  "level": "A0",
+  "days": [
+   "A0 第11天",
+   "A1 第22天"
+  ],
+  "memoryPath": {
+   "strategy": "no-strong-association",
+   "strategyZh": "第一生活画面",
+   "steps": [
+    {
+     "label": "第一生活画面",
+     "text": "Nederlands、Chinees、Engels 这些你说的、学的，就是一种 taal。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Nederlands is een moeilijke taal.",
+   "zh": "荷兰语是一门难的语言。"
+  },
+  "bubbles": [
+   {
+    "nl": "Nederlands",
+    "relation": "下位词",
+    "why": "一种 taal"
+   },
+   {
+    "nl": "spreken",
+    "relation": "常见动作",
+    "why": "een taal spreken"
+   },
+   {
+    "nl": "land",
+    "relation": "搭配",
+    "why": "每个 land 有自己的 taal"
+   }
+  ]
+ },
+ {
+  "id": "word-nul",
+  "nl": "nul",
+  "article": "",
+  "zh": "零",
+  "en": "zero",
+  "level": "A0",
+  "days": [
+   "A0 第3天",
+   "A0 第20天",
+   "A1 第22天"
+  ],
+  "memoryPath": {
+   "strategy": "category-rule",
+   "strategyZh": "类别规则",
+   "steps": [
+    {
+     "label": "先看类别",
+     "text": "数字 0。"
+    },
+    {
+     "label": "类别规则",
+     "text": "和英文 null 同源，电话号码里常听到。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Mijn nummer begint met nul zes.",
+   "zh": "我的号码以 06 开头。"
+  },
+  "bubbles": [
+   {
+    "nl": "een",
+    "relation": "同类",
+    "why": "0 之后是 1"
+   },
+   {
+    "nl": "tien",
+    "relation": "同类",
+    "why": "一十：tien"
+   }
+  ]
+ },
+ {
+  "id": "word-een",
+  "nl": "een",
+  "article": "",
+  "zh": "一/一个",
+  "en": "one/a",
+  "level": "A0",
+  "days": [
+   "A0 第3天",
+   "A0 第20天",
+   "A1 第23天"
+  ],
+  "memoryPath": {
+   "strategy": "category-rule",
+   "strategyZh": "类别规则",
+   "steps": [
+    {
+     "label": "先看类别",
+     "text": "数字 1，同时也是不定冠词“一个”。"
+    },
+    {
+     "label": "别混淆",
+     "text": "数数时读 één（重读“eyn”）；当“一个”时轻读 un：een boek。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik heb een boek.",
+   "zh": "我有一本书。"
+  },
+  "bubbles": [
+   {
+    "nl": "twee",
+    "relation": "同类",
+    "why": "1、2"
+   },
+   {
+    "nl": "eenentwintig",
+    "relation": "构词",
+    "why": "een + en + twintig = 21"
+   }
+  ]
+ },
+ {
+  "id": "word-twee",
+  "nl": "twee",
+  "article": "",
+  "zh": "二",
+  "en": "two",
+  "level": "A0",
+  "days": [
+   "A0 第3天",
+   "A1 第23天"
+  ],
+  "memoryPath": {
+   "strategy": "category-rule",
+   "strategyZh": "类别规则",
+   "steps": [
+    {
+     "label": "先看类别",
+     "text": "数字 2。"
+    },
+    {
+     "label": "类别规则",
+     "text": "tw 开头和英文 two、twelve 对得上。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik heb twee kinderen.",
+   "zh": "我有两个孩子。"
+  },
+  "bubbles": [
+   {
+    "nl": "twaalf",
+    "relation": "构词",
+    "why": "twee → twaalf 12"
+   },
+   {
+    "nl": "twintig",
+    "relation": "构词",
+    "why": "twee → twintig 20"
+   },
+   {
+    "nl": "drie",
+    "relation": "同类",
+    "why": "2、3"
+   }
+  ]
+ },
+ {
+  "id": "word-drie",
+  "nl": "drie",
+  "article": "",
+  "zh": "三",
+  "en": "three",
+  "level": "A0",
+  "days": [
+   "A0 第3天",
+   "A1 第23天"
+  ],
+  "memoryPath": {
+   "strategy": "category-rule",
+   "strategyZh": "类别规则",
+   "steps": [
+    {
+     "label": "先看类别",
+     "text": "数字 3，dr 对应 three 的 thr。"
+    },
+    {
+     "label": "类别规则",
+     "text": "drie → dertien（13）→ dertig（30），dr 变 der。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Het is drie uur.",
+   "zh": "现在三点。"
+  },
+  "bubbles": [
+   {
+    "nl": "dertien",
+    "relation": "构词",
+    "why": "drie + tien = 13"
+   },
+   {
+    "nl": "dertig",
+    "relation": "构词",
+    "why": "drie → dertig 30"
+   }
+  ]
+ },
+ {
+  "id": "word-vier",
+  "nl": "vier",
+  "article": "",
+  "zh": "四",
+  "en": "four",
+  "level": "A0",
+  "days": [
+   "A0 第3天",
+   "A1 第24天"
+  ],
+  "memoryPath": {
+   "strategy": "category-rule",
+   "strategyZh": "类别规则",
+   "steps": [
+    {
+     "label": "先看类别",
+     "text": "数字 4，v 对应英文 f：vier ≈ four。"
+    },
+    {
+     "label": "类别规则",
+     "text": "vier → veertien（14）→ veertig（40），ie 变 ee。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik werk vier dagen.",
+   "zh": "我工作四天。"
+  },
+  "bubbles": [
+   {
+    "nl": "veertien",
+    "relation": "构词",
+    "why": "vier + tien = 14"
+   },
+   {
+    "nl": "veertig",
+    "relation": "构词",
+    "why": "vier → veertig 40"
+   }
+  ]
+ },
+ {
+  "id": "word-vijf",
+  "nl": "vijf",
+  "article": "",
+  "zh": "五",
+  "en": "five",
+  "level": "A0",
+  "days": [
+   "A0 第3天",
+   "A1 第24天"
+  ],
+  "memoryPath": {
+   "strategy": "category-rule",
+   "strategyZh": "类别规则",
+   "steps": [
+    {
+     "label": "先看类别",
+     "text": "数字 5，v 对应 f：vijf ≈ five。"
+    },
+    {
+     "label": "类别规则",
+     "text": "vijf → vijftien（15）→ vijftig（50），词干不变。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik wacht vijf minuten.",
+   "zh": "我等五分钟。"
+  },
+  "bubbles": [
+   {
+    "nl": "vijftien",
+    "relation": "构词",
+    "why": "vijf + tien = 15"
+   },
+   {
+    "nl": "vijftig",
+    "relation": "构词",
+    "why": "vijf + tig = 50"
+   }
+  ]
+ },
+ {
+  "id": "word-zes",
+  "nl": "zes",
+  "article": "",
+  "zh": "六",
+  "en": "six",
+  "level": "A0",
+  "days": [
+   "A0 第3天",
+   "A1 第24天"
+  ],
+  "memoryPath": {
+   "strategy": "category-rule",
+   "strategyZh": "类别规则",
+   "steps": [
+    {
+     "label": "先看类别",
+     "text": "数字 6，z 对应英文 s：zes ≈ six。"
+    },
+    {
+     "label": "类别规则",
+     "text": "zes → zestien（16）→ zestig（60）。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Het kost zes euro.",
+   "zh": "这个六欧元。"
+  },
+  "bubbles": [
+   {
+    "nl": "zestien",
+    "relation": "构词",
+    "why": "zes + tien = 16"
+   },
+   {
+    "nl": "zestig",
+    "relation": "构词",
+    "why": "zes + tig = 60"
+   }
+  ]
+ },
+ {
+  "id": "word-zeven",
+  "nl": "zeven",
+  "article": "",
+  "zh": "七",
+  "en": "seven",
+  "level": "A0",
+  "days": [
+   "A0 第3天",
+   "A1 第25天"
+  ],
+  "memoryPath": {
+   "strategy": "category-rule",
+   "strategyZh": "类别规则",
+   "steps": [
+    {
+     "label": "先看类别",
+     "text": "数字 7，zeven ≈ seven（z↔s，v 一样）。"
+    },
+    {
+     "label": "类别规则",
+     "text": "zeven → zeventien（17）→ zeventig（70）。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik sta om zeven uur op.",
+   "zh": "我七点起床。"
+  },
+  "bubbles": [
+   {
+    "nl": "zeventien",
+    "relation": "构词",
+    "why": "zeven + tien = 17"
+   },
+   {
+    "nl": "zeventig",
+    "relation": "构词",
+    "why": "zeven + tig = 70"
+   }
+  ]
+ },
+ {
+  "id": "word-acht",
+  "nl": "acht",
+  "article": "",
+  "zh": "八",
+  "en": "eight",
+  "level": "A0",
+  "days": [
+   "A0 第3天",
+   "A1 第25天"
+  ],
+  "memoryPath": {
+   "strategy": "category-rule",
+   "strategyZh": "类别规则",
+   "steps": [
+    {
+     "label": "先看类别",
+     "text": "数字 8，acht ≈ eight（-ght 对 -cht，像 night/nacht）。"
+    },
+    {
+     "label": "类别规则",
+     "text": "acht → achttien（18）→ tachtig（80，前面多一个 t）。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "De les begint om acht uur.",
+   "zh": "课八点开始。"
+  },
+  "bubbles": [
+   {
+    "nl": "achttien",
+    "relation": "构词",
+    "why": "acht + tien = 18"
+   },
+   {
+    "nl": "tachtig",
+    "relation": "构词",
+    "why": "t + acht + ig = 80，注意多了 t"
+   }
+  ]
+ },
+ {
+  "id": "word-negen",
+  "nl": "negen",
+  "article": "",
+  "zh": "九",
+  "en": "nine",
+  "level": "A0",
+  "days": [
+   "A0 第6天",
+   "A1 第25天"
+  ],
+  "memoryPath": {
+   "strategy": "category-rule",
+   "strategyZh": "类别规则",
+   "steps": [
+    {
+     "label": "先看类别",
+     "text": "数字 9，negen ≈ nine。"
+    },
+    {
+     "label": "类别规则",
+     "text": "negen → negentien（19）→ negentig（90）。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik werk tot negen uur.",
+   "zh": "我工作到九点。"
+  },
+  "bubbles": [
+   {
+    "nl": "negentien",
+    "relation": "构词",
+    "why": "negen + tien = 19"
+   },
+   {
+    "nl": "negentig",
+    "relation": "构词",
+    "why": "negen + tig = 90"
+   }
+  ]
+ },
+ {
+  "id": "word-tien",
+  "nl": "tien",
+  "article": "",
+  "zh": "十",
+  "en": "ten",
+  "level": "A0",
+  "days": [
+   "A0 第6天",
+   "A1 第26天"
+  ],
+  "memoryPath": {
+   "strategy": "category-rule",
+   "strategyZh": "类别规则",
+   "steps": [
+    {
+     "label": "先看类别",
+     "text": "数字 10，tien ≈ ten。"
+    },
+    {
+     "label": "类别规则",
+     "text": "13–19 都是“个位 + tien”：dertien、veertien……和英文 -teen 一样。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik wacht tien minuten.",
+   "zh": "我等十分钟。"
+  },
+  "bubbles": [
+   {
+    "nl": "dertien",
+    "relation": "构词",
+    "why": "drie + tien"
+   },
+   {
+    "nl": "honderd",
+    "relation": "同类",
+    "why": "10 → 100"
+   }
+  ]
+ },
+ {
+  "id": "word-elf",
+  "nl": "elf",
+  "article": "",
+  "zh": "十一",
+  "en": "eleven",
+  "level": "A0",
+  "days": [
+   "A0 第6天",
+   "A1 第26天"
+  ],
+  "memoryPath": {
+   "strategy": "category-rule",
+   "strategyZh": "类别规则",
+   "steps": [
+    {
+     "label": "先看类别",
+     "text": "数字 11，elf ≈ eleven 的开头。"
+    },
+    {
+     "label": "别混淆",
+     "text": "和 twaalf 一样是特殊形式，不按 -tien 规则。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Het is elf uur.",
+   "zh": "现在十一点。"
+  },
+  "bubbles": [
+   {
+    "nl": "twaalf",
+    "relation": "同类",
+    "why": "11、12 是特殊形式"
+   },
+   {
+    "nl": "tien",
+    "relation": "同类",
+    "why": "10、11"
+   }
+  ]
+ },
+ {
+  "id": "word-twaalf",
+  "nl": "twaalf",
+  "article": "",
+  "zh": "十二",
+  "en": "twelve",
+  "level": "A0",
+  "days": [
+   "A0 第6天",
+   "A1 第26天"
+  ],
+  "memoryPath": {
+   "strategy": "category-rule",
+   "strategyZh": "类别规则",
+   "steps": [
+    {
+     "label": "先看类别",
+     "text": "数字 12，twaalf ≈ twelve。"
+    },
+    {
+     "label": "类别规则",
+     "text": "和 elf 一样不按 -tien 规则，tw 来自 twee。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Om twaalf uur eet ik.",
+   "zh": "我十二点吃饭。"
+  },
+  "bubbles": [
+   {
+    "nl": "twee",
+    "relation": "构词",
+    "why": "tw 来自 twee"
+   },
+   {
+    "nl": "elf",
+    "relation": "同类",
+    "why": "11、12 是特殊形式"
+   }
+  ]
+ },
+ {
+  "id": "word-dertien",
+  "nl": "dertien",
+  "article": "",
+  "zh": "十三",
+  "en": "thirteen",
+  "level": "A0",
+  "days": [
+   "A0 第6天",
+   "A1 第27天"
+  ],
+  "memoryPath": {
+   "strategy": "category-rule",
+   "strategyZh": "类别规则",
+   "steps": [
+    {
+     "label": "先看类别",
+     "text": "13 = drie 变 der + tien。"
+    },
+    {
+     "label": "别混淆",
+     "text": "不是 drietien，r 跑到 e 后面了；30 也是 der-：dertig。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Mijn dochter is dertien.",
+   "zh": "我女儿十三岁。"
+  },
+  "bubbles": [
+   {
+    "nl": "drie",
+    "relation": "构词",
+    "why": "drie → der"
+   },
+   {
+    "nl": "dertig",
+    "relation": "同类",
+    "why": "der + tig = 30"
+   }
+  ]
+ },
+ {
+  "id": "word-veertien",
+  "nl": "veertien",
+  "article": "",
+  "zh": "十四",
+  "en": "fourteen",
+  "level": "A0",
+  "days": [
+   "A0 第6天",
+   "A1 第27天"
+  ],
+  "memoryPath": {
+   "strategy": "category-rule",
+   "strategyZh": "类别规则",
+   "steps": [
+    {
+     "label": "先看类别",
+     "text": "14 = vier 变 veer + tien。"
+    },
+    {
+     "label": "别混淆",
+     "text": "ie 变成 ee，40 也一样：veertig。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Over veertien dagen.",
+   "zh": "两周后。"
+  },
+  "bubbles": [
+   {
+    "nl": "vier",
+    "relation": "构词",
+    "why": "vier → veer"
+   },
+   {
+    "nl": "veertig",
+    "relation": "同类",
+    "why": "veer + tig = 40"
+   }
+  ]
+ },
+ {
+  "id": "word-vijftien",
+  "nl": "vijftien",
+  "article": "",
+  "zh": "十五",
+  "en": "fifteen",
+  "level": "A0",
+  "days": [
+   "A0 第6天",
+   "A1 第27天"
+  ],
+  "memoryPath": {
+   "strategy": "category-rule",
+   "strategyZh": "类别规则",
+   "steps": [
+    {
+     "label": "先看类别",
+     "text": "15 = vijf + tien，个位不变直接加。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik wacht vijftien minuten.",
+   "zh": "我等十五分钟。"
+  },
+  "bubbles": [
+   {
+    "nl": "vijf",
+    "relation": "构词",
+    "why": "vijf + tien"
+   },
+   {
+    "nl": "vijftig",
+    "relation": "同类",
+    "why": "vijf + tig = 50"
+   }
+  ]
+ },
+ {
+  "id": "word-zestien",
+  "nl": "zestien",
+  "article": "",
+  "zh": "十六",
+  "en": "sixteen",
+  "level": "A0",
+  "days": [
+   "A0 第6天",
+   "A1 第28天"
+  ],
+  "memoryPath": {
+   "strategy": "category-rule",
+   "strategyZh": "类别规则",
+   "steps": [
+    {
+     "label": "先看类别",
+     "text": "16 = zes + tien，个位不变直接加。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Hij is zestien jaar.",
+   "zh": "他十六岁。"
+  },
+  "bubbles": [
+   {
+    "nl": "zes",
+    "relation": "构词",
+    "why": "zes + tien"
+   },
+   {
+    "nl": "zestig",
+    "relation": "同类",
+    "why": "zes + tig = 60"
+   }
+  ]
+ },
+ {
+  "id": "word-zeventien",
+  "nl": "zeventien",
+  "article": "",
+  "zh": "十七",
+  "en": "seventeen",
+  "level": "A0",
+  "days": [
+   "A0 第7天",
+   "A1 第28天"
+  ],
+  "memoryPath": {
+   "strategy": "category-rule",
+   "strategyZh": "类别规则",
+   "steps": [
+    {
+     "label": "先看类别",
+     "text": "17 = zeven + tien，个位不变直接加。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Bus zeventien gaat naar het station.",
+   "zh": "17 路公交去车站。"
+  },
+  "bubbles": [
+   {
+    "nl": "zeven",
+    "relation": "构词",
+    "why": "zeven + tien"
+   },
+   {
+    "nl": "zeventig",
+    "relation": "同类",
+    "why": "zeven + tig = 70"
+   }
+  ]
+ },
+ {
+  "id": "word-achttien",
+  "nl": "achttien",
+  "article": "",
+  "zh": "十八",
+  "en": "eighteen",
+  "level": "A0",
+  "days": [
+   "A0 第7天",
+   "A1 第28天"
+  ],
+  "memoryPath": {
+   "strategy": "category-rule",
+   "strategyZh": "类别规则",
+   "steps": [
+    {
+     "label": "先看类别",
+     "text": "18 = acht + tien，中间两个 t 都要写。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Je moet achttien zijn.",
+   "zh": "你必须满十八岁。"
+  },
+  "bubbles": [
+   {
+    "nl": "acht",
+    "relation": "构词",
+    "why": "acht + tien"
+   },
+   {
+    "nl": "tachtig",
+    "relation": "同类",
+    "why": "80 要加 t"
+   }
+  ]
+ },
+ {
+  "id": "word-negentien",
+  "nl": "negentien",
+  "article": "",
+  "zh": "十九",
+  "en": "nineteen",
+  "level": "A0",
+  "days": [
+   "A0 第7天",
+   "A1 第29天"
+  ],
+  "memoryPath": {
+   "strategy": "category-rule",
+   "strategyZh": "类别规则",
+   "steps": [
+    {
+     "label": "先看类别",
+     "text": "19 = negen + tien，个位不变直接加。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Het kost negentien euro.",
+   "zh": "这个十九欧元。"
+  },
+  "bubbles": [
+   {
+    "nl": "negen",
+    "relation": "构词",
+    "why": "negen + tien"
+   },
+   {
+    "nl": "negentig",
+    "relation": "同类",
+    "why": "negen + tig = 90"
+   }
+  ]
+ },
+ {
+  "id": "word-twintig",
+  "nl": "twintig",
+  "article": "",
+  "zh": "二十",
+  "en": "twenty",
+  "level": "A0",
+  "days": [
+   "A0 第7天",
+   "A1 第29天"
+  ],
+  "memoryPath": {
+   "strategy": "category-rule",
+   "strategyZh": "类别规则",
+   "steps": [
+    {
+     "label": "先看类别",
+     "text": "20 = twee → twin + tig，tig 就是英文 -ty。"
+    },
+    {
+     "label": "类别规则",
+     "text": "整十都以 -tig 结尾：dertig、veertig……"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik ben twintig jaar.",
+   "zh": "我二十岁。"
+  },
+  "bubbles": [
+   {
+    "nl": "twee",
+    "relation": "构词",
+    "why": "twee → twin"
+   },
+   {
+    "nl": "eenentwintig",
+    "relation": "构词",
+    "why": "21 = een en twintig"
+   }
+  ]
+ },
+ {
+  "id": "word-dit",
+  "nl": "dit",
+  "article": "",
+  "zh": "这个",
+  "en": "this",
+  "level": "A0",
+  "days": [
+   "A0 第11天",
+   "A1 第29天"
+  ],
+  "memoryPath": {
+   "strategy": "function-word",
+   "strategyZh": "功能词",
+   "steps": [
+    {
+     "label": "句中作用",
+     "text": "“这个”，指离你近的东西。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "介绍东西或人：Dit is mijn boek. Dit is Anna."
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Dit is mijn boek.",
+   "zh": "这是我的书。"
+  },
+  "bubbles": [
+   {
+    "nl": "dat",
+    "relation": "反义",
+    "why": "dit 这个（近），dat 那个（远）"
+   },
+   {
+    "nl": "hier",
+    "relation": "同类",
+    "why": "dit 和 hier 都指近处"
+   }
+  ]
+ },
+ {
+  "id": "word-dat",
+  "nl": "dat",
+  "article": "",
+  "zh": "那个",
+  "en": "that",
+  "level": "A0",
+  "days": [
+   "A0 第11天",
+   "A1 第30天"
+  ],
+  "memoryPath": {
+   "strategy": "function-word",
+   "strategyZh": "功能词",
+   "steps": [
+    {
+     "label": "句中作用",
+     "text": "“那个”，指远一点的东西，也能指刚说过的事。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "Dat klopt. 对的。Wat is dat? 那是什么？"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Wat is dat?",
+   "zh": "那是什么？"
+  },
+  "bubbles": [
+   {
+    "nl": "dit",
+    "relation": "反义",
+    "why": "dit 这个，dat 那个"
+   },
+   {
+    "nl": "daar",
+    "relation": "同类",
+    "why": "dat 和 daar 都指远处"
+   }
+  ]
+ },
+ {
+  "id": "word-is",
+  "nl": "is",
+  "article": "",
+  "zh": "是",
+  "en": "is",
+  "level": "A0",
+  "days": [
+   "A0 第11天",
+   "A1 第30天"
+  ],
+  "memoryPath": {
+   "strategy": "verb-infinitive",
+   "strategyZh": "动词原形",
+   "steps": [
+    {
+     "label": "回到原形",
+     "text": "is 是 zijn（是）的变位，和英文 is 一样。"
+    },
+    {
+     "label": "变位规则",
+     "text": "ik ben、jij bent、hij/zij/het is。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Dit is mijn vriend.",
+   "zh": "这是我的朋友。"
+  },
+  "bubbles": [
+   {
+    "nl": "ben",
+    "relation": "同一动词",
+    "why": "ik ben / hij is"
+   },
+   {
+    "nl": "dit",
+    "relation": "常用搭配",
+    "why": "Dit is... 这是……"
+   }
+  ]
+ },
+ {
+  "id": "word-het",
+  "nl": "het",
+  "article": "",
+  "zh": "它/这个",
+  "en": "it/the",
+  "level": "A0",
+  "days": [
+   "A0 第11天",
+   "A1 第30天"
+  ],
+  "memoryPath": {
+   "strategy": "multi-meaning",
+   "strategyZh": "多义词",
+   "steps": [
+    {
+     "label": "几个意思",
+     "text": "① het 词的冠词（het boek）② “它”（Het is koud）。"
+    },
+    {
+     "label": "别混淆",
+     "text": "het 词要逐个记：het boek、het land，但 de naam、de stad。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Het is koud vandaag.",
+   "zh": "今天很冷。"
+  },
+  "bubbles": [
+   {
+    "nl": "dat",
+    "relation": "同类",
+    "why": "het、dat 都能指刚说过的事"
+   },
+   {
+    "nl": "boek",
+    "relation": "搭配",
+    "why": "het boek"
+   }
+  ]
+ },
+ {
+  "id": "word-boek",
+  "nl": "boek",
+  "article": "het",
+  "zh": "书",
+  "en": "book",
+  "level": "A0",
+  "days": [
+   "A0 第11天",
+   "A1 第31天"
+  ],
+  "memoryPath": {
+   "strategy": "english-bridge",
+   "strategyZh": "英文桥梁",
+   "steps": [
+    {
+     "label": "英文桥梁",
+     "text": "boek ≈ book，oe 读“乌”，所以发音几乎一样。"
+    },
+    {
+     "label": "差异提醒",
+     "text": "冠词 het boek，复数 boeken。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik lees een boek.",
+   "zh": "我在读一本书。"
+  },
+  "bubbles": [
+   {
+    "nl": "lezen",
+    "relation": "常见动作",
+    "why": "een boek lezen 读书"
+   },
+   {
+    "nl": "schrift",
+    "relation": "易混词",
+    "why": "boek 是印好的书，schrift 是自己写的本子"
+   }
+  ]
+ },
+ {
+  "id": "word-pen",
+  "nl": "pen",
+  "article": "de",
+  "zh": "笔",
+  "en": "pen",
+  "level": "A0",
+  "days": [
+   "A0 第12天",
+   "A1 第31天"
+  ],
+  "memoryPath": {
+   "strategy": "english-bridge",
+   "strategyZh": "英文桥梁",
+   "steps": [
+    {
+     "label": "英文桥梁",
+     "text": "pen 和英文一样。"
+    },
+    {
+     "label": "差异提醒",
+     "text": "冠词 de pen，复数 pennen（双 n）。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Mag ik je pen lenen?",
+   "zh": "我可以借你的笔吗？"
+  },
+  "bubbles": [
+   {
+    "nl": "schrijven",
+    "relation": "常见动作",
+    "why": "met een pen schrijven"
+   },
+   {
+    "nl": "schrift",
+    "relation": "同场景",
+    "why": "pen 写在 schrift 上"
+   }
+  ]
+ },
+ {
+  "id": "word-tas",
+  "nl": "tas",
+  "article": "de",
+  "zh": "包",
+  "en": "bag",
+  "level": "A0",
+  "days": [
+   "A0 第12天",
+   "A1 第31天"
+  ],
+  "memoryPath": {
+   "strategy": "no-strong-association",
+   "strategyZh": "第一生活画面",
+   "steps": [
+    {
+     "label": "第一生活画面",
+     "text": "出门时背在肩上、装手机钥匙钱包的那个包，就是 tas。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Mijn telefoon zit in mijn tas.",
+   "zh": "我的手机在包里。"
+  },
+  "bubbles": [
+   {
+    "nl": "telefoon",
+    "relation": "常放的东西",
+    "why": "tas 里装 telefoon"
+   },
+   {
+    "nl": "geld",
+    "relation": "常放的东西",
+    "why": "tas 里装钱包"
+   }
+  ]
+ },
+ {
+  "id": "word-heb",
+  "nl": "heb",
+  "article": "",
+  "zh": "有",
+  "en": "have",
+  "level": "A0",
+  "days": [
+   "A0 第12天",
+   "A1 第32天"
+  ],
+  "memoryPath": {
+   "strategy": "verb-infinitive",
+   "strategyZh": "动词原形",
+   "steps": [
+    {
+     "label": "回到原形",
+     "text": "heb 是 hebben（有）的变位：ik heb。"
+    },
+    {
+     "label": "变位规则",
+     "text": "hebben 不规则：ik heb、jij hebt、hij heeft。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik heb een vraag.",
+   "zh": "我有一个问题。"
+  },
+  "bubbles": [
+   {
+    "nl": "hebben",
+    "relation": "同一动词",
+    "why": "原形 hebben"
+   },
+   {
+    "nl": "geen",
+    "relation": "常用搭配",
+    "why": "Ik heb geen... 我没有……"
+   }
+  ]
+ },
+ {
+  "id": "word-hebben",
+  "nl": "hebben",
+  "article": "",
+  "zh": "有",
+  "en": "have",
+  "level": "A0",
+  "days": [
+   "A0 第12天",
+   "A1 第32天"
+  ],
+  "memoryPath": {
+   "strategy": "english-bridge",
+   "strategyZh": "英文桥梁",
+   "steps": [
+    {
+     "label": "英文桥梁",
+     "text": "hebben ≈ have，b 对应 v。"
+    },
+    {
+     "label": "差异提醒",
+     "text": "不规则：ik heb、hij heeft。年龄不用 hebben，用 zijn：Ik ben twintig。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Wij hebben een kind.",
+   "zh": "我们有一个孩子。"
+  },
+  "bubbles": [
+   {
+    "nl": "heb",
+    "relation": "同一动词",
+    "why": "ik heb"
+   },
+   {
+    "nl": "geen",
+    "relation": "常用搭配",
+    "why": "geen ... hebben 没有……"
+   }
+  ]
+ },
+ {
+  "id": "word-geen",
+  "nl": "geen",
+  "article": "",
+  "zh": "没有/不是一个",
+  "en": "no/not any",
+  "level": "A0",
+  "days": [
+   "A0 第12天",
+   "A1 第32天"
+  ],
+  "memoryPath": {
+   "strategy": "function-word",
+   "strategyZh": "功能词",
+   "steps": [
+    {
+     "label": "句中作用",
+     "text": "“没有/不是一个”，否定名词，相当于 not a / no。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "有 een 或没冠词的名词，否定都用 geen：Ik heb geen tijd。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik heb geen geld.",
+   "zh": "我没有钱。"
+  },
+  "bubbles": [
+   {
+    "nl": "niet",
+    "relation": "易混词",
+    "why": "geen 否定名词，niet 否定动作"
+   },
+   {
+    "nl": "een",
+    "relation": "对应",
+    "why": "een boek → geen boek"
+   },
+   {
+    "nl": "geen probleem",
+    "relation": "常用搭配",
+    "why": "没问题"
+   }
+  ]
+ },
+ {
+  "id": "word-wel",
+  "nl": "wel",
+  "article": "",
+  "zh": "确实/有",
+  "en": "do/indeed",
+  "level": "A0",
+  "days": [
+   "A0 第12天",
+   "A1 第33天"
+  ],
+  "memoryPath": {
+   "strategy": "function-word",
+   "strategyZh": "功能词",
+   "steps": [
+    {
+     "label": "句中作用",
+     "text": "“确实/倒是”，用来反驳否定或强调。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "对方说你不会，你可以说：Ik spreek wel Nederlands!（我其实会说）"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik heb geen auto, maar wel een fiets.",
+   "zh": "我没有车，但有自行车。"
+  },
+  "bubbles": [
+   {
+    "nl": "niet",
+    "relation": "反义",
+    "why": "niet 否定，wel 肯定/反驳"
+   },
+   {
+    "nl": "geen",
+    "relation": "反义",
+    "why": "geen ... maar wel ..."
+   }
+  ]
+ },
+ {
+  "id": "word-telefoon",
+  "nl": "telefoon",
+  "article": "de",
+  "zh": "电话/手机",
+  "en": "phone",
+  "level": "A0",
+  "days": [
+   "A0 第12天",
+   "A1 第33天"
+  ],
+  "memoryPath": {
+   "strategy": "english-bridge",
+   "strategyZh": "英文桥梁",
+   "steps": [
+    {
+     "label": "英文桥梁",
+     "text": "telefoon ≈ telephone，ph 写成 f。"
+    },
+    {
+     "label": "差异提醒",
+     "text": "手机口语也说 mobiel；冠词 de telefoon。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Mijn telefoon is leeg.",
+   "zh": "我手机没电了。"
+  },
+  "bubbles": [
+   {
+    "nl": "app",
+    "relation": "同场景",
+    "why": "手机上的 app"
+   },
+   {
+    "nl": "tas",
+    "relation": "放的地方",
+    "why": "telefoon 放在 tas 里"
+   }
+  ]
+ },
+ {
+  "id": "word-kaart",
+  "nl": "kaart",
+  "article": "de",
+  "zh": "卡/地图",
+  "en": "card/map",
+  "level": "A0",
+  "days": [
+   "A0 第12天",
+   "A1 第33天"
+  ],
+  "memoryPath": {
+   "strategy": "multi-meaning",
+   "strategyZh": "多义词",
+   "steps": [
+    {
+     "label": "几个意思",
+     "text": "① 卡（银行卡）② 地图 ③ 票。"
+    },
+    {
+     "label": "怎么分",
+     "text": "付钱时是卡，问路时是地图，坐车看展时是票（常说 kaartje）。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Kan ik met kaart betalen?",
+   "zh": "我可以刷卡吗？"
+  },
+  "bubbles": [
+   {
+    "nl": "naamkaartje",
+    "relation": "复合词",
+    "why": "naam + kaartje = 名牌"
+   },
+   {
+    "nl": "geld",
+    "relation": "近义场景",
+    "why": "付钱：kaart 或 geld"
+   }
+  ]
+ },
+ {
+  "id": "word-geld",
+  "nl": "geld",
+  "article": "het",
+  "zh": "钱",
+  "en": "money",
+  "level": "A0",
+  "days": [
+   "A0 第12天",
+   "A1 第34天"
+  ],
+  "memoryPath": {
+   "strategy": "no-strong-association",
+   "strategyZh": "第一生活画面",
+   "steps": [
+    {
+     "label": "第一生活画面",
+     "text": "钱包里的硬币和纸币，买东西时掏出来的那个，就是 geld。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik heb geen geld bij me.",
+   "zh": "我身上没带钱。"
+  },
+  "bubbles": [
+   {
+    "nl": "kaart",
+    "relation": "同场景",
+    "why": "付钱用 geld 或 kaart"
+   },
+   {
+    "nl": "geen",
+    "relation": "常用搭配",
+    "why": "geen geld 没钱"
+   }
+  ]
+ },
+ {
+  "id": "word-vraag",
+  "nl": "vraag",
+  "article": "de",
+  "zh": "问题",
+  "en": "question",
+  "level": "A0",
+  "days": [],
+  "memoryPath": {
+   "strategy": "word-formation",
+   "strategyZh": "构词",
+   "steps": [
+    {
+     "label": "基础词",
+     "text": "vraag 是名词“问题”，来自动词 vragen（问）。"
+    },
+    {
+     "label": "词形怎么长出来",
+     "text": "去掉 -en 就是名词：vragen → vraag。和 probleem（麻烦）不同，vraag 是要人回答的问题。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik heb een vraag.",
+   "zh": "我有一个问题。"
+  },
+  "bubbles": [
+   {
+    "nl": "probleem",
+    "relation": "易混词",
+    "why": "vraag 要回答，probleem 要解决"
+   },
+   {
+    "nl": "herhalen",
+    "relation": "场合",
+    "why": "有问题可以请人 herhalen"
+   }
+  ]
+ },
+ {
+  "id": "word-probleem",
+  "nl": "probleem",
+  "article": "het",
+  "zh": "问题",
+  "en": "problem",
+  "level": "A0",
+  "days": [],
+  "memoryPath": {
+   "strategy": "english-bridge",
+   "strategyZh": "英文桥梁",
+   "steps": [
+    {
+     "label": "英文桥梁",
+     "text": "probleem ≈ problem，长音 ee。"
+    },
+    {
+     "label": "差异提醒",
+     "text": "冠词是 het probleem。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Geen probleem!",
+   "zh": "没问题！"
+  },
+  "bubbles": [
+   {
+    "nl": "geen probleem",
+    "relation": "常用搭配",
+    "why": "没问题"
+   },
+   {
+    "nl": "vraag",
+    "relation": "易混词",
+    "why": "probleem 要解决，vraag 要回答"
+   }
+  ]
+ },
+ {
+  "id": "word-herhalen",
+  "nl": "herhalen",
+  "article": "",
+  "zh": "重复",
+  "en": "repeat",
+  "level": "A0",
+  "days": [],
+  "memoryPath": {
+   "strategy": "word-formation",
+   "strategyZh": "构词",
+   "steps": [
+    {
+     "label": "基础词",
+     "text": "halen（拿、取）"
+    },
+    {
+     "label": "词形怎么长出来",
+     "text": "前缀 her- = 再：her + halen = 再拿一次 = 重复，像英文 re-。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Kunt u dat herhalen?",
+   "zh": "您能再说一遍吗？"
+  },
+  "bubbles": [
+   {
+    "nl": "nog een keer",
+    "relation": "近义",
+    "why": "nog een keer 再一次"
+   },
+   {
+    "nl": "nogmaals",
+    "relation": "近义",
+    "why": "nogmaals 再一次"
+   },
+   {
+    "nl": "begrijpen",
+    "relation": "场合",
+    "why": "听不懂才请人 herhalen"
+   }
+  ]
+ },
+ {
+  "id": "word-langzaam",
+  "nl": "langzaam",
+  "article": "",
+  "zh": "慢一点/慢的",
+  "en": "slowly / slow",
+  "level": "A0",
+  "days": [
+   "A0 第13天",
+   "A1 第34天"
+  ],
+  "memoryPath": {
+   "strategy": "word-formation",
+   "strategyZh": "构词",
+   "steps": [
+    {
+     "label": "基础词",
+     "text": "lang（长）"
+    },
+    {
+     "label": "词形怎么长出来",
+     "text": "lang + 后缀 -zaam：拖得长长的 = 慢。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Kunt u langzaam praten?",
+   "zh": "您能说慢一点吗？"
+  },
+  "bubbles": [
+   {
+    "nl": "snel",
+    "relation": "反义",
+    "why": "langzaam 慢，snel 快"
+   },
+   {
+    "nl": "herhalen",
+    "relation": "场合",
+    "why": "听不懂时请人 langzaam 和 herhalen"
+   }
+  ]
+ },
+ {
+  "id": "word-alstublieft",
+  "nl": "alstublieft",
+  "article": "",
+  "zh": "请",
+  "en": "please",
+  "level": "A0",
+  "days": [
+   "A0 第13天",
+   "A1 第34天"
+  ],
+  "memoryPath": {
+   "strategy": "fixed-expression",
+   "strategyZh": "固定表达",
+   "steps": [
+    {
+     "label": "表达功能",
+     "text": "对“您”说的“请/给您”。在店里、对陌生人用。"
+    },
+    {
+     "label": "记忆重点",
+     "text": "als-t-u-blieft：中间的 u 就是“您”。熟人之间用 alsjeblieft。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Hier is uw kaart, alstublieft.",
+   "zh": "这是您的卡，请拿好。"
+  },
+  "bubbles": [
+   {
+    "nl": "alsjeblieft",
+    "relation": "熟人形式",
+    "why": "对 jij 用 alsjeblieft"
+   },
+   {
+    "nl": "u",
+    "relation": "词族",
+    "why": "里面的 u 是“您”"
+   }
+  ]
+ },
+ {
+  "id": "word-helpen",
+  "nl": "helpen",
+  "article": "",
+  "zh": "帮助",
+  "en": "help",
+  "level": "A0",
+  "days": [],
+  "memoryPath": {
+   "strategy": "english-bridge",
+   "strategyZh": "英文桥梁",
+   "steps": [
+    {
+     "label": "英文桥梁",
+     "text": "helpen ≈ help。"
+    },
+    {
+     "label": "差异提醒",
+     "text": "“帮助”这个名词是 hulp，不是 help。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Kunt u mij helpen?",
+   "zh": "您能帮我吗？"
+  },
+  "bubbles": [
+   {
+    "nl": "kunt u",
+    "relation": "常用搭配",
+    "why": "Kunt u mij helpen?"
+   },
+   {
+    "nl": "bedankt",
+    "relation": "回应",
+    "why": "被帮助后说 bedankt"
+   }
+  ]
+ },
+ {
+  "id": "word-kunt-u",
+  "nl": "kunt u",
+  "article": "",
+  "zh": "您可以吗",
+  "en": "can you",
+  "level": "A0",
+  "days": [
+   "A0 第13天",
+   "A1 第35天"
+  ],
+  "memoryPath": {
+   "strategy": "phrase-based",
+   "strategyZh": "整块表达",
+   "steps": [
+    {
+     "label": "记忆入口",
+     "text": "Kunt u ...? = 您能……吗？最礼貌的请求开头。"
+    },
+    {
+     "label": "为什么这样记",
+     "text": "kunt 是 kunnen（能）的形式，≈ can you。后面直接接动词原形。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Kunt u dat herhalen?",
+   "zh": "您能再说一遍吗？"
+  },
+  "bubbles": [
+   {
+    "nl": "kan",
+    "relation": "同一动词",
+    "why": "ik kan / u kunt"
+   },
+   {
+    "nl": "helpen",
+    "relation": "常用搭配",
+    "why": "Kunt u mij helpen?"
+   },
+   {
+    "nl": "u",
+    "relation": "词族",
+    "why": "u = 您"
+   }
+  ]
+ },
+ {
+  "id": "word-nog-een-keer",
+  "nl": "nog een keer",
+  "article": "",
+  "zh": "再一次",
+  "en": "one more time",
+  "level": "A0",
+  "days": [
+   "A0 第13天",
+   "A1 第35天"
+  ],
+  "memoryPath": {
+   "strategy": "phrase-based",
+   "strategyZh": "整块表达",
+   "steps": [
+    {
+     "label": "记忆入口",
+     "text": "nog（再）+ een keer（一次）= 再一次。"
+    },
+    {
+     "label": "为什么这样记",
+     "text": "听不懂或想再练时整句说：Nog een keer, alstublieft."
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Nog een keer, alstublieft.",
+   "zh": "请再来一次。"
+  },
+  "bubbles": [
+   {
+    "nl": "nogmaals",
+    "relation": "近义",
+    "why": "nogmaals 更书面"
+   },
+   {
+    "nl": "herhalen",
+    "relation": "近义",
+    "why": "herhalen 重复"
+   }
+  ]
+ },
+ {
+  "id": "word-zeggen",
+  "nl": "zeggen",
+  "article": "",
+  "zh": "说",
+  "en": "say",
+  "level": "A0",
+  "days": [
+   "A0 第13天",
+   "A1 第35天"
+  ],
+  "memoryPath": {
+   "strategy": "english-bridge",
+   "strategyZh": "英文桥梁",
+   "steps": [
+    {
+     "label": "英文桥梁",
+     "text": "zeggen ≈ say，z 对 s。"
+    },
+    {
+     "label": "差异提醒",
+     "text": "说具体内容用 zeggen；说一种语言用 spreken。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Wat zegt u?",
+   "zh": "您说什么？"
+  },
+  "bubbles": [
+   {
+    "nl": "spreken",
+    "relation": "易混词",
+    "why": "zeggen 说内容，spreken 说语言/讲话"
+   },
+   {
+    "nl": "zeg maar",
+    "relation": "常用搭配",
+    "why": "Zeg maar. 你说吧"
+   }
+  ]
+ },
+ {
+  "id": "word-leuk",
+  "nl": "leuk",
+  "article": "",
+  "zh": "有趣/好",
+  "en": "nice/fun",
+  "level": "A0",
+  "days": [
+   "A0 第13天",
+   "A1 第36天"
+  ],
+  "memoryPath": {
+   "strategy": "meaning-contrast",
+   "strategyZh": "词义对比",
+   "steps": [
+    {
+     "label": "词义对比",
+     "text": "leuk = 好玩、令人愉快的；goed = 好的、对的。"
+    },
+    {
+     "label": "差异提醒",
+     "text": "说活动、人、东西有意思用 leuk：Leuk! 太好了！"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Dat is leuk!",
+   "zh": "那真好！"
+  },
+  "bubbles": [
+   {
+    "nl": "goed",
+    "relation": "易混词",
+    "why": "goed 质量好，leuk 有趣愉快"
+   },
+   {
+    "nl": "blij",
+    "relation": "近义场景",
+    "why": "leuk 的事让人 blij"
+   }
+  ]
+ },
+ {
+  "id": "word-deur",
+  "nl": "deur",
+  "article": "de",
+  "zh": "门",
+  "en": "door",
+  "level": "A0",
+  "days": [
+   "A0 第13天",
+   "A1 第36天"
+  ],
+  "memoryPath": {
+   "strategy": "english-bridge",
+   "strategyZh": "英文桥梁",
+   "steps": [
+    {
+     "label": "英文桥梁",
+     "text": "deur ≈ door，d 开头 r 结尾都对得上。"
+    },
+    {
+     "label": "差异提醒",
+     "text": "eu 读“额”的圆唇音；冠词 de deur。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Doe de deur dicht, alsjeblieft.",
+   "zh": "请把门关上。"
+  },
+  "bubbles": [
+   {
+    "nl": "open",
+    "relation": "常见状态",
+    "why": "de deur is open"
+   },
+   {
+    "nl": "sluiten",
+    "relation": "常见动作",
+    "why": "de deur sluiten 关门"
+   }
+  ]
+ },
+ {
+  "id": "word-ijs",
+  "nl": "ijs",
+  "article": "het",
+  "zh": "冰",
+  "en": "ice",
+  "level": "A0",
+  "days": [
+   "A0 第13天",
+   "A1 第36天"
+  ],
+  "memoryPath": {
+   "strategy": "english-bridge",
+   "strategyZh": "英文桥梁",
+   "steps": [
+    {
+     "label": "英文桥梁",
+     "text": "ijs ≈ ice，读音也像“埃斯”。"
+    },
+    {
+     "label": "差异提醒",
+     "text": "ijs 也是“冰淇淋”：een ijsje。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik wil een ijsje.",
+   "zh": "我想要一个冰淇淋。"
+  },
+  "bubbles": [
+   {
+    "nl": "soep",
+    "relation": "反义温度",
+    "why": "ijs 冰的，soep 热的"
+   }
+  ]
+ },
+ {
+  "id": "word-kijken",
+  "nl": "kijken",
+  "article": "",
+  "zh": "看",
+  "en": "look",
+  "level": "A0",
+  "days": [
+   "A0 第13天",
+   "A1 第37天"
+  ],
+  "memoryPath": {
+   "strategy": "verb-sentence",
+   "strategyZh": "动词句中规则",
+   "steps": [
+    {
+     "label": "句中规则",
+     "text": "“看”，有意去看。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "看某样东西用 kijken naar；电视用 tv kijken。偶然“看见”用 zien。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik kijk naar de foto.",
+   "zh": "我在看照片。"
+  },
+  "bubbles": [
+   {
+    "nl": "zien",
+    "relation": "易混词",
+    "why": "kijken 主动看，zien 看见"
+   },
+   {
+    "nl": "kijk hier",
+    "relation": "常用搭配",
+    "why": "Kijk hier! 看这里"
+   }
+  ]
+ },
+ {
+  "id": "word-blij",
+  "nl": "blij",
+  "article": "",
+  "zh": "高兴",
+  "en": "happy",
+  "level": "A0",
+  "days": [
+   "A0 第14天",
+   "A1 第37天"
+  ],
+  "memoryPath": {
+   "strategy": "adjective-rule",
+   "strategyZh": "形容词规则",
+   "steps": [
+    {
+     "label": "形容词类别",
+     "text": "情绪形容词：blij 高兴。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "Ik ben blij. 为什么高兴用 met：blij met het cadeau。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik ben blij.",
+   "zh": "我很高兴。"
+  },
+  "bubbles": [
+   {
+    "nl": "leuk",
+    "relation": "近义场景",
+    "why": "leuk 的事让人 blij"
+   }
+  ]
+ },
+ {
+  "id": "word-kom-uit",
+  "nl": "kom uit",
+  "article": "",
+  "zh": "来自",
+  "en": "come from",
+  "level": "A0",
+  "days": [
+   "A0 第2天",
+   "A0 第18天",
+   "A1 第2天",
+   "B1 第2天"
+  ],
+  "memoryPath": {
+   "strategy": "phrase-based",
+   "strategyZh": "整块表达",
+   "steps": [
+    {
+     "label": "记忆入口",
+     "text": "Ik kom uit + 国家 = 我来自……"
+    },
+    {
+     "label": "为什么这样记",
+     "text": "kom（来）+ uit（从里面出来），和 come from 一样。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik kom uit China.",
+   "zh": "我来自中国。"
+  },
+  "bubbles": [
+   {
+    "nl": "komen",
+    "relation": "动词原形",
+    "why": "komen"
+   },
+   {
+    "nl": "uit",
+    "relation": "搭配词",
+    "why": "uit 从……"
+   },
+   {
+    "nl": "woon in",
+    "relation": "同类",
+    "why": "自我介绍：kom uit / woon in"
+   }
+  ]
+ },
+ {
+  "id": "word-woon-in",
+  "nl": "woon in",
+  "article": "",
+  "zh": "住在",
+  "en": "live in",
+  "level": "A0",
+  "days": [
+   "A0 第2天",
+   "A0 第18天",
+   "A1 第2天",
+   "B1 第2天"
+  ],
+  "memoryPath": {
+   "strategy": "phrase-based",
+   "strategyZh": "整块表达",
+   "steps": [
+    {
+     "label": "记忆入口",
+     "text": "Ik woon in + 地方 = 我住在……"
+    },
+    {
+     "label": "为什么这样记",
+     "text": "woon 是 wonen 的“我”形式，in 和英文 in 一样。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik woon in Delft.",
+   "zh": "我住在代尔夫特。"
+  },
+  "bubbles": [
+   {
+    "nl": "wonen",
+    "relation": "动词原形",
+    "why": "wonen"
+   },
+   {
+    "nl": "kom uit",
+    "relation": "同类",
+    "why": "自我介绍：kom uit / woon in"
+   }
+  ]
+ },
+ {
+  "id": "word-eenentwintig",
+  "nl": "eenentwintig",
+  "article": "",
+  "zh": "二十一",
+  "en": "twenty-one",
+  "level": "A0",
+  "days": [
+   "A0 第7天",
+   "A1 第37天"
+  ],
+  "memoryPath": {
+   "strategy": "category-rule",
+   "strategyZh": "类别规则",
+   "steps": [
+    {
+     "label": "先看类别",
+     "text": "21 = een + en + twintig：先说个位，再说“和”，再说十位。"
+    },
+    {
+     "label": "别混淆",
+     "text": "顺序和中文、英文都相反，像德语。写成一个词。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik ben eenentwintig.",
+   "zh": "我二十一岁。"
+  },
+  "bubbles": [
+   {
+    "nl": "een",
+    "relation": "构词",
+    "why": "个位 een"
+   },
+   {
+    "nl": "twintig",
+    "relation": "构词",
+    "why": "十位 twintig"
+   },
+   {
+    "nl": "tweeëntwintig",
+    "relation": "同类",
+    "why": "22 同样规则"
+   }
+  ]
+ },
+ {
+  "id": "word-tweeentwintig",
+  "nl": "tweeëntwintig",
+  "article": "",
+  "zh": "二十二",
+  "en": "twenty-two",
+  "level": "A0",
+  "days": [
+   "A0 第7天",
+   "A1 第38天"
+  ],
+  "memoryPath": {
+   "strategy": "category-rule",
+   "strategyZh": "类别规则",
+   "steps": [
+    {
+     "label": "先看类别",
+     "text": "22 = twee + en + twintig，个位在前。"
+    },
+    {
+     "label": "别混淆",
+     "text": "ee 和 en 之间加两点：tweeën，读音分开。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Bus tweeëntwintig komt zo.",
+   "zh": "22 路公交马上来。"
+  },
+  "bubbles": [
+   {
+    "nl": "eenentwintig",
+    "relation": "同类",
+    "why": "21 同样规则"
+   },
+   {
+    "nl": "twee",
+    "relation": "构词",
+    "why": "个位 twee"
+   }
+  ]
+ },
+ {
+  "id": "word-dertig",
+  "nl": "dertig",
+  "article": "",
+  "zh": "三十",
+  "en": "thirty",
+  "level": "A0",
+  "days": [
+   "A0 第7天",
+   "A1 第38天"
+  ],
+  "memoryPath": {
+   "strategy": "category-rule",
+   "strategyZh": "类别规则",
+   "steps": [
+    {
+     "label": "先看类别",
+     "text": "30 = der + tig，和 dertien 一样用 der。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Het kost dertig euro.",
+   "zh": "这个三十欧元。"
+  },
+  "bubbles": [
+   {
+    "nl": "dertien",
+    "relation": "同类",
+    "why": "der + tien"
+   },
+   {
+    "nl": "drie",
+    "relation": "构词",
+    "why": "drie → der"
+   }
+  ]
+ },
+ {
+  "id": "word-veertig",
+  "nl": "veertig",
+  "article": "",
+  "zh": "四十",
+  "en": "forty",
+  "level": "A0",
+  "days": [
+   "A0 第7天",
+   "A1 第38天"
+  ],
+  "memoryPath": {
+   "strategy": "category-rule",
+   "strategyZh": "类别规则",
+   "steps": [
+    {
+     "label": "先看类别",
+     "text": "40 = veer + tig，和 veertien 一样用 veer。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik werk veertig uur per week.",
+   "zh": "我每周工作四十小时。"
+  },
+  "bubbles": [
+   {
+    "nl": "veertien",
+    "relation": "同类",
+    "why": "veer + tien"
+   },
+   {
+    "nl": "vier",
+    "relation": "构词",
+    "why": "vier → veer"
+   }
+  ]
+ },
+ {
+  "id": "word-vijftig",
+  "nl": "vijftig",
+  "article": "",
+  "zh": "五十",
+  "en": "fifty",
+  "level": "A0",
+  "days": [
+   "A0 第7天",
+   "A1 第39天"
+  ],
+  "memoryPath": {
+   "strategy": "category-rule",
+   "strategyZh": "类别规则",
+   "steps": [
+    {
+     "label": "先看类别",
+     "text": "50 = vijf + tig。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Vijftig procent korting!",
+   "zh": "五折！"
+  },
+  "bubbles": [
+   {
+    "nl": "vijf",
+    "relation": "构词",
+    "why": "vijf + tig"
+   },
+   {
+    "nl": "vijftien",
+    "relation": "同类",
+    "why": "vijf + tien"
+   }
+  ]
+ },
+ {
+  "id": "word-zestig",
+  "nl": "zestig",
+  "article": "",
+  "zh": "六十",
+  "en": "sixty",
+  "level": "A0",
+  "days": [
+   "A0 第8天",
+   "A1 第39天"
+  ],
+  "memoryPath": {
+   "strategy": "category-rule",
+   "strategyZh": "类别规则",
+   "steps": [
+    {
+     "label": "先看类别",
+     "text": "60 = zes + tig。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Een uur heeft zestig minuten.",
+   "zh": "一小时有六十分钟。"
+  },
+  "bubbles": [
+   {
+    "nl": "zes",
+    "relation": "构词",
+    "why": "zes + tig"
+   },
+   {
+    "nl": "zestien",
+    "relation": "同类",
+    "why": "zes + tien"
+   }
+  ]
+ },
+ {
+  "id": "word-zeventig",
+  "nl": "zeventig",
+  "article": "",
+  "zh": "七十",
+  "en": "seventy",
+  "level": "A0",
+  "days": [
+   "A0 第8天",
+   "A1 第39天"
+  ],
+  "memoryPath": {
+   "strategy": "category-rule",
+   "strategyZh": "类别规则",
+   "steps": [
+    {
+     "label": "先看类别",
+     "text": "70 = zeven + tig。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Mijn opa is zeventig.",
+   "zh": "我爷爷七十岁。"
+  },
+  "bubbles": [
+   {
+    "nl": "zeven",
+    "relation": "构词",
+    "why": "zeven + tig"
+   },
+   {
+    "nl": "zeventien",
+    "relation": "同类",
+    "why": "zeven + tien"
+   }
+  ]
+ },
+ {
+  "id": "word-tachtig",
+  "nl": "tachtig",
+  "article": "",
+  "zh": "八十",
+  "en": "eighty",
+  "level": "A0",
+  "days": [
+   "A0 第8天",
+   "A1 第40天"
+  ],
+  "memoryPath": {
+   "strategy": "category-rule",
+   "strategyZh": "类别规则",
+   "steps": [
+    {
+     "label": "先看类别",
+     "text": "80 = t + acht + ig。"
+    },
+    {
+     "label": "别混淆",
+     "text": "唯一前面多一个 t 的整十数，不是 achtig。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Het kost tachtig euro.",
+   "zh": "这个八十欧元。"
+  },
+  "bubbles": [
+   {
+    "nl": "acht",
+    "relation": "构词",
+    "why": "acht → tachtig"
+   },
+   {
+    "nl": "achttien",
+    "relation": "同类",
+    "why": "acht + tien"
+   }
+  ]
+ },
+ {
+  "id": "word-negentig",
+  "nl": "negentig",
+  "article": "",
+  "zh": "九十",
+  "en": "ninety",
+  "level": "A0",
+  "days": [
+   "A0 第8天",
+   "A1 第40天"
+  ],
+  "memoryPath": {
+   "strategy": "category-rule",
+   "strategyZh": "类别规则",
+   "steps": [
+    {
+     "label": "先看类别",
+     "text": "90 = negen + tig。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Mijn oma is negentig.",
+   "zh": "我奶奶九十岁。"
+  },
+  "bubbles": [
+   {
+    "nl": "negen",
+    "relation": "构词",
+    "why": "negen + tig"
+   },
+   {
+    "nl": "negentien",
+    "relation": "同类",
+    "why": "negen + tien"
+   }
+  ]
+ },
+ {
+  "id": "word-honderd",
+  "nl": "honderd",
+  "article": "",
+  "zh": "一百",
+  "en": "hundred",
+  "level": "A0",
+  "days": [
+   "A0 第8天",
+   "A1 第40天"
+  ],
+  "memoryPath": {
+   "strategy": "category-rule",
+   "strategyZh": "类别规则",
+   "steps": [
+    {
+     "label": "先看类别",
+     "text": "100，honderd ≈ hundred。"
+    },
+    {
+     "label": "类别规则",
+     "text": "说“一百”不加 een：honderd euro，不是 een honderd。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Het kost honderd euro.",
+   "zh": "这个一百欧元。"
+  },
+  "bubbles": [
+   {
+    "nl": "tien",
+    "relation": "同类",
+    "why": "10 → 100"
+   },
+   {
+    "nl": "negentig",
+    "relation": "同类",
+    "why": "90 → 100"
+   }
+  ]
+ },
+ {
+  "id": "word-mens",
+  "nl": "mens",
+  "article": "de",
+  "zh": "人",
+  "en": "person",
+  "level": "A0",
+  "days": [
+   "A0 第2天",
+   "A0 第18天",
+   "A1 第3天",
+   "B1 第2天"
+  ],
+  "memoryPath": {
+   "strategy": "no-strong-association",
+   "strategyZh": "第一生活画面",
+   "steps": [
+    {
+     "label": "第一生活画面",
+     "text": "泛指一个“人”，不分男女老少。街上来来往往的都是 mensen。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Er zijn veel mensen in de stad.",
+   "zh": "城里有很多人。"
+  },
+  "bubbles": [
+   {
+    "nl": "persoon",
+    "relation": "近义",
+    "why": "persoon 更像“某一个人/每人”，mens 是“人类的人”"
+   },
+   {
+    "nl": "man",
+    "relation": "下位词",
+    "why": "man 男人"
+   },
+   {
+    "nl": "vrouw",
+    "relation": "下位词",
+    "why": "vrouw 女人"
+   }
+  ]
+ },
+ {
+  "id": "word-man",
+  "nl": "man",
+  "article": "de",
+  "zh": "男人",
+  "en": "man",
+  "level": "A0",
+  "days": [],
+  "memoryPath": {
+   "strategy": "english-bridge",
+   "strategyZh": "英文桥梁",
+   "steps": [
+    {
+     "label": "英文桥梁",
+     "text": "man 和英文一样：男人。"
+    },
+    {
+     "label": "差异提醒",
+     "text": "也可以是“丈夫”：mijn man。复数 mannen。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Die man is mijn buurman.",
+   "zh": "那个男人是我的邻居。"
+  },
+  "bubbles": [
+   {
+    "nl": "vrouw",
+    "relation": "反义",
+    "why": "man 男人，vrouw 女人"
+   },
+   {
+    "nl": "jongen",
+    "relation": "同类",
+    "why": "jongen 男孩 → man 男人"
+   }
+  ]
+ },
+ {
+  "id": "word-vrouw",
+  "nl": "vrouw",
+  "article": "de",
+  "zh": "女人",
+  "en": "woman",
+  "level": "A0",
+  "days": [],
+  "memoryPath": {
+   "strategy": "no-strong-association",
+   "strategyZh": "第一生活画面",
+   "steps": [
+    {
+     "label": "第一生活画面",
+     "text": "成年女性；说 mijn vrouw 就是“我妻子”。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Mijn vrouw werkt in Utrecht.",
+   "zh": "我妻子在乌得勒支工作。"
+  },
+  "bubbles": [
+   {
+    "nl": "man",
+    "relation": "反义",
+    "why": "vrouw 女人，man 男人"
+   },
+   {
+    "nl": "meisje",
+    "relation": "同类",
+    "why": "meisje 女孩 → vrouw 女人"
+   }
+  ]
+ },
+ {
+  "id": "word-kind",
+  "nl": "kind",
+  "article": "het",
+  "zh": "孩子",
+  "en": "child",
+  "level": "A0",
+  "days": [],
+  "memoryPath": {
+   "strategy": "english-bridge",
+   "strategyZh": "英文桥梁",
+   "steps": [
+    {
+     "label": "英文桥梁",
+     "text": "kind ≈ kindergarten 里的 kind（德语来源）：孩子。"
+    },
+    {
+     "label": "差异提醒",
+     "text": "冠词 het kind；复数 kinderen，不是 kinds。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik heb twee kinderen.",
+   "zh": "我有两个孩子。"
+  },
+  "bubbles": [
+   {
+    "nl": "baby",
+    "relation": "同类",
+    "why": "baby → kind"
+   },
+   {
+    "nl": "meisje",
+    "relation": "下位词",
+    "why": "meisje 女孩"
+   },
+   {
+    "nl": "jongen",
+    "relation": "下位词",
+    "why": "jongen 男孩"
+   }
+  ]
+ },
+ {
+  "id": "word-leraar",
+  "nl": "leraar",
+  "article": "de",
+  "zh": "老师",
+  "en": "teacher",
+  "level": "A0",
+  "days": [
+   "A0 第2天",
+   "A0 第18天",
+   "A1 第3天",
+   "B1 第2天"
+  ],
+  "memoryPath": {
+   "strategy": "word-formation",
+   "strategyZh": "构词",
+   "steps": [
+    {
+     "label": "基础词",
+     "text": "leraar 来自 leren（教/学）。"
+    },
+    {
+     "label": "词形怎么长出来",
+     "text": "leren + -aar（做这件事的人）= 教的人。女老师是 lerares。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Mijn leraar spreekt langzaam.",
+   "zh": "我的老师说话很慢。"
+  },
+  "bubbles": [
+   {
+    "nl": "student",
+    "relation": "对应",
+    "why": "leraar 教，student 学"
+   },
+   {
+    "nl": "schrift",
+    "relation": "同场景",
+    "why": "课堂用品"
+   }
+  ]
+ },
+ {
+  "id": "word-student",
+  "nl": "student",
+  "article": "de",
+  "zh": "学生",
+  "en": "student",
+  "level": "A0",
+  "days": [
+   "A0 第2天",
+   "A0 第18天",
+   "A1 第3天",
+   "B1 第3天"
+  ],
+  "memoryPath": {
+   "strategy": "english-bridge",
+   "strategyZh": "英文桥梁",
+   "steps": [
+    {
+     "label": "英文桥梁",
+     "text": "student 和英文一样。"
+    },
+    {
+     "label": "差异提醒",
+     "text": "荷兰语主要指大学生；中小学生是 leerling。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik ben student.",
+   "zh": "我是学生。"
+  },
+  "bubbles": [
+   {
+    "nl": "leraar",
+    "relation": "对应",
+    "why": "student 学，leraar 教"
+   }
+  ]
+ },
+ {
+  "id": "word-luisteren",
+  "nl": "luisteren",
+  "article": "",
+  "zh": "听",
+  "en": "listen",
+  "level": "A0",
+  "days": [
+   "A0 第4天",
+   "A0 第18天",
+   "A1 第4天",
+   "B1 第3天"
+  ],
+  "memoryPath": {
+   "strategy": "english-bridge",
+   "strategyZh": "英文桥梁",
+   "steps": [
+    {
+     "label": "英文桥梁",
+     "text": "luisteren ≈ listen，中间都有 st。"
+    },
+    {
+     "label": "差异提醒",
+     "text": "听某样东西要加 naar：luisteren naar muziek。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik luister naar de leraar.",
+   "zh": "我在听老师讲。"
+  },
+  "bubbles": [
+   {
+    "nl": "kijken",
+    "relation": "同类",
+    "why": "luisteren naar / kijken naar 都要带 naar"
+   },
+   {
+    "nl": "lezen",
+    "relation": "同类",
+    "why": "听说读写：luisteren、spreken、lezen、schrijven"
+   }
+  ]
+ },
+ {
+  "id": "word-lezen",
+  "nl": "lezen",
+  "article": "",
+  "zh": "读",
+  "en": "read",
+  "level": "A0",
+  "days": [
+   "A0 第4天",
+   "A0 第18天",
+   "A1 第4天",
+   "B1 第3天"
+  ],
+  "memoryPath": {
+   "strategy": "verb-sentence",
+   "strategyZh": "动词句中规则",
+   "steps": [
+    {
+     "label": "句中规则",
+     "text": "“读”。ik lees：z 变 s，长音 ee 写一个 e 也读长。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "een boek lezen、de tekst lezen。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik lees een boek.",
+   "zh": "我在读书。"
+  },
+  "bubbles": [
+   {
+    "nl": "boek",
+    "relation": "常见对象",
+    "why": "een boek lezen"
+   },
+   {
+    "nl": "schrijven",
+    "relation": "同类",
+    "why": "读和写"
+   }
+  ]
+ },
+ {
+  "id": "word-schrijven",
+  "nl": "schrijven",
+  "article": "",
+  "zh": "写",
+  "en": "write",
+  "level": "A0",
+  "days": [
+   "A0 第4天",
+   "A0 第19天",
+   "A1 第4天",
+   "B1 第3天"
+  ],
+  "memoryPath": {
+   "strategy": "verb-sentence",
+   "strategyZh": "动词句中规则",
+   "steps": [
+    {
+     "label": "句中规则",
+     "text": "“写”。ik schrijf：v 变 f。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "名词 schrift（本子）也来自这个词。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik schrijf mijn naam.",
+   "zh": "我写我的名字。"
+  },
+  "bubbles": [
+   {
+    "nl": "pen",
+    "relation": "常用工具",
+    "why": "met een pen schrijven"
+   },
+   {
+    "nl": "lezen",
+    "relation": "同类",
+    "why": "读和写"
+   },
+   {
+    "nl": "schrift",
+    "relation": "词族",
+    "why": "schrift 本子也来自“写”"
+   }
+  ]
+ },
+ {
+  "id": "word-klikken",
+  "nl": "klikken",
+  "article": "",
+  "zh": "点击",
+  "en": "click",
+  "level": "A0",
+  "days": [
+   "A0 第4天",
+   "A0 第19天",
+   "A1 第5天",
+   "B1 第4天"
+  ],
+  "memoryPath": {
+   "strategy": "english-bridge",
+   "strategyZh": "英文桥梁",
+   "steps": [
+    {
+     "label": "英文桥梁",
+     "text": "klikken ≈ click。"
+    },
+    {
+     "label": "差异提醒",
+     "text": "点哪里用 op：Klik op de knop。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Klik hier.",
+   "zh": "点这里。"
+  },
+  "bubbles": [
+   {
+    "nl": "app",
+    "relation": "同场景",
+    "why": "在 app 里 klikken"
+   }
+  ]
+ },
+ {
+  "id": "word-beginnen",
+  "nl": "beginnen",
+  "article": "",
+  "zh": "开始",
+  "en": "start",
+  "level": "A0",
+  "days": [
+   "A0 第4天",
+   "A0 第19天",
+   "A1 第5天",
+   "B1 第4天"
+  ],
+  "memoryPath": {
+   "strategy": "english-bridge",
+   "strategyZh": "英文桥梁",
+   "steps": [
+    {
+     "label": "英文桥梁",
+     "text": "beginnen ≈ begin。"
+    },
+    {
+     "label": "差异提醒",
+     "text": "ik begin，开始做什么用 met：beginnen met de les。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "De les begint om negen uur.",
+   "zh": "课九点开始。"
+  },
+  "bubbles": [
+   {
+    "nl": "stoppen",
+    "relation": "反义",
+    "why": "beginnen 开始，stoppen 停止"
+   },
+   {
+    "nl": "klaar",
+    "relation": "反义场景",
+    "why": "开始 → 做完 klaar"
+   }
+  ]
+ },
+ {
+  "id": "word-stoppen",
+  "nl": "stoppen",
+  "article": "",
+  "zh": "停止",
+  "en": "stop",
+  "level": "A0",
+  "days": [
+   "A0 第4天",
+   "A0 第19天",
+   "A1 第5天",
+   "B1 第4天"
+  ],
+  "memoryPath": {
+   "strategy": "english-bridge",
+   "strategyZh": "英文桥梁",
+   "steps": [
+    {
+     "label": "英文桥梁",
+     "text": "stoppen ≈ stop。"
+    },
+    {
+     "label": "差异提醒",
+     "text": "ik stop；“停止做某事”用 stoppen met。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "De bus stopt hier.",
+   "zh": "公交车在这儿停。"
+  },
+  "bubbles": [
+   {
+    "nl": "beginnen",
+    "relation": "反义",
+    "why": "stoppen 停，beginnen 开始"
+   },
+   {
+    "nl": "wacht",
+    "relation": "近义",
+    "why": "wacht! 等等"
+   }
+  ]
+ },
+ {
+  "id": "word-open",
+  "nl": "open",
+  "article": "",
+  "zh": "打开",
+  "en": "open",
+  "level": "A0",
+  "days": [
+   "A0 第4天",
+   "A0 第19天",
+   "A1 第6天",
+   "B1 第4天"
+  ],
+  "memoryPath": {
+   "strategy": "english-bridge",
+   "strategyZh": "英文桥梁",
+   "steps": [
+    {
+     "label": "英文桥梁",
+     "text": "open 和英文一样：开着的。"
+    },
+    {
+     "label": "差异提醒",
+     "text": "“打开”这个动作是 openen 或 opendoen。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "De winkel is open.",
+   "zh": "商店开着。"
+  },
+  "bubbles": [
+   {
+    "nl": "sluiten",
+    "relation": "反义",
+    "why": "open 开，sluiten 关"
+   },
+   {
+    "nl": "deur",
+    "relation": "常见对象",
+    "why": "de deur is open"
+   }
+  ]
+ },
+ {
+  "id": "word-sluiten",
+  "nl": "sluiten",
+  "article": "",
+  "zh": "关闭",
+  "en": "close",
+  "level": "A0",
+  "days": [
+   "A0 第4天",
+   "A0 第19天",
+   "A1 第6天",
+   "B1 第5天"
+  ],
+  "memoryPath": {
+   "strategy": "verb-sentence",
+   "strategyZh": "动词句中规则",
+   "steps": [
+    {
+     "label": "句中规则",
+     "text": "“关上/打烊”。ik sluit。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "De winkel sluit om zes uur. 口语关门也说 dichtdoen。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik sluit de deur.",
+   "zh": "我把门关上。"
+  },
+  "bubbles": [
+   {
+    "nl": "open",
+    "relation": "反义",
+    "why": "sluiten 关，open 开"
+   },
+   {
+    "nl": "deur",
+    "relation": "常见对象",
+    "why": "de deur sluiten"
+   }
+  ]
+ },
+ {
+  "id": "word-nogmaals",
+  "nl": "nogmaals",
+  "article": "",
+  "zh": "再一次",
+  "en": "again",
+  "level": "A0",
+  "days": [
+   "A0 第5天",
+   "A0 第19天",
+   "A1 第6天",
+   "B1 第5天"
+  ],
+  "memoryPath": {
+   "strategy": "word-breakdown",
+   "strategyZh": "拆词",
+   "steps": [
+    {
+     "label": "拆开看",
+     "text": "nog（还）+ maals（次）"
+    },
+    {
+     "label": "意思怎么合起来",
+     "text": "“还有一次”= 再一次，比 nog een keer 更书面。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Nogmaals bedankt!",
+   "zh": "再次感谢！"
+  },
+  "bubbles": [
+   {
+    "nl": "nog een keer",
+    "relation": "近义",
+    "why": "口语说 nog een keer"
+   },
+   {
+    "nl": "herhalen",
+    "relation": "近义",
+    "why": "herhalen 重复"
+   }
+  ]
+ },
+ {
+  "id": "word-samen",
+  "nl": "samen",
+  "article": "",
+  "zh": "一起",
+  "en": "together",
+  "level": "A0",
+  "days": [
+   "A0 第5天",
+   "A0 第19天",
+   "A1 第7天",
+   "B1 第5天"
+  ],
+  "memoryPath": {
+   "strategy": "function-word",
+   "strategyZh": "功能词",
+   "steps": [
+    {
+     "label": "句中作用",
+     "text": "“一起”，放在动词后面。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "和 alleen（独自）成对：We eten samen / Ik eet alleen。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "We eten samen.",
+   "zh": "我们一起吃饭。"
+  },
+  "bubbles": [
+   {
+    "nl": "alleen",
+    "relation": "反义",
+    "why": "samen 一起，alleen 独自"
+   },
+   {
+    "nl": "vriend",
+    "relation": "场合",
+    "why": "met vrienden samen"
+   }
+  ]
+ },
+ {
+  "id": "word-alleen",
+  "nl": "alleen",
+  "article": "",
+  "zh": "独自",
+  "en": "alone",
+  "level": "A0",
+  "days": [
+   "A0 第5天",
+   "A0 第19天",
+   "A1 第7天",
+   "B1 第5天"
+  ],
+  "memoryPath": {
+   "strategy": "word-breakdown",
+   "strategyZh": "拆词",
+   "steps": [
+    {
+     "label": "拆开看",
+     "text": "al（全）+ een（一）"
+    },
+    {
+     "label": "意思怎么合起来",
+     "text": "全然一个 = 独自，和英文 alone（all + one）完全一样的构造。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik woon alleen.",
+   "zh": "我一个人住。"
+  },
+  "bubbles": [
+   {
+    "nl": "samen",
+    "relation": "反义",
+    "why": "alleen 独自，samen 一起"
+   },
+   {
+    "nl": "een",
+    "relation": "拆词部件",
+    "why": "een 一"
+   }
+  ]
+ },
+ {
+  "id": "word-ga",
+  "nl": "ga",
+  "article": "",
+  "zh": "去",
+  "en": "go",
+  "level": "A0",
+  "days": [
+   "A0 第14天",
+   "A1 第41天"
+  ],
+  "memoryPath": {
+   "strategy": "verb-infinitive",
+   "strategyZh": "动词原形",
+   "steps": [
+    {
+     "label": "回到原形",
+     "text": "ga 是 gaan（去）的变位：ik ga。"
+    },
+    {
+     "label": "变位规则",
+     "text": "ik ga、jij gaat、hij gaat、wij gaan。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik ga naar huis.",
+   "zh": "我回家。"
+  },
+  "bubbles": [
+   {
+    "nl": "ga naar",
+    "relation": "常用搭配",
+    "why": "ga naar + 地方"
+   },
+   {
+    "nl": "komen",
+    "relation": "反义",
+    "why": "gaan 去，komen 来"
+   }
+  ]
+ },
+ {
+  "id": "word-ga-naar",
+  "nl": "ga naar",
+  "article": "",
+  "zh": "去……",
+  "en": "go to",
+  "level": "A0",
+  "days": [
+   "A0 第14天",
+   "A1 第41天"
+  ],
+  "memoryPath": {
+   "strategy": "phrase-based",
+   "strategyZh": "整块表达",
+   "steps": [
+    {
+     "label": "记忆入口",
+     "text": "Ik ga naar + 地方 = 我去……"
+    },
+    {
+     "label": "为什么这样记",
+     "text": "ga ≈ go，naar ≈ to。去哪里一定带 naar。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik ga naar school.",
+   "zh": "我去学校。"
+  },
+  "bubbles": [
+   {
+    "nl": "ga",
+    "relation": "动词形式",
+    "why": "ik ga"
+   },
+   {
+    "nl": "ga weg",
+    "relation": "同一动词",
+    "why": "ga weg 走开"
+   }
+  ]
+ },
+ {
+  "id": "word-zien",
+  "nl": "zien",
+  "article": "",
+  "zh": "看见",
+  "en": "see",
+  "level": "A0",
+  "days": [
+   "A0 第14天",
+   "A1 第41天"
+  ],
+  "memoryPath": {
+   "strategy": "english-bridge",
+   "strategyZh": "英文桥梁",
+   "steps": [
+    {
+     "label": "英文桥梁",
+     "text": "zien ≈ see，z 对 s。"
+    },
+    {
+     "label": "差异提醒",
+     "text": "zien 是“看见”；主动去看是 kijken。ik zie。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik zie de bus.",
+   "zh": "我看见公交车了。"
+  },
+  "bubbles": [
+   {
+    "nl": "kijken",
+    "relation": "易混词",
+    "why": "zien 看见，kijken 主动看"
+   },
+   {
+    "nl": "tot ziens",
+    "relation": "词族",
+    "why": "tot ziens 里的 ziens 来自 zien"
+   }
+  ]
+ },
+ {
+  "id": "word-wil",
+  "nl": "wil",
+  "article": "",
+  "zh": "想要",
+  "en": "want",
+  "level": "A0",
+  "days": [
+   "A0 第14天",
+   "A1 第42天"
+  ],
+  "memoryPath": {
+   "strategy": "verb-infinitive",
+   "strategyZh": "动词原形",
+   "steps": [
+    {
+     "label": "回到原形",
+     "text": "wil 是 willen（想要）的变位：ik wil。"
+    },
+    {
+     "label": "变位规则",
+     "text": "ik wil、jij wilt、hij wil。后面接名词或动词原形：Ik wil koffie / Ik wil gaan。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik wil een koffie.",
+   "zh": "我想要一杯咖啡。"
+  },
+  "bubbles": [
+   {
+    "nl": "kan",
+    "relation": "同类",
+    "why": "情态动词：wil 想、kan 能"
+   },
+   {
+    "nl": "alsjeblieft",
+    "relation": "常用搭配",
+    "why": "Ik wil ..., alsjeblieft"
+   }
+  ]
+ },
+ {
+  "id": "word-kan",
+  "nl": "kan",
+  "article": "",
+  "zh": "可以/会",
+  "en": "can",
+  "level": "A0",
+  "days": [
+   "A0 第14天",
+   "A1 第42天"
+  ],
+  "memoryPath": {
+   "strategy": "verb-infinitive",
+   "strategyZh": "动词原形",
+   "steps": [
+    {
+     "label": "回到原形",
+     "text": "kan 是 kunnen（能/会）的变位，≈ can。"
+    },
+    {
+     "label": "变位规则",
+     "text": "ik kan、jij/u kunt、hij kan。后面接动词原形。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik kan morgen komen.",
+   "zh": "我明天能来。"
+  },
+  "bubbles": [
+   {
+    "nl": "kunt u",
+    "relation": "同一动词",
+    "why": "Kunt u...? 您能……吗"
+   },
+   {
+    "nl": "wil",
+    "relation": "同类",
+    "why": "情态动词"
+   }
+  ]
+ },
+ {
+  "id": "word-maken",
+  "nl": "maken",
+  "article": "",
+  "zh": "做",
+  "en": "make",
+  "level": "A0",
+  "days": [
+   "A0 第14天",
+   "A1 第42天"
+  ],
+  "memoryPath": {
+   "strategy": "english-bridge",
+   "strategyZh": "英文桥梁",
+   "steps": [
+    {
+     "label": "英文桥梁",
+     "text": "maken ≈ make。"
+    },
+    {
+     "label": "差异提醒",
+     "text": "ik maak；“做饭”是 eten maken，“做作业”是 huiswerk maken。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik maak eten.",
+   "zh": "我做饭。"
+  },
+  "bubbles": [
+   {
+    "nl": "doen",
+    "relation": "易混词",
+    "why": "maken 做出东西，doen 做事情"
+   },
+   {
+    "nl": "maakt niet uit",
+    "relation": "常用搭配",
+    "why": "没关系"
+   }
+  ]
+ },
+ {
+  "id": "word-doen",
+  "nl": "doen",
+  "article": "",
+  "zh": "做",
+  "en": "do",
+  "level": "A0",
+  "days": [
+   "A0 第14天",
+   "A1 第43天"
+  ],
+  "memoryPath": {
+   "strategy": "english-bridge",
+   "strategyZh": "英文桥梁",
+   "steps": [
+    {
+     "label": "英文桥梁",
+     "text": "doen ≈ do，oe 读“乌”。"
+    },
+    {
+     "label": "差异提醒",
+     "text": "ik doe、hij doet；Wat doe je? 你在做什么？"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Wat doe je vandaag?",
+   "zh": "你今天做什么？"
+  },
+  "bubbles": [
+   {
+    "nl": "maken",
+    "relation": "易混词",
+    "why": "doen 做事情，maken 做出东西"
+   }
+  ]
+ },
+ {
+  "id": "word-klein",
+  "nl": "klein",
+  "article": "",
+  "zh": "小的",
+  "en": "small",
+  "level": "A0",
+  "days": [
+   "A0 第14天",
+   "A1 第43天"
+  ],
+  "memoryPath": {
+   "strategy": "adjective-rule",
+   "strategyZh": "形容词规则",
+   "steps": [
+    {
+     "label": "形容词成对",
+     "text": "klein（小）↔ groot（大）。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "放在 de 词或复数前加 -e：een kleine tas、de kleine kinderen。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik heb een klein huis.",
+   "zh": "我有一个小房子。"
+  },
+  "bubbles": [
+   {
+    "nl": "groot",
+    "relation": "反义",
+    "why": "klein 小，groot 大"
+   },
+   {
+    "nl": "weinig",
+    "relation": "近义场景",
+    "why": "klein 小，weinig 少"
+   }
+  ]
+ },
+ {
+  "id": "word-groot",
+  "nl": "groot",
+  "article": "",
+  "zh": "大的",
+  "en": "big",
+  "level": "A0",
+  "days": [
+   "A0 第15天",
+   "A1 第43天"
+  ],
+  "memoryPath": {
+   "strategy": "english-bridge",
+   "strategyZh": "英文桥梁",
+   "steps": [
+    {
+     "label": "英文桥梁",
+     "text": "groot ≈ great（大的）。"
+    },
+    {
+     "label": "差异提醒",
+     "text": "名词前变 grote：een grote stad。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Amsterdam is een grote stad.",
+   "zh": "阿姆斯特丹是座大城市。"
+  },
+  "bubbles": [
+   {
+    "nl": "klein",
+    "relation": "反义",
+    "why": "groot 大，klein 小"
+   },
+   {
+    "nl": "veel",
+    "relation": "近义场景",
+    "why": "groot 大，veel 多"
+   }
+  ]
+ },
+ {
+  "id": "word-nieuw",
+  "nl": "nieuw",
+  "article": "",
+  "zh": "新的",
+  "en": "new",
+  "level": "A0",
+  "days": [],
+  "memoryPath": {
+   "strategy": "english-bridge",
+   "strategyZh": "英文桥梁",
+   "steps": [
+    {
+     "label": "英文桥梁",
+     "text": "nieuw ≈ new。"
+    },
+    {
+     "label": "差异提醒",
+     "text": "名词前变 nieuwe：een nieuwe telefoon。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik heb een nieuwe telefoon.",
+   "zh": "我有一部新手机。"
+  },
+  "bubbles": [
+   {
+    "nl": "oud",
+    "relation": "反义",
+    "why": "nieuw 新，oud 旧/老"
+   }
+  ]
+ },
+ {
+  "id": "word-oud",
+  "nl": "oud",
+  "article": "",
+  "zh": "旧的/老的",
+  "en": "old",
+  "level": "A0",
+  "days": [
+   "A0 第15天",
+   "A1 第44天"
+  ],
+  "memoryPath": {
+   "strategy": "english-bridge",
+   "strategyZh": "英文桥梁",
+   "steps": [
+    {
+     "label": "英文桥梁",
+     "text": "oud ≈ old，ou 读“奥”。"
+    },
+    {
+     "label": "差异提醒",
+     "text": "问年龄：Hoe oud ben je? 你多大？"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Hoe oud ben je?",
+   "zh": "你几岁？"
+  },
+  "bubbles": [
+   {
+    "nl": "nieuw",
+    "relation": "反义",
+    "why": "东西：oud 旧，nieuw 新"
+   },
+   {
+    "nl": "jong",
+    "relation": "反义",
+    "why": "人：oud 老，jong 年轻"
+   }
+  ]
+ },
+ {
+  "id": "word-makkelijk",
+  "nl": "makkelijk",
+  "article": "",
+  "zh": "容易的",
+  "en": "easy",
+  "level": "A0",
+  "days": [
+   "A0 第15天",
+   "A1 第44天"
+  ],
+  "memoryPath": {
+   "strategy": "word-formation",
+   "strategyZh": "构词",
+   "steps": [
+    {
+     "label": "基础词",
+     "text": "来自 mak（温顺、好对付）。"
+    },
+    {
+     "label": "词形怎么长出来",
+     "text": "mak + -kelijk（……的）= 好对付的 = 容易。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Dit is makkelijk.",
+   "zh": "这个很简单。"
+  },
+  "bubbles": [
+   {
+    "nl": "moeilijk",
+    "relation": "反义",
+    "why": "makkelijk 容易，moeilijk 难"
+   }
+  ]
+ },
+ {
+  "id": "word-moeilijk",
+  "nl": "moeilijk",
+  "article": "",
+  "zh": "难的",
+  "en": "difficult",
+  "level": "A0",
+  "days": [
+   "A0 第15天",
+   "A1 第44天"
+  ],
+  "memoryPath": {
+   "strategy": "word-formation",
+   "strategyZh": "构词",
+   "steps": [
+    {
+     "label": "基础词",
+     "text": "来自 moeite（费力）。"
+    },
+    {
+     "label": "词形怎么长出来",
+     "text": "moei + -lijk = 费力的 = 难。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Nederlands is moeilijk.",
+   "zh": "荷兰语很难。"
+  },
+  "bubbles": [
+   {
+    "nl": "makkelijk",
+    "relation": "反义",
+    "why": "moeilijk 难，makkelijk 容易"
+   }
+  ]
+ },
+ {
+  "id": "word-snel",
+  "nl": "snel",
+  "article": "",
+  "zh": "快地/快的",
+  "en": "quickly / fast",
+  "level": "A0",
+  "days": [
+   "A0 第15天",
+   "A1 第45天"
+  ],
+  "memoryPath": {
+   "strategy": "adjective-rule",
+   "strategyZh": "形容词规则",
+   "steps": [
+    {
+     "label": "形容词成对",
+     "text": "snel（快）↔ langzaam（慢）。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "也能当副词：Hij praat snel。Tot snel! 回头见。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Je praat te snel.",
+   "zh": "你说得太快了。"
+  },
+  "bubbles": [
+   {
+    "nl": "langzaam",
+    "relation": "反义",
+    "why": "snel 快，langzaam 慢"
+   }
+  ]
+ },
+ {
+  "id": "word-klaar",
+  "nl": "klaar",
+  "article": "",
+  "zh": "完成/准备好",
+  "en": "ready/done",
+  "level": "A0",
+  "days": [
+   "A0 第15天",
+   "A1 第45天"
+  ],
+  "memoryPath": {
+   "strategy": "adjective-rule",
+   "strategyZh": "形容词规则",
+   "steps": [
+    {
+     "label": "形容词类别",
+     "text": "状态形容词：准备好/做完了。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "Ik ben klaar. 我好了。Ben je klaar? 你好了吗？"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ben je klaar?",
+   "zh": "你好了吗？"
+  },
+  "bubbles": [
+   {
+    "nl": "beginnen",
+    "relation": "反义场景",
+    "why": "beginnen 开始 → klaar 完成"
+   }
+  ]
+ },
+ {
+  "id": "word-juist",
+  "nl": "juist",
+  "article": "",
+  "zh": "正确的",
+  "en": "correct",
+  "level": "A0",
+  "days": [
+   "A0 第15天",
+   "A1 第45天"
+  ],
+  "memoryPath": {
+   "strategy": "meaning-contrast",
+   "strategyZh": "词义对比",
+   "steps": [
+    {
+     "label": "词义对比",
+     "text": "juist = 正确的；goed 也能说对，但 juist 更强调“准确无误”。"
+    },
+    {
+     "label": "差异提醒",
+     "text": "Dat is juist. 那是对的。和 fout（错）相反。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Dat antwoord is juist.",
+   "zh": "这个答案是对的。"
+  },
+  "bubbles": [
+   {
+    "nl": "fout",
+    "relation": "反义",
+    "why": "juist 对，fout 错"
+   },
+   {
+    "nl": "goed",
+    "relation": "近义",
+    "why": "goed 也能表示对"
+   }
+  ]
+ },
+ {
+  "id": "word-fout",
+  "nl": "fout",
+  "article": "",
+  "zh": "错的",
+  "en": "wrong",
+  "level": "A0",
+  "days": [],
+  "memoryPath": {
+   "strategy": "english-bridge",
+   "strategyZh": "英文桥梁",
+   "steps": [
+    {
+     "label": "英文桥梁",
+     "text": "fout ≈ fault（错误）。"
+    },
+    {
+     "label": "差异提醒",
+     "text": "既是形容词“错的”，也是名词 een fout“一个错误”。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Dat is fout.",
+   "zh": "那是错的。"
+  },
+  "bubbles": [
+   {
+    "nl": "juist",
+    "relation": "反义",
+    "why": "fout 错，juist 对"
+   },
+   {
+    "nl": "goed",
+    "relation": "反义",
+    "why": "fout 错，goed 对"
+   }
+  ]
+ },
+ {
+  "id": "syllabus-a0-a0-extra-verbs-adjectives-3-zie",
+  "nl": "zie",
+  "article": "de",
+  "zh": "看见",
+  "en": "see",
+  "level": "A0",
+  "days": [],
+  "memoryPath": {
+   "strategy": "verb-infinitive",
+   "strategyZh": "动词原形",
+   "steps": [
+    {
+     "label": "回到原形",
+     "text": "zie 是 zien（看见）的变位：ik zie。"
+    },
+    {
+     "label": "变位规则",
+     "text": "ik zie、jij ziet、hij ziet。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik zie je morgen.",
+   "zh": "明天见。"
+  },
+  "bubbles": [
+   {
+    "nl": "zien",
+    "relation": "动词原形",
+    "why": "zien"
+   },
+   {
+    "nl": "tot ziens",
+    "relation": "词族",
+    "why": "ziens 来自 zien"
+   }
+  ]
+ },
+ {
+  "id": "public-a0-a0-survival-classroom-extra-12-wacht",
+  "nl": "wacht",
+  "article": "",
+  "zh": "等一下",
+  "en": "wait",
+  "level": "A0",
+  "days": [
+   "A0 第15天",
+   "A1 第46天"
+  ],
+  "memoryPath": {
+   "strategy": "verb-infinitive",
+   "strategyZh": "动词原形",
+   "steps": [
+    {
+     "label": "回到原形",
+     "text": "wacht 是 wachten（等）的变位，也是命令“等等！”"
+    },
+    {
+     "label": "变位规则",
+     "text": "wachten 去 -en = wacht；ik wacht、hij wacht（已有 t，不再加）。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Wacht even, alsjeblieft.",
+   "zh": "请稍等一下。"
+  },
+  "bubbles": [
+   {
+    "nl": "wacht even",
+    "relation": "常用搭配",
+    "why": "wacht even 等一下"
+   },
+   {
+    "nl": "stoppen",
+    "relation": "近义",
+    "why": "停下来等"
+   }
+  ]
+ },
+ {
+  "id": "public-a0-a0-survival-people-extra-1-persoon",
+  "nl": "persoon",
+  "article": "de",
+  "zh": "人",
+  "en": "person",
+  "level": "A0",
+  "days": [
+   "A0 第5天",
+   "A0 第20天",
+   "A1 第7天",
+   "B1 第6天"
+  ],
+  "memoryPath": {
+   "strategy": "english-bridge",
+   "strategyZh": "英文桥梁",
+   "steps": [
+    {
+     "label": "英文桥梁",
+     "text": "persoon ≈ person。"
+    },
+    {
+     "label": "差异提醒",
+     "text": "冠词 de persoon；“每人”说 per persoon。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Het kost tien euro per persoon.",
+   "zh": "每人十欧元。"
+  },
+  "bubbles": [
+   {
+    "nl": "mens",
+    "relation": "近义",
+    "why": "mens 泛指人，persoon 指某一个人"
+   },
+   {
+    "nl": "wie",
+    "relation": "问句",
+    "why": "wie 问的是人"
+   }
+  ]
+ },
+ {
+  "id": "public-a0-a0-survival-people-extra-6-vriend",
+  "nl": "vriend",
+  "article": "de",
+  "zh": "朋友",
+  "en": "friend",
+  "level": "A0",
+  "days": [
+   "A0 第5天",
+   "A0 第20天",
+   "A1 第8天",
+   "B1 第6天"
+  ],
+  "memoryPath": {
+   "strategy": "english-bridge",
+   "strategyZh": "英文桥梁",
+   "steps": [
+    {
+     "label": "英文桥梁",
+     "text": "vriend ≈ friend，v 对 f。"
+    },
+    {
+     "label": "差异提醒",
+     "text": "mijn vriend 也可能是“我男朋友”，看语境。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Dit is mijn vriend Tom.",
+   "zh": "这是我的朋友 Tom。"
+  },
+  "bubbles": [
+   {
+    "nl": "vriendin",
+    "relation": "词族",
+    "why": "vriend + -in = 女性朋友"
+   },
+   {
+    "nl": "samen",
+    "relation": "场合",
+    "why": "met een vriend samen"
+   }
+  ]
+ },
+ {
+  "id": "public-a0-a0-survival-people-extra-7-vriendin",
+  "nl": "vriendin",
+  "article": "de",
+  "zh": "女性朋友/女友",
+  "en": "female friend/girlfriend",
+  "level": "A0",
+  "days": [
+   "A0 第5天",
+   "A0 第20天",
+   "A1 第8天",
+   "B1 第6天"
+  ],
+  "memoryPath": {
+   "strategy": "word-formation",
+   "strategyZh": "构词",
+   "steps": [
+    {
+     "label": "基础词",
+     "text": "vriend（朋友）"
+    },
+    {
+     "label": "词形怎么长出来",
+     "text": "vriend + -in = 女性朋友，-in 是表示女性的后缀。mijn vriendin 也可能是“我女朋友”。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Mijn vriendin woont in Leiden.",
+   "zh": "我的女性朋友住在莱顿。"
+  },
+  "bubbles": [
+   {
+    "nl": "vriend",
+    "relation": "基础词",
+    "why": "vriend 朋友"
+   },
+   {
+    "nl": "vrouw",
+    "relation": "同类",
+    "why": "女性"
+   }
+  ]
+ },
+ {
+  "id": "public-a0-a0-survival-people-extra-15-baby",
+  "nl": "baby",
+  "article": "de",
+  "zh": "婴儿",
+  "en": "baby",
+  "level": "A0",
+  "days": [
+   "A0 第5天",
+   "A0 第20天",
+   "A1 第8天",
+   "B1 第6天"
+  ],
+  "memoryPath": {
+   "strategy": "english-bridge",
+   "strategyZh": "英文桥梁",
+   "steps": [
+    {
+     "label": "英文桥梁",
+     "text": "baby 和英文一样。"
+    },
+    {
+     "label": "差异提醒",
+     "text": "冠词 de baby，复数 baby's。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "De baby slaapt.",
+   "zh": "宝宝在睡觉。"
+  },
+  "bubbles": [
+   {
+    "nl": "kind",
+    "relation": "同类",
+    "why": "baby → kind"
+   }
+  ]
+ },
+ {
+  "id": "public-a0-a0-survival-people-extra-16-meisje",
+  "nl": "meisje",
+  "article": "het",
+  "zh": "女孩",
+  "en": "girl",
+  "level": "A0",
+  "days": [
+   "A0 第5天",
+   "A0 第20天",
+   "A1 第9天",
+   "B1 第7天"
+  ],
+  "memoryPath": {
+   "strategy": "word-formation",
+   "strategyZh": "构词",
+   "steps": [
+    {
+     "label": "基础词",
+     "text": "meid（姑娘）"
+    },
+    {
+     "label": "词形怎么长出来",
+     "text": "meid + -je（小）→ meisje，小姑娘 = 女孩。所有 -je 结尾的词都是 het：het meisje。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Het meisje is tien jaar.",
+   "zh": "那个女孩十岁。"
+  },
+  "bubbles": [
+   {
+    "nl": "jongen",
+    "relation": "反义",
+    "why": "meisje 女孩，jongen 男孩"
+   },
+   {
+    "nl": "vrouw",
+    "relation": "同类",
+    "why": "meisje → vrouw"
+   },
+   {
+    "nl": "naamkaartje",
+    "relation": "同规则",
+    "why": "-je 结尾都是 het 词"
+   }
+  ]
+ },
+ {
+  "id": "public-a0-a0-survival-people-extra-17-jongen",
+  "nl": "jongen",
+  "article": "de",
+  "zh": "男孩",
+  "en": "boy",
+  "level": "A0",
+  "days": [
+   "A0 第5天",
+   "A0 第20天",
+   "A1 第9天",
+   "B1 第7天"
+  ],
+  "memoryPath": {
+   "strategy": "word-formation",
+   "strategyZh": "构词",
+   "steps": [
+    {
+     "label": "基础词",
+     "text": "jong（年轻）"
+    },
+    {
+     "label": "词形怎么长出来",
+     "text": "jong + -en = 年轻的那个 = 男孩，和英文 young 同源。复数 jongens。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "De jongen speelt buiten.",
+   "zh": "那个男孩在外面玩。"
+  },
+  "bubbles": [
+   {
+    "nl": "meisje",
+    "relation": "反义",
+    "why": "jongen 男孩，meisje 女孩"
+   },
+   {
+    "nl": "man",
+    "relation": "同类",
+    "why": "jongen → man"
+   }
+  ]
+ },
+ {
+  "id": "public-a0-a0-survival-people-extra-18-naamkaartje",
+  "nl": "naamkaartje",
+  "article": "het",
+  "zh": "名牌",
+  "en": "name tag",
+  "level": "A0",
+  "days": [
+   "A0 第6天",
+   "A0 第20天",
+   "A1 第9天",
+   "B1 第7天"
+  ],
+  "memoryPath": {
+   "strategy": "word-breakdown",
+   "strategyZh": "拆词",
+   "steps": [
+    {
+     "label": "拆开看",
+     "text": "naam（名字）+ kaart（卡）+ -je（小）"
+    },
+    {
+     "label": "意思怎么合起来",
+     "text": "写名字的小卡片 = 名牌。-je 结尾所以是 het naamkaartje。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik draag een naamkaartje.",
+   "zh": "我戴着名牌。"
+  },
+  "bubbles": [
+   {
+    "nl": "naam",
+    "relation": "拆词部件",
+    "why": "naam 名字"
+   },
+   {
+    "nl": "kaart",
+    "relation": "拆词部件",
+    "why": "kaart 卡"
+   },
+   {
+    "nl": "meisje",
+    "relation": "同规则",
+    "why": "-je 小词都是 het"
+   }
+  ]
+ },
+ {
+  "id": "public-a0-a0-survival-objects-extra-10-bril",
+  "nl": "bril",
+  "article": "de",
+  "zh": "眼镜",
+  "en": "glasses",
+  "level": "A0",
+  "days": [
+   "A0 第15天",
+   "A1 第46天"
+  ],
+  "memoryPath": {
+   "strategy": "no-strong-association",
+   "strategyZh": "第一生活画面",
+   "steps": [
+    {
+     "label": "第一生活画面",
+     "text": "架在鼻子上、看东西更清楚的眼镜，就是 bril。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik zoek mijn bril.",
+   "zh": "我在找我的眼镜。"
+  },
+  "bubbles": [
+   {
+    "nl": "zien",
+    "relation": "用途",
+    "why": "戴 bril 才能 goed zien"
+   }
+  ]
+ },
+ {
+  "id": "public-a0-a0-survival-objects-extra-12-schrift",
+  "nl": "schrift",
+  "article": "het",
+  "zh": "本子",
+  "en": "notebook",
+  "level": "A0",
+  "days": [
+   "A0 第16天",
+   "A1 第46天"
+  ],
+  "memoryPath": {
+   "strategy": "word-formation",
+   "strategyZh": "构词",
+   "steps": [
+    {
+     "label": "基础词",
+     "text": "来自 schrijven（写）。"
+    },
+    {
+     "label": "词形怎么长出来",
+     "text": "schrijv- → schrift：用来写的本子。和 script 同源。冠词 het schrift。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik schrijf in mijn schrift.",
+   "zh": "我在本子上写。"
+  },
+  "bubbles": [
+   {
+    "nl": "schrijven",
+    "relation": "基础词",
+    "why": "schrijven 写"
+   },
+   {
+    "nl": "boek",
+    "relation": "易混词",
+    "why": "boek 印好的书，schrift 自己写的本子"
+   },
+   {
+    "nl": "pen",
+    "relation": "同场景",
+    "why": "pen 写在 schrift 上"
+   }
+  ]
+ },
+ {
+  "id": "public-a0-a0-survival-objects-extra-16-app",
+  "nl": "app",
+  "article": "de",
+  "zh": "应用",
+  "en": "app",
+  "level": "A0",
+  "days": [
+   "A0 第16天",
+   "A1 第47天"
+  ],
+  "memoryPath": {
+   "strategy": "english-bridge",
+   "strategyZh": "英文桥梁",
+   "steps": [
+    {
+     "label": "英文桥梁",
+     "text": "app 和英文一样。"
+    },
+    {
+     "label": "差异提醒",
+     "text": "冠词 de app；“发消息”口语说 appen：Ik app je!"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Download de app.",
+   "zh": "下载这个应用。"
+  },
+  "bubbles": [
+   {
+    "nl": "telefoon",
+    "relation": "同场景",
+    "why": "app 在 telefoon 上"
+   },
+   {
+    "nl": "klikken",
+    "relation": "常见动作",
+    "why": "in de app klikken"
+   }
+  ]
+ },
+ {
+  "id": "public-a0-a0-survival-objects-extra-17-foto",
+  "nl": "foto",
+  "article": "de",
+  "zh": "照片",
+  "en": "photo",
+  "level": "A0",
+  "days": [
+   "A0 第16天",
+   "A1 第47天"
+  ],
+  "memoryPath": {
+   "strategy": "english-bridge",
+   "strategyZh": "英文桥梁",
+   "steps": [
+    {
+     "label": "英文桥梁",
+     "text": "foto ≈ photo，ph 写成 f。"
+    },
+    {
+     "label": "差异提醒",
+     "text": "冠词 de foto，复数 foto's。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik maak een foto.",
+   "zh": "我拍一张照片。"
+  },
+  "bubbles": [
+   {
+    "nl": "maken",
+    "relation": "常用搭配",
+    "why": "een foto maken 拍照（不用 nemen）"
+   },
+   {
+    "nl": "kijken",
+    "relation": "常见动作",
+    "why": "naar de foto kijken"
+   }
+  ]
+ },
+ {
+  "id": "public-a0-a0-survival-food-place-extra-7-soep",
+  "nl": "soep",
+  "article": "de",
+  "zh": "汤",
+  "en": "soup",
+  "level": "A0",
+  "days": [
+   "A0 第16天",
+   "A1 第13天"
+  ],
+  "memoryPath": {
+   "strategy": "english-bridge",
+   "strategyZh": "英文桥梁",
+   "steps": [
+    {
+     "label": "英文桥梁",
+     "text": "soep ≈ soup，oe 读“乌”。"
+    },
+    {
+     "label": "差异提醒",
+     "text": "冠词 de soep。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik eet soep.",
+   "zh": "我喝汤。"
+  },
+  "bubbles": [
+   {
+    "nl": "ei",
+    "relation": "同类",
+    "why": "简单的食物"
+   },
+   {
+    "nl": "ijs",
+    "relation": "反义温度",
+    "why": "soep 热，ijs 冰"
+   }
+  ]
+ },
+ {
+  "id": "public-a0-a0-survival-food-place-extra-8-ei",
+  "nl": "ei",
+  "article": "het",
+  "zh": "鸡蛋",
+  "en": "egg",
+  "level": "A0",
+  "days": [
+   "A0 第16天",
+   "A1 第13天"
+  ],
+  "memoryPath": {
+   "strategy": "english-bridge",
+   "strategyZh": "英文桥梁",
+   "steps": [
+    {
+     "label": "英文桥梁",
+     "text": "ei ≈ egg（古英语 æg），德语也是 Ei。"
+    },
+    {
+     "label": "差异提醒",
+     "text": "冠词 het ei，复数 eieren，不是 eis。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik eet een ei.",
+   "zh": "我吃一个鸡蛋。"
+  },
+  "bubbles": [
+   {
+    "nl": "soep",
+    "relation": "同类",
+    "why": "简单的食物"
+   }
+  ]
+ },
+ {
+  "id": "public-a0-a0-survival-short-extra-1-ja-hoor",
+  "nl": "ja hoor",
+  "article": "",
+  "zh": "当然/好的",
+  "en": "yes sure",
+  "level": "A0",
+  "days": [],
+  "memoryPath": {
+   "strategy": "phrase-based",
+   "strategyZh": "整块表达",
+   "steps": [
+    {
+     "label": "记忆入口",
+     "text": "ja + hoor = 当然好呀／好的好的。"
+    },
+    {
+     "label": "为什么这样记",
+     "text": "hoor 让语气更轻松友好，不加 hoor 的 ja 有点干。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ja hoor, dat kan.",
+   "zh": "当然，可以的。"
+  },
+  "bubbles": [
+   {
+    "nl": "ja",
+    "relation": "基础词",
+    "why": "ja 是"
+   },
+   {
+    "nl": "nee hoor",
+    "relation": "反义",
+    "why": "nee hoor 不用啦"
+   }
+  ]
+ },
+ {
+  "id": "public-a0-a0-survival-short-extra-2-nee-hoor",
+  "nl": "nee hoor",
+  "article": "",
+  "zh": "不/没关系",
+  "en": "no",
+  "level": "A0",
+  "days": [],
+  "memoryPath": {
+   "strategy": "phrase-based",
+   "strategyZh": "整块表达",
+   "steps": [
+    {
+     "label": "记忆入口",
+     "text": "nee + hoor = 不用啦／没有啦。"
+    },
+    {
+     "label": "为什么这样记",
+     "text": "hoor 让拒绝听起来不生硬。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Nee hoor, geen probleem.",
+   "zh": "没有啦，没问题。"
+  },
+  "bubbles": [
+   {
+    "nl": "nee",
+    "relation": "基础词",
+    "why": "nee 不"
+   },
+   {
+    "nl": "ja hoor",
+    "relation": "反义",
+    "why": "ja hoor 好呀"
+   }
+  ]
+ },
+ {
+  "id": "public-a0-a0-survival-short-extra-3-prima",
+  "nl": "prima",
+  "article": "",
+  "zh": "很好/可以",
+  "en": "fine",
+  "level": "A0",
+  "days": [],
+  "memoryPath": {
+   "strategy": "meaning-contrast",
+   "strategyZh": "词义对比",
+   "steps": [
+    {
+     "label": "词义对比",
+     "text": "prima = 很好/可以，比 goed 更随意，常用来答应或表示满意。"
+    },
+    {
+     "label": "差异提醒",
+     "text": "Prima! 单独说就是“行/挺好”。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Morgen om tien uur? Prima!",
+   "zh": "明天十点？可以！"
+  },
+  "bubbles": [
+   {
+    "nl": "goed",
+    "relation": "近义",
+    "why": "goed 好"
+   },
+   {
+    "nl": "oké",
+    "relation": "近义",
+    "why": "oké 好的"
+   },
+   {
+    "nl": "leuk",
+    "relation": "易混词",
+    "why": "leuk 是有趣，prima 是满意"
+   }
+  ]
+ },
+ {
+  "id": "public-a0-a0-survival-short-extra-4-oke",
+  "nl": "oké",
+  "article": "",
+  "zh": "好的",
+  "en": "okay",
+  "level": "A0",
+  "days": [],
+  "memoryPath": {
+   "strategy": "meaning-contrast",
+   "strategyZh": "词义对比",
+   "steps": [
+    {
+     "label": "词义对比",
+     "text": "oké = OK，答应或表示“行”。"
+    },
+    {
+     "label": "差异提醒",
+     "text": "和 prima、goed 一样能答应，oké 最口语。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Oké, tot straks!",
+   "zh": "好的，一会儿见！"
+  },
+  "bubbles": [
+   {
+    "nl": "prima",
+    "relation": "近义",
+    "why": "prima 很好"
+   },
+   {
+    "nl": "goed",
+    "relation": "近义",
+    "why": "goed 好"
+   }
+  ]
+ },
+ {
+  "id": "public-a0-a0-survival-short-extra-5-welkom",
+  "nl": "welkom",
+  "article": "",
+  "zh": "欢迎",
+  "en": "welcome",
+  "level": "A0",
+  "days": [],
+  "memoryPath": {
+   "strategy": "word-breakdown",
+   "strategyZh": "拆词",
+   "steps": [
+    {
+     "label": "拆开看",
+     "text": "wel（好）+ kom（来）"
+    },
+    {
+     "label": "意思怎么合起来",
+     "text": "来得好 = 欢迎，和英文 well + come 一模一样。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Welkom in Nederland!",
+   "zh": "欢迎来到荷兰！"
+  },
+  "bubbles": [
+   {
+    "nl": "hallo",
+    "relation": "同场景",
+    "why": "见面时说"
+   },
+   {
+    "nl": "komen",
+    "relation": "拆词线索",
+    "why": "wel-kom：来得好"
+   }
+  ]
+ },
+ {
+  "id": "public-a0-a0-survival-short-extra-6-tot-morgen",
+  "nl": "tot morgen",
+  "article": "",
+  "zh": "明天见",
+  "en": "see you tomorrow",
+  "level": "A0",
+  "days": [],
+  "memoryPath": {
+   "strategy": "phrase-based",
+   "strategyZh": "整块表达",
+   "steps": [
+    {
+     "label": "记忆入口",
+     "text": "tot（直到）+ morgen（明天）= 明天见。"
+    },
+    {
+     "label": "为什么这样记",
+     "text": "tot + 时间 就是“……见”：tot straks、tot maandag。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Doei, tot morgen!",
+   "zh": "拜拜，明天见！"
+  },
+  "bubbles": [
+   {
+    "nl": "tot ziens",
+    "relation": "同类",
+    "why": "tot ziens 再见"
+   },
+   {
+    "nl": "tot straks",
+    "relation": "同类",
+    "why": "tot straks 一会儿见"
+   }
+  ]
+ },
+ {
+  "id": "public-a0-a0-survival-short-extra-7-tot-straks",
+  "nl": "tot straks",
+  "article": "",
+  "zh": "一会儿见",
+  "en": "see you soon",
+  "level": "A0",
+  "days": [],
+  "memoryPath": {
+   "strategy": "phrase-based",
+   "strategyZh": "整块表达",
+   "steps": [
+    {
+     "label": "记忆入口",
+     "text": "tot（直到）+ straks（一会儿）= 一会儿见。"
+    },
+    {
+     "label": "为什么这样记",
+     "text": "同一天还会再见面时说。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik ga even weg, tot straks!",
+   "zh": "我出去一下，一会儿见！"
+  },
+  "bubbles": [
+   {
+    "nl": "tot morgen",
+    "relation": "同类",
+    "why": "tot morgen 明天见"
+   },
+   {
+    "nl": "tot ziens",
+    "relation": "同类",
+    "why": "tot ziens 再见"
+   }
+  ]
+ },
+ {
+  "id": "public-a0-a0-survival-short-extra-8-geen-probleem",
+  "nl": "geen probleem",
+  "article": "",
+  "zh": "没问题",
+  "en": "no problem",
+  "level": "A0",
+  "days": [],
+  "memoryPath": {
+   "strategy": "phrase-based",
+   "strategyZh": "整块表达",
+   "steps": [
+    {
+     "label": "记忆入口",
+     "text": "geen（没有）+ probleem（问题）= 没问题。"
+    },
+    {
+     "label": "为什么这样记",
+     "text": "和英文 no problem 逐词对应。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Geen probleem!",
+   "zh": "没问题！"
+  },
+  "bubbles": [
+   {
+    "nl": "geen",
+    "relation": "拆词部件",
+    "why": "geen 没有"
+   },
+   {
+    "nl": "probleem",
+    "relation": "拆词部件",
+    "why": "probleem 问题"
+   },
+   {
+    "nl": "maakt niet uit",
+    "relation": "近义",
+    "why": "maakt niet uit 没关系"
+   }
+  ]
+ },
+ {
+  "id": "public-a0-a0-survival-short-extra-9-maakt-niet-uit",
+  "nl": "maakt niet uit",
+  "article": "",
+  "zh": "没关系",
+  "en": "it does not matter",
+  "level": "A0",
+  "days": [],
+  "memoryPath": {
+   "strategy": "phrase-based",
+   "strategyZh": "整块表达",
+   "steps": [
+    {
+     "label": "记忆入口",
+     "text": "maakt niet uit = 没关系／无所谓。"
+    },
+    {
+     "label": "为什么这样记",
+     "text": "字面“造不成什么区别”，和英文 doesn't make a difference 一个思路。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Thee of koffie? Maakt niet uit.",
+   "zh": "茶还是咖啡？都行。"
+  },
+  "bubbles": [
+   {
+    "nl": "geen probleem",
+    "relation": "近义",
+    "why": "geen probleem 没问题"
+   },
+   {
+    "nl": "maken",
+    "relation": "动词原形",
+    "why": "maken 做"
+   }
+  ]
+ },
+ {
+  "id": "public-a0-a0-survival-short-extra-10-ik-ook",
+  "nl": "ik ook",
+  "article": "",
+  "zh": "我也是",
+  "en": "me too",
+  "level": "A0",
+  "days": [],
+  "memoryPath": {
+   "strategy": "phrase-based",
+   "strategyZh": "整块表达",
+   "steps": [
+    {
+     "label": "记忆入口",
+     "text": "ik（我）+ ook（也）= 我也是。"
+    },
+    {
+     "label": "为什么这样记",
+     "text": "和英文 me too 一样，可以单独回答。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik ben moe. – Ik ook.",
+   "zh": "我累了。——我也是。"
+  },
+  "bubbles": [
+   {
+    "nl": "ik niet",
+    "relation": "反义",
+    "why": "ik niet 我不"
+   },
+   {
+    "nl": "ik",
+    "relation": "基础词",
+    "why": "ik 我"
+   }
+  ]
+ },
+ {
+  "id": "public-a0-a0-survival-short-extra-11-ik-niet",
+  "nl": "ik niet",
+  "article": "",
+  "zh": "我不是/我没有",
+  "en": "not me",
+  "level": "A0",
+  "days": [],
+  "memoryPath": {
+   "strategy": "phrase-based",
+   "strategyZh": "整块表达",
+   "steps": [
+    {
+     "label": "记忆入口",
+     "text": "ik（我）+ niet（不）= 我不（是）。"
+    },
+    {
+     "label": "为什么这样记",
+     "text": "别人说了什么，你和他不一样时单独回答。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik drink koffie. – Ik niet.",
+   "zh": "我喝咖啡。——我不喝。"
+  },
+  "bubbles": [
+   {
+    "nl": "ik ook",
+    "relation": "反义",
+    "why": "ik ook 我也是"
+   },
+   {
+    "nl": "niet",
+    "relation": "基础词",
+    "why": "niet 不"
+   }
+  ]
+ },
+ {
+  "id": "public-a0-a0-survival-short-extra-12-hier-is",
+  "nl": "hier is",
+  "article": "",
+  "zh": "这里是/这是",
+  "en": "here is",
+  "level": "A0",
+  "days": [],
+  "memoryPath": {
+   "strategy": "phrase-based",
+   "strategyZh": "整块表达",
+   "steps": [
+    {
+     "label": "记忆入口",
+     "text": "hier is = 这是／给你（递东西时）。"
+    },
+    {
+     "label": "为什么这样记",
+     "text": "和英文 here is 逐词对应。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Hier is uw koffie.",
+   "zh": "这是您的咖啡。"
+  },
+  "bubbles": [
+   {
+    "nl": "daar is",
+    "relation": "对应",
+    "why": "daar is 那里是"
+   },
+   {
+    "nl": "hier",
+    "relation": "基础词",
+    "why": "hier 这里"
+   }
+  ]
+ },
+ {
+  "id": "public-a0-a0-survival-short-extra-13-daar-is",
+  "nl": "daar is",
+  "article": "",
+  "zh": "那里是",
+  "en": "there is",
+  "level": "A0",
+  "days": [],
+  "memoryPath": {
+   "strategy": "phrase-based",
+   "strategyZh": "整块表达",
+   "steps": [
+    {
+     "label": "记忆入口",
+     "text": "daar is = ……在那里／那是。"
+    },
+    {
+     "label": "为什么这样记",
+     "text": "和英文 there is 对应，指远处的东西。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Daar is de bus!",
+   "zh": "公交车在那儿！"
+  },
+  "bubbles": [
+   {
+    "nl": "hier is",
+    "relation": "对应",
+    "why": "hier is 这是"
+   },
+   {
+    "nl": "daar",
+    "relation": "基础词",
+    "why": "daar 那里"
+   }
+  ]
+ },
+ {
+  "id": "public-a0-a0-survival-short-extra-14-kom-hier",
+  "nl": "kom hier",
+  "article": "",
+  "zh": "来这里",
+  "en": "come here",
+  "level": "A0",
+  "days": [],
+  "memoryPath": {
+   "strategy": "phrase-based",
+   "strategyZh": "整块表达",
+   "steps": [
+    {
+     "label": "记忆入口",
+     "text": "kom（来）+ hier（这里）= 过来。"
+    },
+    {
+     "label": "为什么这样记",
+     "text": "≈ come here，常对小孩、狗说。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Kom hier, alsjeblieft.",
+   "zh": "请过来。"
+  },
+  "bubbles": [
+   {
+    "nl": "ga weg",
+    "relation": "反义",
+    "why": "kom hier 过来，ga weg 走开"
+   },
+   {
+    "nl": "komen",
+    "relation": "动词原形",
+    "why": "komen 来"
+   }
+  ]
+ },
+ {
+  "id": "public-a0-a0-survival-short-extra-15-ga-weg",
+  "nl": "ga weg",
+  "article": "",
+  "zh": "走开/离开",
+  "en": "go away",
+  "level": "A0",
+  "days": [],
+  "memoryPath": {
+   "strategy": "phrase-based",
+   "strategyZh": "整块表达",
+   "steps": [
+    {
+     "label": "记忆入口",
+     "text": "ga（去）+ weg（离开）= 走开。"
+    },
+    {
+     "label": "为什么这样记",
+     "text": "语气很冲，对人说不礼貌；“我要走了”说 Ik ga weg。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik ga nu weg.",
+   "zh": "我现在走了。"
+  },
+  "bubbles": [
+   {
+    "nl": "kom hier",
+    "relation": "反义",
+    "why": "ga weg 走开，kom hier 过来"
+   },
+   {
+    "nl": "ga",
+    "relation": "动词形式",
+    "why": "ik ga"
+   }
+  ]
+ },
+ {
+  "id": "public-a0-a0-survival-short-extra-16-wacht-even",
+  "nl": "wacht even",
+  "article": "",
+  "zh": "等一下",
+  "en": "wait a moment",
+  "level": "A0",
+  "days": [],
+  "memoryPath": {
+   "strategy": "phrase-based",
+   "strategyZh": "整块表达",
+   "steps": [
+    {
+     "label": "记忆入口",
+     "text": "wacht（等）+ even（一下）= 等一下。"
+    },
+    {
+     "label": "为什么这样记",
+     "text": "even 让请求更轻：一下下。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Wacht even, ik kom!",
+   "zh": "等一下，我来了！"
+  },
+  "bubbles": [
+   {
+    "nl": "wacht",
+    "relation": "基础词",
+    "why": "wacht 等"
+   },
+   {
+    "nl": "kijk hier",
+    "relation": "同结构",
+    "why": "命令式 + 补充"
+   }
+  ]
+ },
+ {
+  "id": "public-a0-a0-survival-short-extra-17-kijk-hier",
+  "nl": "kijk hier",
+  "article": "",
+  "zh": "看这里",
+  "en": "look here",
+  "level": "A0",
+  "days": [],
+  "memoryPath": {
+   "strategy": "phrase-based",
+   "strategyZh": "整块表达",
+   "steps": [
+    {
+     "label": "记忆入口",
+     "text": "kijk（看）+ hier（这里）= 看这里。"
+    },
+    {
+     "label": "为什么这样记",
+     "text": "≈ look here，指东西给人看。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Kijk hier, dit is mijn huis.",
+   "zh": "看这里，这是我家。"
+  },
+  "bubbles": [
+   {
+    "nl": "kijken",
+    "relation": "动词原形",
+    "why": "kijken 看"
+   },
+   {
+    "nl": "kom hier",
+    "relation": "同结构",
+    "why": "动词 + hier"
+   }
+  ]
+ },
+ {
+  "id": "public-a0-a0-survival-short-extra-18-zeg-maar",
+  "nl": "zeg maar",
+  "article": "",
+  "zh": "请说/你说",
+  "en": "go ahead/say it",
+  "level": "A0",
+  "days": [],
+  "memoryPath": {
+   "strategy": "phrase-based",
+   "strategyZh": "整块表达",
+   "steps": [
+    {
+     "label": "记忆入口",
+     "text": "zeg maar = 你说吧／请说。"
+    },
+    {
+     "label": "为什么这样记",
+     "text": "maar 在这里是“尽管”：尽管说。店员问你要什么时常听到。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Zeg maar, wat wilt u?",
+   "zh": "您说，想要什么？"
+  },
+  "bubbles": [
+   {
+    "nl": "zeggen",
+    "relation": "动词原形",
+    "why": "zeggen 说"
+   }
+  ]
+ },
+ {
+  "id": "public-a0-a0-survival-basic-actions-extra-2-geven",
+  "nl": "geven",
+  "article": "",
+  "zh": "给",
+  "en": "give",
+  "level": "A0",
+  "days": [
+   "A0 第16天",
+   "A1 第47天"
+  ],
+  "memoryPath": {
+   "strategy": "english-bridge",
+   "strategyZh": "英文桥梁",
+   "steps": [
+    {
+     "label": "英文桥梁",
+     "text": "geven ≈ give。"
+    },
+    {
+     "label": "差异提醒",
+     "text": "ik geef，v 变 f。给谁放前面：Ik geef hem het boek。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Kun je me de pen geven?",
+   "zh": "你能把笔给我吗？"
+  },
+  "bubbles": [
+   {
+    "nl": "pakken",
+    "relation": "反义",
+    "why": "geven 给出去，pakken 拿过来"
+   }
+  ]
+ },
+ {
+  "id": "public-a0-a0-survival-basic-actions-extra-3-pakken",
+  "nl": "pakken",
+  "article": "",
+  "zh": "拿",
+  "en": "grab",
+  "level": "A0",
+  "days": [
+   "A0 第16天",
+   "A1 第48天"
+  ],
+  "memoryPath": {
+   "strategy": "verb-sentence",
+   "strategyZh": "动词句中规则",
+   "steps": [
+    {
+     "label": "句中规则",
+     "text": "“拿、抓”，伸手拿东西。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "也能说坐车：de bus pakken。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik pak mijn tas.",
+   "zh": "我拿上我的包。"
+  },
+  "bubbles": [
+   {
+    "nl": "geven",
+    "relation": "反义",
+    "why": "pakken 拿过来，geven 给出去"
+   },
+   {
+    "nl": "zetten",
+    "relation": "同类",
+    "why": "放置类动词"
+   }
+  ]
+ },
+ {
+  "id": "public-a0-a0-survival-basic-actions-extra-4-zetten",
+  "nl": "zetten",
+  "article": "",
+  "zh": "放置",
+  "en": "put",
+  "level": "A0",
+  "days": [
+   "A0 第16天",
+   "A1 第48天"
+  ],
+  "memoryPath": {
+   "strategy": "verb-sentence",
+   "strategyZh": "动词句中规则",
+   "steps": [
+    {
+     "label": "句中规则",
+     "text": "“放（立着放）”，杯子、瓶子、椅子这种竖着的东西。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "平放用 leggen：het boek op tafel leggen。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik zet de koffie op tafel.",
+   "zh": "我把咖啡放在桌上。"
+  },
+  "bubbles": [
+   {
+    "nl": "leg",
+    "relation": "易混词",
+    "why": "zetten 竖着放，leggen 平放"
+   },
+   {
+    "nl": "staan",
+    "relation": "状态",
+    "why": "zetten 之后东西就 staat"
+   }
+  ]
+ },
+ {
+  "id": "public-a0-a0-survival-basic-actions-extra-5-leg",
+  "nl": "leg",
+  "article": "",
+  "zh": "放平",
+  "en": "lay",
+  "level": "A0",
+  "days": [
+   "A0 第16天",
+   "A1 第48天"
+  ],
+  "memoryPath": {
+   "strategy": "verb-infinitive",
+   "strategyZh": "动词原形",
+   "steps": [
+    {
+     "label": "回到原形",
+     "text": "leg 是 leggen（平放）的变位：ik leg。"
+    },
+    {
+     "label": "变位规则",
+     "text": "去掉 -en 再去掉一个 g：leggen → leg。平放用 leggen，竖放用 zetten。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik leg het boek op tafel.",
+   "zh": "我把书平放在桌上。"
+  },
+  "bubbles": [
+   {
+    "nl": "zetten",
+    "relation": "易混词",
+    "why": "leggen 平放，zetten 竖放"
+   }
+  ]
+ },
+ {
+  "id": "public-a0-a0-survival-basic-actions-extra-6-zitten",
+  "nl": "zitten",
+  "article": "",
+  "zh": "坐",
+  "en": "sit",
+  "level": "A0",
+  "days": [
+   "A0 第17天",
+   "A1 第49天"
+  ],
+  "memoryPath": {
+   "strategy": "english-bridge",
+   "strategyZh": "英文桥梁",
+   "steps": [
+    {
+     "label": "英文桥梁",
+     "text": "zitten ≈ sit。"
+    },
+    {
+     "label": "差异提醒",
+     "text": "ik zit。也能说东西“在里面”：Mijn telefoon zit in mijn tas。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik zit op de stoel.",
+   "zh": "我坐在椅子上。"
+  },
+  "bubbles": [
+   {
+    "nl": "staan",
+    "relation": "对应",
+    "why": "zitten 坐，staan 站"
+   }
+  ]
+ },
+ {
+  "id": "public-a0-a0-survival-basic-actions-extra-7-staan",
+  "nl": "staan",
+  "article": "",
+  "zh": "站",
+  "en": "stand",
+  "level": "A0",
+  "days": [
+   "A0 第17天",
+   "A1 第49天"
+  ],
+  "memoryPath": {
+   "strategy": "english-bridge",
+   "strategyZh": "英文桥梁",
+   "steps": [
+    {
+     "label": "英文桥梁",
+     "text": "staan ≈ stand。"
+    },
+    {
+     "label": "差异提醒",
+     "text": "ik sta。竖着放的东西也说 staan：De fles staat op tafel。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik sta bij de deur.",
+   "zh": "我站在门边。"
+  },
+  "bubbles": [
+   {
+    "nl": "zitten",
+    "relation": "对应",
+    "why": "staan 站，zitten 坐"
+   },
+   {
+    "nl": "zetten",
+    "relation": "动作",
+    "why": "zetten 之后东西 staat"
+   }
+  ]
+ },
+ {
+  "id": "public-a0-a0-survival-tiny-extra-9-veel",
+  "nl": "veel",
+  "article": "",
+  "zh": "很多",
+  "en": "much/many",
+  "level": "A0",
+  "days": [
+   "A0 第17天",
+   "A1 第49天"
+  ],
+  "memoryPath": {
+   "strategy": "function-word",
+   "strategyZh": "功能词",
+   "steps": [
+    {
+     "label": "句中作用",
+     "text": "“很多”，可数不可数都能用。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "比较级 meer（更多）。Veel succes! 祝好运。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Er zijn veel mensen.",
+   "zh": "人很多。"
+  },
+  "bubbles": [
+   {
+    "nl": "weinig",
+    "relation": "反义",
+    "why": "veel 多，weinig 少"
+   },
+   {
+    "nl": "meer",
+    "relation": "比较级",
+    "why": "veel → meer 更多"
+   }
+  ]
+ },
+ {
+  "id": "public-a0-a0-survival-tiny-extra-10-weinig",
+  "nl": "weinig",
+  "article": "",
+  "zh": "很少",
+  "en": "little/few",
+  "level": "A0",
+  "days": [
+   "A0 第17天",
+   "A1 第50天"
+  ],
+  "memoryPath": {
+   "strategy": "function-word",
+   "strategyZh": "功能词",
+   "steps": [
+    {
+     "label": "句中作用",
+     "text": "“很少/不多”，常带“不够”的意思。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "比较级 minder（更少）。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik heb weinig tijd.",
+   "zh": "我时间不多。"
+  },
+  "bubbles": [
+   {
+    "nl": "veel",
+    "relation": "反义",
+    "why": "weinig 少，veel 多"
+   },
+   {
+    "nl": "minder",
+    "relation": "比较级",
+    "why": "weinig → minder 更少"
+   },
+   {
+    "nl": "een beetje",
+    "relation": "易混词",
+    "why": "een beetje 中性的一点，weinig 偏“太少”"
+   }
+  ]
+ },
+ {
+  "id": "public-a0-a0-survival-tiny-extra-11-meer",
+  "nl": "meer",
+  "article": "",
+  "zh": "更多",
+  "en": "more",
+  "level": "A0",
+  "days": [
+   "A0 第17天",
+   "A1 第50天"
+  ],
+  "memoryPath": {
+   "strategy": "function-word",
+   "strategyZh": "功能词",
+   "steps": [
+    {
+     "label": "句中作用",
+     "text": "“更多”，是 veel 的比较级。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "接近英文 more：Ik wil meer water。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Ik wil meer water.",
+   "zh": "我想要更多水。"
+  },
+  "bubbles": [
+   {
+    "nl": "veel",
+    "relation": "原级",
+    "why": "veel → meer"
+   },
+   {
+    "nl": "minder",
+    "relation": "反义",
+    "why": "meer 更多，minder 更少"
+   }
+  ]
+ },
+ {
+  "id": "public-a0-a0-survival-tiny-extra-12-minder",
+  "nl": "minder",
+  "article": "",
+  "zh": "更少",
+  "en": "less",
+  "level": "A0",
+  "days": [
+   "A0 第17天",
+   "A1 第50天"
+  ],
+  "memoryPath": {
+   "strategy": "function-word",
+   "strategyZh": "功能词",
+   "steps": [
+    {
+     "label": "句中作用",
+     "text": "“更少”，是 weinig 的比较级。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "点餐常用：minder suiker 少糖。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Minder suiker, alsjeblieft.",
+   "zh": "请少放点糖。"
+  },
+  "bubbles": [
+   {
+    "nl": "weinig",
+    "relation": "原级",
+    "why": "weinig → minder"
+   },
+   {
+    "nl": "meer",
+    "relation": "反义",
+    "why": "minder 更少，meer 更多"
+   }
+  ]
+ },
+ {
+  "id": "vocab-a0-self-introduction-0-voornaam",
+  "nl": "voornaam",
+  "article": "de",
+  "zh": "名",
+  "en": "first name",
+  "level": "A0",
+  "days": [],
+  "memoryPath": {
+   "strategy": "word-breakdown",
+   "strategyZh": "拆词",
+   "steps": [
+    {
+     "label": "拆开看",
+     "text": "voor（前面）+ naam（名字）"
+    },
+    {
+     "label": "意思怎么合起来",
+     "text": "写在前面的名字 = 名（不是姓）。姓是 achternaam（后面的名字）。"
+    }
+   ]
+  },
+  "sayIt": {
+   "nl": "Wat is uw voornaam?",
+   "zh": "您的名字（名）是什么？"
+  },
+  "bubbles": [
+   {
+    "nl": "naam",
+    "relation": "拆词部件",
+    "why": "naam 名字"
+   },
+   {
+    "nl": "naamkaartje",
+    "relation": "同词根",
+    "why": "naam + kaartje"
+   }
+  ]
+ }
+]

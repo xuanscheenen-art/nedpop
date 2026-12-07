@@ -18,6 +18,7 @@ import { getDefaultLearningProgress, getLearningProgress, learningProgressChange
 import { memoryPathFor, shouldShowPluralInWordHeader, stepLabelsForStrategy, wordTypeFor } from "@/lib/memoryPath";
 import { shouldUseGeneratedMemoryPath } from "@/lib/memoryPathQualityGate";
 import { memoryAssociationsFor, type WordAssociation } from "@/lib/wordAssociations";
+import { curatedBubbleLinks, curatedWordCardFor } from "@/lib/curatedWordCards";
 import type { CourseLevel, LocalizedText } from "@/types/course";
 import type { DailyWordItem, DailyWordPack, WordItem } from "@/types/vocabulary";
 
@@ -1113,7 +1114,9 @@ function WordLinkContent() {
     if (isIncompletePhraseChunk(text)) return false;
     return !/^(ik|jij|je|u|hij|zij|ze|wij|we|jullie|dat|dit)\b/i.test(text);
   };
-  const isNumberMemoryPath = memoryPath.wordType === "number";
+  // 有手写定稿的词：记忆路径、能说的一句、联想泡泡都只读定稿（只在中文界面）。
+  const curatedCard = language === "zh" ? curatedWordCardFor(selected.id) : undefined;
+  const isNumberMemoryPath = !curatedCard && memoryPath.wordType === "number";
   const memoryStepLabels = stepLabelsForStrategy(memoryPath.strategy, language);
   const visibleMemoryPhraseChunks = memoryPath.phraseChunks.filter((chunk) => isDisplayPhraseChunk(chunk.dutch));
   const visibleMemoryOutputSentences = memoryPath.outputSentences.filter((sentence) =>
@@ -1131,7 +1134,7 @@ function WordLinkContent() {
   const visiblePhraseChunkDetails = (selectedBubble?.phraseChunkDetails ?? []).filter((chunk) =>
     isDisplayPhraseChunk(chunk.dutch)
   );
-  const memoryExplanation = language === "zh" ? memoryPath.explanationZh : memoryPath.explanationEn;
+  const memoryExplanation = curatedCard ? "" : language === "zh" ? memoryPath.explanationZh : memoryPath.explanationEn;
   const firstPhraseChunk = visibleMemoryPhraseChunks[0];
   const fallbackOutputSentence = visibleExampleSentences[0]
     ? {
@@ -1140,7 +1143,9 @@ function WordLinkContent() {
         meaningEn: visibleExampleSentences[0].meaning.en,
       }
     : undefined;
-  const firstOutputSentence = visibleMemoryOutputSentences[0] ?? fallbackOutputSentence;
+  const firstOutputSentence = curatedCard
+    ? { dutch: curatedCard.sayIt.nl, meaningZh: curatedCard.sayIt.zh, meaningEn: curatedCard.sayIt.zh }
+    : visibleMemoryOutputSentences[0] ?? fallbackOutputSentence;
   const todayPhraseChunkTexts = (visiblePhraseChunkDetails.length
     ? visiblePhraseChunkDetails.map((chunk) => chunk.dutch)
     : visibleMemoryPhraseChunks.map((chunk) => chunk.dutch)
@@ -1162,12 +1167,13 @@ function WordLinkContent() {
     )
     .slice(0, 3);
   const hasOutputSentence = Boolean(firstOutputSentence);
-  const engineMemorySteps = memoryPath.steps?.length
+  const curatedMemorySteps = curatedCard?.memoryPath.steps.map((step) => ({ label: step.label, value: step.text }));
+  const engineMemorySteps = curatedMemorySteps ?? (memoryPath.steps?.length
     ? memoryPath.steps.map((step) => ({
         label: language === "zh" ? step.labelZh : step.labelEn,
         value: language === "zh" ? step.contentZh : step.contentEn,
       }))
-    : undefined;
+    : undefined);
   const rawMemorySteps = engineMemorySteps ?? (isNumberMemoryPath
     ? [
         {
@@ -1198,7 +1204,10 @@ function WordLinkContent() {
         },
       ]);
   const memorySteps = rawMemorySteps.filter((step) => isLearnerVisibleText(step.value));
-  const relatedWords = useMemo(() => memoryAssociationsFor(selected, effectiveWords, 8), [selected, effectiveWords]);
+  const relatedWords = useMemo(
+    () => curatedCard ? curatedBubbleLinks(curatedCard, effectiveWords) : memoryAssociationsFor(selected, effectiveWords, 8),
+    [curatedCard, selected, effectiveWords],
+  );
   const selectedWordKind = wordKindFor(selected, language, selectedVerb);
   const levelLocked = (level: CourseLevel) => !canAccessLevel(level, accessLevel, signedIn);
 
@@ -1552,7 +1561,7 @@ function WordLinkContent() {
                     </h3>
                   </div>
                   <div className="min-w-20 shrink-0 whitespace-nowrap rounded-2xl bg-white px-4 py-3 text-center text-sm font-black leading-6 text-ocean shadow-sm">
-                    {language === "zh" ? memoryPath.titleZh : memoryPath.titleEn}
+                    {curatedCard ? curatedCard.memoryPath.strategyZh : language === "zh" ? memoryPath.titleZh : memoryPath.titleEn}
                   </div>
                 </div>
 
