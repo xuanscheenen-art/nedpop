@@ -25,6 +25,11 @@
     {
      "label": "差异提醒",
      "text": "区别就卡 e/a：English hello，荷兰语 hallo。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "见面才说 hallo；分开时说 dag 或 doei，别对着走的人喊 hallo。",
+     "added": true
     }
    ]
   },
@@ -82,6 +87,11 @@
     {
      "label": "差异提醒",
      "text": "看语境：een dag 是一天，单独 Dag! 是你好/再见。"
+    },
+    {
+     "label": "趣味记忆",
+     "text": "同一个 dag 一天能用两次：早上进门 Dag!（你好），晚上出门 Dag!（再见）。中间这一整天，也是 een dag。",
+     "added": true
     }
    ]
   },
@@ -162,6 +172,11 @@
     {
      "label": "表达功能",
      "text": "回答是否问题时用 ja。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "荷兰人常把 ja 说两遍：Ja ja! 有时是真同意，有时是“好啦好啦知道了”，听语气。",
+     "added": true
     }
    ]
   },
@@ -212,6 +227,11 @@
     {
      "label": "表达功能",
      "text": "回答是否问题时用 nee。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "收银员问 Wilt u een bonnetje?（要小票吗）最常用的回答就是 Nee, dank u.",
+     "added": true
     }
    ]
   },
@@ -267,6 +287,11 @@
     {
      "label": "能说的一句",
      "text": "Ik ben student. = 我是学生。"
+    },
+    {
+     "label": "趣味记忆",
+     "text": "荷兰语的 ik 永远小写，不像英文 I 要大写；只有放在句首才大写 Ik。",
+     "added": true
     }
    ]
   },
@@ -346,6 +371,11 @@
     {
      "label": "能说的一句",
      "text": "Jij bent mijn vriend. = 你是我的朋友。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "问句里动词跑到 jij 前面时去掉 -t：Woon jij hier?（不是 woont jij）。",
+     "added": true
     }
    ]
   },
@@ -420,6 +450,11 @@
     {
      "label": "差异提醒",
      "text": "区别卡 a/aa：English name，荷兰语 naam。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "打电话、挂号第一句常听到：Wat is uw naam? 先报 voornaam 再报 achternaam。",
+     "added": true
     }
    ]
   },
@@ -495,6 +530,11 @@
     {
      "label": "能说的一句",
      "text": "Ik woon in Nederland. = 我住在荷兰。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "市政厅、银行开户的表格上写 Woonplaats = 你住的城市，就是从 wonen 来的。",
+     "added": true
     }
    ]
   },
@@ -563,6 +603,11 @@
     {
      "label": "差异提醒",
      "text": "完整动词是 komen；“我来”用 ik kom。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "说“我从哪里来”是 Ik kom uit + 国家；说“我来了”是 Ik kom eraan!",
+     "added": true
     }
    ]
   },
@@ -605,6 +650,11 @@
     {
      "label": "差异提醒",
      "text": "区别卡 o/e：English good，荷兰语 goed。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "别人问 Hoe gaat het?（你好吗），最常听到的回答就是 Goed, dank je!",
+     "added": true
     }
    ]
   },
@@ -616,8 +666,16 @@
    {
     "nl": "ondergoed",
     "label": "同词族",
-    "why": "goed 和 ondergoed 都带着 goed（好）这块意思，像一组亲戚词。",
-    "meaning": "内衣"
+    "why": "这里的 goed 是“东西、物品”：onder（下面）+ goed（东西）= 贴身穿在下面的东西 = 内衣。",
+    "meaning": "内衣",
+    "edited": true
+   },
+   {
+    "nl": "speelgoed",
+    "label": "同词族",
+    "why": "goed 在这里也是“东西”：spelen（玩）+ goed（东西）= 玩的东西 = 玩具。",
+    "meaning": "玩具",
+    "added": true
    },
    {
     "nl": "goedemorgen",
@@ -681,6 +739,11 @@
     {
      "label": "记忆钩子",
      "text": "goed=好 + morgen=早上 / 明天，合起来就是「早上好」。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "大约中午 12 点前说；进诊所、办公室、小店都可以先来一句 Goedemorgen!",
+     "added": true
     }
    ]
   },
@@ -746,6 +809,11 @@
     {
      "label": "记忆钩子",
      "text": "goed=好 + middag=中午 / 下午，合起来就是「下午好」。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "大约 12 点到 6 点说。打电话给机构时，对方常用 Goedemiddag 开场。",
+     "added": true
     }
    ]
   },
@@ -811,6 +879,11 @@
     {
      "label": "记忆钩子",
      "text": "goed=好 + avond=晚上，合起来就是「晚上好」。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "傍晚 6 点后见面时说；睡前道别说 welterusten，不说 goedenavond。",
+     "added": true
     }
    ]
   },
@@ -880,6 +953,11 @@
     {
      "label": "表达功能",
      "text": "离开、结束对话、告别时说 tot ziens。"
+    },
+    {
+     "label": "趣味记忆",
+     "text": "tot = 直到，ziens 来自 zien（见）：直到再见面，和中文“再见”是一个思路。",
+     "added": true
     }
    ]
   },
@@ -948,6 +1026,11 @@
     {
      "label": "表达功能",
      "text": "别人帮你、递东西给你、回答你之后，用 dank je 表示感谢。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "对熟人说 dank je，对店员、医生说 dank u；更热情就加 wel：dank je wel。",
+     "added": true
     }
    ]
   },
@@ -1016,6 +1099,11 @@
     {
      "label": "表达功能",
      "text": "收到帮助或服务后直接说 bedankt。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "bedankt 对谁都能说，不用分 je 和 u；谢某件事加 voor：Bedankt voor je hulp!",
+     "added": true
     }
    ]
   },
@@ -1076,6 +1164,11 @@
     {
      "label": "表达功能",
      "text": "请求时表示“请”，递东西时表示“给你”。"
+    },
+    {
+     "label": "趣味记忆",
+     "text": "拆开读：als je blieft = 如果你乐意。所以请求时是“请”，递东西时是“给你，请收下”。",
+     "added": true
     }
    ]
   },
@@ -1138,6 +1231,11 @@
     {
      "label": "英文桥梁",
      "text": "sorry ≈ sorry"
+    },
+    {
+     "label": "日常卡点",
+     "text": "没听清不说 Wat?，说 Sorry? 或 Sorry, wat zegt u? 更礼貌。",
+     "added": true
     }
    ]
   },
@@ -1194,6 +1292,11 @@
     {
      "label": "别混淆",
      "text": "不要把 u 和 uw 混写：名词前用 uw。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "u 后面动词带 -t：u woont、u heeft。最常用的礼貌开口：Kunt u mij helpen?",
+     "added": true
     }
    ]
   },
@@ -1261,11 +1364,16 @@
     },
     {
      "label": "接法提醒",
-     "text": "ik heet = 我（主语）"
+     "text": "ik heet Lin = 我叫 Lin"
     },
     {
      "label": "常用搭配",
-     "text": "hoe heet je = 你（常用弱读）"
+     "text": "Hoe heet je? = 你叫什么名字？"
+    },
+    {
+     "label": "日常卡点",
+     "text": "自我介绍可以说 Ik heet Lin，也可以说 Mijn naam is Lin，意思一样。",
+     "added": true
     }
    ]
   },
@@ -1336,6 +1444,11 @@
     {
      "label": "能说的一句",
      "text": "Hij zoekt zijn fiets. = 他在找他的自行车。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "说职业时 Ik ben 后面不加 een：Ik ben student、Ik ben leraar。",
+     "added": true
     }
    ]
   },
@@ -1378,6 +1491,11 @@
     {
      "label": "结构提醒",
      "text": "mijn boek = 我的书"
+    },
+    {
+     "label": "使用提醒",
+     "text": "de 词、het 词前面都用 mijn，不用变：mijn naam、mijn boek。",
+     "added": true
     }
    ]
   },
@@ -1456,6 +1574,11 @@
     {
      "label": "结构提醒",
      "text": "jouw naam = 你的名字"
+    },
+    {
+     "label": "使用提醒",
+     "text": "对陌生人说“您的”用 uw：Wat is uw naam?；口语里 jouw 常弱读成 je：je naam。",
+     "added": true
     }
    ]
   },
@@ -1524,6 +1647,11 @@
     {
      "label": "判断方式",
      "text": "问联系人、负责人、来电人时用。"
+    },
+    {
+     "label": "别混淆",
+     "text": "wie 读起来像英文 we，但意思是 who；“我们”是 wij。",
+     "added": true
     }
    ]
   },
@@ -1580,6 +1708,11 @@
     {
      "label": "判断方式",
      "text": "没听懂任务、信件、要求时很有用。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "没听清直接喊 Wat? 有点冲，礼貌说 Sorry, wat zegt u?",
+     "added": true
     }
    ]
   },
@@ -1641,6 +1774,11 @@
     {
      "label": "能说的一句",
      "text": "Ik stap hier uit. = 我在这里下车。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "火车到站常听到 Uitstappen!（下车）；出口的牌子写 Uitgang。",
+     "added": true
     }
    ]
   },
@@ -1726,6 +1864,11 @@
     {
      "label": "能说的一句",
      "text": "Ik woon in Nederland. = 我住在荷兰。"
+    },
+    {
+     "label": "别混淆",
+     "text": "in 是在里面，在上面用 op：in de tas（包里），op de tafel（桌上）。",
+     "added": true
     }
    ]
   },
@@ -1801,6 +1944,11 @@
     {
      "label": "用法规则",
      "text": "介绍来自哪里、住在哪里。"
+    },
+    {
+     "label": "别混淆",
+     "text": "国家是 China，语言是 Chinees，“中国人”也是 Chinees 或 Chinese。读音像“希纳”。",
+     "added": true
     }
    ]
   },
@@ -1858,6 +2006,11 @@
     {
      "label": "用法规则",
      "text": "介绍来自哪里、住在哪里。"
+    },
+    {
+     "label": "趣味记忆",
+     "text": "neder = 低，land = 国家：低地之国。很多地方比海平面还低，英文 the Netherlands 也是这个意思。",
+     "added": true
     }
    ]
   },
@@ -1927,6 +2080,11 @@
     {
      "label": "能说的一句",
      "text": "Ik woon in de stad. = 我住在城市里。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "去市中心看指示牌写 Centrum；问路说 Waar is het centrum van de stad?",
+     "added": true
     }
    ]
   },
@@ -1978,6 +2136,11 @@
     {
      "label": "能说的一句",
      "text": "Uit welk land kom je? = 你来自哪个国家？"
+    },
+    {
+     "label": "使用提醒",
+     "text": "冠词 het land，复数 landen；表格上 Land van herkomst = 来源国。",
+     "added": true
     }
    ]
   },
@@ -2039,6 +2202,11 @@
     {
      "label": "能说的一句",
      "text": "Hier is mijn pas. = 这是我的证件。"
+    },
+    {
+     "label": "英文桥梁",
+     "text": "hier ≈ here，形和音都接近；递东西说 Hier is...（给你）。",
+     "added": true
     }
    ]
   },
@@ -2082,6 +2250,11 @@
     {
      "label": "能说的一句",
      "text": "Daar is de balie. = 柜台在那里。"
+    },
+    {
+     "label": "英文桥梁",
+     "text": "daar ≈ there：英文 th 在荷兰语常变成 d，像 dat ≈ that、dit ≈ this。",
+     "added": true
     }
    ]
   },
@@ -2148,6 +2321,11 @@
     {
      "label": "差异提醒",
      "text": "speak 帮认意思；荷兰语完整动词 spreken，ik spreek。"
+    },
+    {
+     "label": "别混淆",
+     "text": "说一种语言用 spreken：Ik spreek Chinees；说一句话、说内容用 zeggen。",
+     "added": true
     }
    ]
   },
@@ -2208,6 +2386,11 @@
     {
      "label": "能说的一句",
      "text": "Ik spreek Nederlands. = 我说荷兰语。"
+    },
+    {
+     "label": "别混淆",
+     "text": "Nederlands 是荷兰语；“荷兰人”是 Nederlander。国家 Nederland 加 -s 就是语言。",
+     "added": true
     }
    ]
   },
@@ -2268,6 +2451,11 @@
     {
      "label": "能说的一句",
      "text": "Ik spreek Chinees. = 我说中文。"
+    },
+    {
+     "label": "类别规则",
+     "text": "语言名很多是国家名变出来的：China → Chinees，Nederland → Nederlands，Engeland → Engels。",
+     "added": true
     }
    ]
   },
@@ -2328,6 +2516,11 @@
     {
      "label": "能说的一句",
      "text": "Ik spreek Engels. = 我说英语。"
+    },
+    {
+     "label": "别混淆",
+     "text": "het Engels 是语言，不要说成 Engelsen；问“您会说英语吗”：Spreekt u Engels?",
+     "added": true
     }
    ]
   },
@@ -2384,6 +2577,11 @@
     {
      "label": "能说的一句",
      "text": "Ik spreek een beetje Nederlands. = 我会说一点荷兰语。"
+    },
+    {
+     "label": "趣味记忆",
+     "text": "beetje 来自 beet（咬一口）+ -je（小）：咬一小口，就是“一点点”。",
+     "added": true
     }
    ]
   },
@@ -2438,6 +2636,11 @@
     {
      "label": "能说的一句",
      "text": "Ik begrijp het niet. = 我不明白。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "niet 常放在句尾：Ik begrijp het niet.",
+     "added": true
     }
    ]
   },
@@ -2494,6 +2697,11 @@
     {
      "label": "能说的一句",
      "text": "Ik begrijp het. = 我明白了。"
+    },
+    {
+     "label": "趣味记忆",
+     "text": "grijpen = 抓住，be- 加在前面：把意思抓住了 = 理解了。英文 grasp 也是这个思路。",
+     "added": true
     }
    ]
   },
@@ -2550,6 +2758,11 @@
     {
      "label": "能说的一句",
      "text": "Ik leer de taal. = 我学习这门语言。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "移民课程常听到 taalcursus（语言课）、taalschool（语言学校）、taalmaatje（语言伙伴）。",
+     "added": true
     }
    ]
   },
@@ -2635,6 +2848,11 @@
     {
      "label": "能说的一句",
      "text": "Ik heb nul fouten. = 我有零个错误。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "荷兰手机号都以 06 开头，读作 nul zes。",
+     "added": true
     }
    ]
   },
@@ -2675,6 +2893,11 @@
     {
      "label": "能说的一句",
      "text": "Ik heb een vraag. = 我有一个问题。"
+    },
+    {
+     "label": "别混淆",
+     "text": "数数时写 één、读重音“eyn”；当“一个”时轻读：een boek。",
+     "added": true
     }
    ]
   },
@@ -2707,6 +2930,11 @@
     {
      "label": "能说的一句",
      "text": "Ik heb twee kinderen. = 我有两个孩子。"
+    },
+    {
+     "label": "类别规则",
+     "text": "tw 开头一路连到 twaalf（12）、twintig（20），和英文 two、twelve、twenty 一样。",
+     "added": true
     }
    ]
   },
@@ -2764,6 +2992,11 @@
     {
      "label": "能说的一句",
      "text": "Het is drie uur. = 现在三点。"
+    },
+    {
+     "label": "类别规则",
+     "text": "到十几、几十时 drie 变 der：dertien（13）、dertig（30）。",
+     "added": true
     }
    ]
   },
@@ -2809,6 +3042,11 @@
     {
      "label": "能说的一句",
      "text": "Ik kom om vier uur. = 我四点来。"
+    },
+    {
+     "label": "类别规则",
+     "text": "到十几、几十时 ie 变 ee：veertien（14）、veertig（40）。",
+     "added": true
     }
    ]
   },
@@ -2854,6 +3092,11 @@
     {
      "label": "能说的一句",
      "text": "De trein heeft vijf minuten vertraging. = 火车晚点五分钟。"
+    },
+    {
+     "label": "英文桥梁",
+     "text": "v 对应英文 f：vijf ≈ five。vijftien、vijftig 词干都不变。",
+     "added": true
     }
    ]
   },
@@ -2899,6 +3142,11 @@
     {
      "label": "能说的一句",
      "text": "Ik werk tot zes uur. = 我工作到六点。"
+    },
+    {
+     "label": "英文桥梁",
+     "text": "z 对应英文 s：zes ≈ six、zeven ≈ seven。",
+     "added": true
     }
    ]
   },
@@ -2944,6 +3192,11 @@
     {
      "label": "能说的一句",
      "text": "Ik sta om zeven uur op. = 我七点起床。"
+    },
+    {
+     "label": "英文桥梁",
+     "text": "zeven ≈ seven：z 对 s，v 不变。",
+     "added": true
     }
    ]
   },
@@ -2989,6 +3242,11 @@
     {
      "label": "能说的一句",
      "text": "De les begint om acht uur. = 课八点开始。"
+    },
+    {
+     "label": "英文桥梁",
+     "text": "acht ≈ eight：英文 -ght 在荷兰语常是 -cht，像 night = nacht、light = licht。",
+     "added": true
     }
    ]
   },
@@ -3034,6 +3292,11 @@
     {
      "label": "能说的一句",
      "text": "Ik kom om negen uur. = 我九点来。"
+    },
+    {
+     "label": "英文桥梁",
+     "text": "negen ≈ nine，-tien、-tig 直接接上：negentien、negentig。",
+     "added": true
     }
    ]
   },
@@ -3079,6 +3342,11 @@
     {
      "label": "能说的一句",
      "text": "Ik wacht tien minuten. = 我等十分钟。"
+    },
+    {
+     "label": "类别规则",
+     "text": "13 到 19 都是“个位 + tien”：dertien、veertien……和英文 -teen 一样。",
+     "added": true
     }
    ]
   },
@@ -3130,6 +3398,11 @@
     {
      "label": "能说的一句",
      "text": "Ik wacht elf minuten. = 我等十一分钟。"
+    },
+    {
+     "label": "趣味记忆",
+     "text": "elf 在荷兰语里也是“精灵”（een elf）：记成十一个小精灵。",
+     "added": true
     }
    ]
   },
@@ -3175,6 +3448,11 @@
     {
      "label": "能说的一句",
      "text": "Ik wacht twaalf minuten. = 我等十二分钟。"
+    },
+    {
+     "label": "英文桥梁",
+     "text": "twaalf ≈ twelve，和 elf 一样不按 -tien 规则。",
+     "added": true
     }
    ]
   },
@@ -3220,6 +3498,11 @@
     {
      "label": "能说的一句",
      "text": "Ik wacht dertien minuten. = 我等十三分钟。"
+    },
+    {
+     "label": "别混淆",
+     "text": "不是 drietien：r 跑到 e 后面变 der；30 也是 der：dertig。",
+     "added": true
     }
    ]
   },
@@ -3271,6 +3554,11 @@
     {
      "label": "能说的一句",
      "text": "Ik wacht veertien minuten. = 我等十四分钟。"
+    },
+    {
+     "label": "趣味记忆",
+     "text": "over veertien dagen = 两周后，荷兰人约时间常这样说。",
+     "added": true
     }
    ]
   },
@@ -3322,6 +3610,11 @@
     {
      "label": "能说的一句",
      "text": "Ik wacht vijftien minuten. = 我等十五分钟。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "kwart（一刻钟）= 15 分钟：kwart over drie = 三点十五。",
+     "added": true
     }
    ]
   },
@@ -3373,6 +3666,11 @@
     {
      "label": "能说的一句",
      "text": "Ik wacht zestien minuten. = 我等十六分钟。"
+    },
+    {
+     "label": "别混淆",
+     "text": "16 和 60 只差尾巴：zestien（-tien）/ zestig（-tig），听的时候抓最后一个音节。",
+     "added": true
     }
    ]
   },
@@ -3424,6 +3722,11 @@
     {
      "label": "能说的一句",
      "text": "Ik wacht zeventien minuten. = 我等十七分钟。"
+    },
+    {
+     "label": "别混淆",
+     "text": "17 和 70 只差尾巴：zeventien / zeventig。",
+     "added": true
     }
    ]
   },
@@ -3475,6 +3778,11 @@
     {
      "label": "能说的一句",
      "text": "Ik wacht achttien minuten. = 我等十八分钟。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "在荷兰 18 岁成年，买酒、香烟要 18+：Je moet achttien zijn.",
+     "added": true
     }
    ]
   },
@@ -3526,6 +3834,11 @@
     {
      "label": "能说的一句",
      "text": "Ik wacht negentien minuten. = 我等十九分钟。"
+    },
+    {
+     "label": "别混淆",
+     "text": "19 和 90 只差尾巴：negentien / negentig。",
+     "added": true
     }
    ]
   },
@@ -3577,6 +3890,11 @@
     {
      "label": "能说的一句",
      "text": "Dat kost twintig euro. = 那个二十欧。"
+    },
+    {
+     "label": "趣味记忆",
+     "text": "twin 和 twee 同源（英文 twin = 双胞胎）：twin + tig = 两个十 = 二十。",
+     "added": true
     }
    ]
   },
@@ -3622,6 +3940,11 @@
     {
      "label": "能说的一句",
      "text": "Dit is mijn adres. = 这是我的地址。"
+    },
+    {
+     "label": "英文桥梁",
+     "text": "dit ≈ this：英文 th 在荷兰语常变成 d。",
+     "added": true
     }
    ]
   },
@@ -3664,6 +3987,11 @@
     {
      "label": "能说的一句",
      "text": "Dat is goed. = 那可以。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "同意对方时最常说 Dat klopt!（对的）或 Dat is goed.（可以）。",
+     "added": true
     }
    ]
   },
@@ -3710,6 +4038,11 @@
     {
      "label": "能说的一句",
      "text": "Hij zoekt zijn fiets. = 他在找他的自行车。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "问价钱、时间都用 is：Hoeveel is het?、Hoe laat is het?",
+     "added": true
     }
    ]
   },
@@ -3770,6 +4103,11 @@
     {
      "label": "能说的一句",
      "text": "Ik begrijp het niet. = 我不明白这件事。"
+    },
+    {
+     "label": "趣味记忆",
+     "text": "所有 -je 结尾的小词都是 het：het meisje、het kaartje，这是最省力的 het 规则。",
+     "added": true
     }
    ]
   },
@@ -3805,6 +4143,11 @@
     {
      "label": "差异提醒",
      "text": "别照 English book 读；boek 的 oe 是荷兰语长音。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "图书馆是 bibliotheek；在网上订东西说 boeken（预订），和书同一个词。",
+     "added": true
     }
    ]
   },
@@ -3889,6 +4232,11 @@
     {
      "label": "差异提醒",
      "text": "荷兰语形式：de pen，复数 pennen。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "办事签字时常听到 Heeft u een pen?（您有笔吗？）",
+     "added": true
     }
    ]
   },
@@ -3927,6 +4275,11 @@
     {
      "label": "能说的一句",
      "text": "Ik pak mijn tas. = 我拿起我的包。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "超市问你要不要袋子：Wilt u een tas?",
+     "added": true
     }
    ]
   },
@@ -3997,6 +4350,11 @@
     {
      "label": "常用搭配",
      "text": "tijd hebben = 有时间"
+    },
+    {
+     "label": "日常卡点",
+     "text": "去看医生、办事最常说：Ik heb een afspraak.（我有预约。）",
+     "added": true
     }
    ]
   },
@@ -4039,6 +4397,11 @@
     {
      "label": "常用搭配",
      "text": "tijd hebben = 有时间"
+    },
+    {
+     "label": "日常卡点",
+     "text": "honger hebben = 饿了，dorst hebben = 渴了：荷兰语说“有饿”，不说“是饿”。",
+     "added": true
     }
    ]
   },
@@ -4074,6 +4437,11 @@
     {
      "label": "能说的一句",
      "text": "Ik heb geen tijd. = 我没有时间。"
+    },
+    {
+     "label": "趣味记忆",
+     "text": "geen 来自古荷兰语 ne + een（不 + 一个）：一个也没有。",
+     "added": true
     }
    ]
   },
@@ -4112,6 +4480,11 @@
     {
      "label": "判断方式",
      "text": "听到 wel，通常前面有个“不”的压力。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "Dank je wel 里的 wel 只是加强语气：真的谢谢你。",
+     "added": true
     }
    ]
   },
@@ -4166,6 +4539,11 @@
     {
      "label": "差异提醒",
      "text": "别找 phone；日常“电话/手机”常说 de telefoon，复数 telefoons。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "手机没电说 Mijn telefoon is leeg（我的手机空了）。",
+     "added": true
     }
    ]
   },
@@ -4208,6 +4586,11 @@
     {
      "label": "差异提醒",
      "text": "kaart 可以指卡片、银行卡或地图；荷兰语形式是 de kaart，复数 kaarten。"
+    },
+    {
+     "label": "多义词",
+     "text": "同一个 kaart：付钱时是卡（Kan ik met kaart betalen?），问路时是地图，坐车看展时是票（kaartje）。",
+     "added": true
     }
    ]
   },
@@ -4273,15 +4656,20 @@
   ],
   "memoryPath": {
    "title": "第一生活画面",
-   "explanation": "把“钱”放回最常遇到它的日常场景，那个具体的人、物或事件就是 geld。",
+   "explanation": "钱包里的硬币和纸币，买东西时掏出来的那个，就是 geld。",
    "steps": [
     {
      "label": "第一画面",
-     "text": "把“钱”放回最常遇到它的日常场景，那个具体的人、物或事件就是 geld。"
+     "text": "钱包里的硬币和纸币，买东西时掏出来的那个，就是 geld。"
     },
     {
      "label": "能说的一句",
      "text": "Ik heb geen geld bij me. = 我身上没有带钱。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "取钱是 geld pinnen，提款机叫 pinautomaat；荷兰很多店只收卡。",
+     "added": true
     }
    ]
   },
@@ -4339,6 +4727,11 @@
     {
      "label": "能说的一句",
      "text": "Ik heb een vraag. = 我有一个问题。"
+    },
+    {
+     "label": "别混淆",
+     "text": "vraag 是要人回答的问题；出了麻烦、故障的“问题”是 probleem。",
+     "added": true
     }
    ]
   },
@@ -4408,6 +4801,11 @@
     {
      "label": "差异提醒",
      "text": "别写 problem；荷兰语是 het probleem，复数 problemen。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "别人说谢谢或道歉时，回一句 Geen probleem!（没问题）。",
+     "added": true
     }
    ]
   },
@@ -4460,7 +4858,12 @@
     },
     {
      "label": "接法提醒",
-     "text": "langzaam herhalen = 重复"
+     "text": "langzaam herhalen = 慢慢重复"
+    },
+    {
+     "label": "构词",
+     "text": "her- = 再，halen = 拿：再拿一次 = 重复，像英文 re-。",
+     "added": true
     }
    ]
   },
@@ -4496,7 +4899,7 @@
   ],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Dat is langzaam. = 那是慢一点的。",
+   "explanation": "Dat is langzaam. = 那很慢。",
    "steps": [
     {
      "label": "记忆钩子",
@@ -4504,11 +4907,16 @@
     },
     {
      "label": "能说的一句",
-     "text": "Dat is langzaam. = 那是慢一点的。"
+     "text": "Dat is langzaam. = 那很慢。"
     },
     {
      "label": "结构提醒",
      "text": "langzaam spreken = 慢一点说"
+    },
+    {
+     "label": "日常卡点",
+     "text": "听不懂时最救命的一句：Kunt u langzaam praten?（您能说慢点吗？）",
+     "added": true
     }
    ]
   },
@@ -4551,6 +4959,11 @@
     {
      "label": "表达功能",
      "text": "对工作人员、陌生人或正式场合，用 alstublieft 表示“请/给您”。"
+    },
+    {
+     "label": "趣味记忆",
+     "text": "als-t-u-blieft：中间那个 u 就是“您”，所以这是对“您”说的请。",
+     "added": true
     }
    ]
   },
@@ -4608,6 +5021,11 @@
     {
      "label": "差异提醒",
      "text": "求助常说 Kunt u mij helpen?，不是只喊 help。"
+    },
+    {
+     "label": "别混淆",
+     "text": "动词 helpen，名词“帮助”是 hulp：Ik heb hulp nodig.",
+     "added": true
     }
    ]
   },
@@ -4637,15 +5055,20 @@
   ],
   "memoryPath": {
    "title": "句型框架",
-   "explanation": "kunt u mij helpen = 您可以帮我吗？；kunt u dat herhalen = 您可以吗",
+   "explanation": "kunt u mij helpen = 您可以帮我吗？；kunt u dat herhalen = 您能重复一下吗",
    "steps": [
     {
      "label": "短语用法",
-     "text": "kunt u dat herhalen = 您可以吗"
+     "text": "kunt u dat herhalen = 您能重复一下吗"
     },
     {
      "label": "能说的一句",
      "text": "Kunt u mij helpen? = 您能帮我吗？"
+    },
+    {
+     "label": "使用提醒",
+     "text": "Kunt u ...? 后面直接接动词原形放句尾：Kunt u dat herhalen?",
+     "added": true
     }
    ]
   },
@@ -4690,6 +5113,11 @@
     {
      "label": "能说的一句",
      "text": "Nog een keer, alstublieft. = 请再来一遍。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "上课没听清、店员说太快，都可以说 Nog een keer, alstublieft.",
+     "added": true
     }
    ]
   },
@@ -4732,6 +5160,11 @@
     {
      "label": "差异提醒",
      "text": "say 只帮认意思；荷兰语完整动词是 zeggen，ik 形式是 zeg。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "Hoe zeg je ... in het Nederlands? = ……用荷兰语怎么说？学语言最好用的一句。",
+     "added": true
     }
    ]
   },
@@ -4804,6 +5237,11 @@
     {
      "label": "差异提醒",
      "text": "leuk 和 fijn / prettig / aangenaam 词义相近，核心差别看语气和使用范围。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "荷兰人最爱说的评价词：Leuk!（真不错）；认识新朋友说 Leuk je te ontmoeten.",
+     "added": true
     }
    ]
   },
@@ -4857,7 +5295,12 @@
     },
     {
      "label": "差异提醒",
-     "text": "荷兰语形式：de deur，复数 deurs。"
+     "text": "荷兰语形式：de deur，复数 deuren。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "门上写 Duwen = 推，Trekken = 拉。",
+     "added": true
     }
    ]
   },
@@ -4912,6 +5355,11 @@
     {
      "label": "差异提醒",
      "text": "ijs 可指冰，也常指冰淇淋；冠词是 het ijs。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "买冰淇淋说 een ijsje；冬天运河结冰，荷兰人会去 schaatsen（滑冰）。",
+     "added": true
     }
    ]
   },
@@ -4956,6 +5404,11 @@
     {
      "label": "能说的一句",
      "text": "Ik kijk naar het bord. = 我看黑板。"
+    },
+    {
+     "label": "别混淆",
+     "text": "kijken 是主动去看；偶然看见用 zien：Ik kijk naar de tv / Ik zie een kat.",
+     "added": true
     }
    ]
   },
@@ -4994,6 +5447,11 @@
     {
      "label": "结构提醒",
      "text": "blij zijn = 高兴"
+    },
+    {
+     "label": "使用提醒",
+     "text": "为某事高兴用 met：Ik ben blij met het cadeau.",
+     "added": true
     }
    ]
   },
@@ -5052,6 +5510,11 @@
     {
      "label": "能说的一句",
      "text": "Ik kom uit China. = 我来自中国。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "问别人：Waar kom je vandaan? 回答：Ik kom uit China.",
+     "added": true
     }
    ]
   },
@@ -5102,6 +5565,11 @@
     {
      "label": "能说的一句",
      "text": "Ik woon in Nederland. = 我住在荷兰。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "问别人：Waar woon je? 回答：Ik woon in Utrecht.",
+     "added": true
     }
    ]
   },
@@ -5150,6 +5618,11 @@
     {
      "label": "能说的一句",
      "text": "Ik wacht eenentwintig minuten. = 我等二十一分钟。"
+    },
+    {
+     "label": "趣味记忆",
+     "text": "像童谣里的“四和二十只黑鸟”（four and twenty），老英语也是个位在前；荷兰语一直保留了这个顺序。",
+     "added": true
     }
    ]
   },
@@ -5201,6 +5674,11 @@
     {
      "label": "能说的一句",
      "text": "Ik wacht tweeëntwintig minuten. = 我等二十二分钟。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "ee 后面接 en 时加两点写成 ën，提醒你分开读：twee-en-twintig。",
+     "added": true
     }
    ]
   },
@@ -5252,6 +5730,11 @@
     {
      "label": "能说的一句",
      "text": "Ik wacht dertig minuten. = 我等三十分钟。"
+    },
+    {
+     "label": "类别规则",
+     "text": "和 dertien 一样用 der：drie → der。",
+     "added": true
     }
    ]
   },
@@ -5303,6 +5786,11 @@
     {
      "label": "能说的一句",
      "text": "Dat kost veertig euro. = 那个四十欧。"
+    },
+    {
+     "label": "类别规则",
+     "text": "和 veertien 一样 ie 变 ee：vier → veer。",
+     "added": true
     }
    ]
   },
@@ -5354,6 +5842,11 @@
     {
      "label": "能说的一句",
      "text": "Ik betaal vijftig euro. = 我付五十欧。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "打折牌子上常见 50% korting = vijftig procent korting。",
+     "added": true
     }
    ]
   },
@@ -5405,6 +5898,11 @@
     {
      "label": "能说的一句",
      "text": "Ik wacht zestig minuten. = 我等六十分钟。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "一小时 = zestig minuten。",
+     "added": true
     }
    ]
   },
@@ -5456,6 +5954,11 @@
     {
      "label": "能说的一句",
      "text": "Ik wacht zeventig minuten. = 我等七十分钟。"
+    },
+    {
+     "label": "别混淆",
+     "text": "70 和 17 只差尾巴：zeventig（-tig）/ zeventien（-tien）。",
+     "added": true
     }
    ]
   },
@@ -5501,6 +6004,11 @@
     {
      "label": "能说的一句",
      "text": "Ik wacht tachtig minuten. = 我等八十分钟。"
+    },
+    {
+     "label": "趣味记忆",
+     "text": "唯一多一个 t 的整十：t + acht + ig。记成“八十岁的老人要拄拐杖 t”。",
+     "added": true
     }
    ]
   },
@@ -5546,6 +6054,11 @@
     {
      "label": "能说的一句",
      "text": "Ik wacht negentig minuten. = 我等九十分钟。"
+    },
+    {
+     "label": "别混淆",
+     "text": "90 和 19 只差尾巴：negentig / negentien。",
+     "added": true
     }
    ]
   },
@@ -5591,6 +6104,11 @@
     {
      "label": "能说的一句",
      "text": "Dat kost honderd euro. = 那个一百欧。"
+    },
+    {
+     "label": "英文桥梁",
+     "text": "honderd ≈ hundred。说“一百”不加 een：honderd euro。",
+     "added": true
     }
    ]
   },
@@ -5628,6 +6146,11 @@
     {
      "label": "能说的一句",
      "text": "Iedere mens heeft een naam. = 每个人都有名字。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "复数 mensen 最常用：Er zijn veel mensen.（人很多）",
+     "added": true
     }
    ]
   },
@@ -5667,6 +6190,11 @@
     {
      "label": "差异提醒",
      "text": "荷兰语要连 de man 记，复数不是 mans，是 mannen。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "mijn man = 我丈夫；mannen 是复数，厕所门上写 Heren 或 Mannen。",
+     "added": true
     }
    ]
   },
@@ -5726,6 +6254,11 @@
     {
      "label": "能说的一句",
      "text": "De vrouw heet Anna. = 这个女人叫 Anna。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "mijn vrouw = 我妻子；正式称呼女士用 mevrouw：Goedemorgen, mevrouw!",
+     "added": true
     }
    ]
   },
@@ -5789,6 +6322,11 @@
     {
      "label": "差异提醒",
      "text": "别当 English kind；这里是“孩子”，het kind，复数 kinderen。"
+    },
+    {
+     "label": "英文桥梁",
+     "text": "kind 就是 kindergarten（幼儿园）里的 kind：孩子的花园。",
+     "added": true
     }
    ]
   },
@@ -5863,6 +6401,11 @@
     {
      "label": "能说的一句",
      "text": "De leraar legt het uit. = 老师在解释这件事。"
+    },
+    {
+     "label": "构词",
+     "text": "女老师是 lerares（-es 表示女性）；“学生”是 leerling，同一个词根 leer-。",
+     "added": true
     }
    ]
   },
@@ -5943,6 +6486,11 @@
     {
      "label": "差异提醒",
      "text": "荷兰语形式：de student，复数 studenten。"
+    },
+    {
+     "label": "别混淆",
+     "text": "荷兰语 student 主要指大学生；中小学生说 leerling。",
+     "added": true
     }
    ]
   },
@@ -6029,6 +6577,11 @@
     {
      "label": "差异提醒",
      "text": "listen 给动作意思；荷兰语完整形是 luisteren。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "听某样东西要加 naar：luisteren naar muziek、Luister naar mij!",
+     "added": true
     }
    ]
   },
@@ -6097,6 +6650,11 @@
     {
      "label": "常用搭配",
      "text": "de handleiding lezen = 读说明书"
+    },
+    {
+     "label": "英文桥梁",
+     "text": "lezen 和德语 lesen 几乎一样；ik lees：z 变 s。",
+     "added": true
     }
    ]
   },
@@ -6165,6 +6723,11 @@
     {
      "label": "常用搭配",
      "text": "een e-mail schrijven = 写一封邮件"
+    },
+    {
+     "label": "英文桥梁",
+     "text": "schrijven ≈ scribe/script：都是“写”的那一家。ik schrijf：v 变 f。",
+     "added": true
     }
    ]
   },
@@ -6239,6 +6802,11 @@
     {
      "label": "差异提醒",
      "text": "click 帮认意思；荷兰语写 klikken，ik 形式是 klik。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "网页按钮旁常写 Klik hier（点这里）。",
+     "added": true
     }
    ]
   },
@@ -6283,6 +6851,11 @@
     {
      "label": "差异提醒",
      "text": "begin 帮认意思；荷兰语完整动词是 beginnen，ik 形式是 begin。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "开始做某事用 met：Ik begin met de les.；课几点开始：De les begint om negen uur.",
+     "added": true
     }
    ]
   },
@@ -6333,6 +6906,11 @@
     {
      "label": "差异提醒",
      "text": "stop 帮认意思；荷兰语完整动词是 stoppen，ik 形式是 stop。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "公交车上按 STOP 按钮；“戒烟”是 stoppen met roken。",
+     "added": true
     }
    ]
   },
@@ -6383,6 +6961,11 @@
     {
      "label": "差异提醒",
      "text": "open 可是状态“开着”，动作常看句子位置。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "店门牌子：Open / Gesloten（关门）。动作“打开”是 openen 或 opendoen。",
+     "added": true
     }
    ]
   },
@@ -6469,6 +7052,11 @@
     {
      "label": "常用搭配",
      "text": "het raam sluiten = 关窗"
+    },
+    {
+     "label": "日常卡点",
+     "text": "商店关门时间常写 Wij sluiten om 18.00 uur。",
+     "added": true
     }
    ]
   },
@@ -6551,6 +7139,11 @@
     {
      "label": "能说的一句",
      "text": "Nogmaals, alstublieft. = 请再说一遍。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "比 nog een keer 更书面，邮件里常写：Nogmaals bedankt!（再次感谢）",
+     "added": true
     }
    ]
   },
@@ -6595,6 +7188,11 @@
     {
      "label": "能说的一句",
      "text": "We lossen het samen op. = 我们一起解决这件事。"
+    },
+    {
+     "label": "构词",
+     "text": "samen + wonen = samenwonen（同居）；samen + werken = samenwerken（合作）。",
+     "added": true
     }
    ]
   },
@@ -6657,6 +7255,11 @@
     {
      "label": "能说的一句",
      "text": "Ik kom alleen. = 我一个人来。"
+    },
+    {
+     "label": "多义词",
+     "text": "alleen 还有“只”的意思：Ik spreek alleen Engels.（我只会说英语。）",
+     "added": true
     }
    ]
   },
@@ -6726,7 +7329,12 @@
     },
     {
      "label": "常用搭配",
-     "text": "waarheen gaan = 去waarheen"
+     "text": "naar huis gaan = 回家"
+    },
+    {
+     "label": "日常卡点",
+     "text": "离开时说 Ik ga!（我走啦）；要出门说 Ik ga naar huis.",
+     "added": true
     }
    ]
   },
@@ -6762,6 +7370,11 @@
     {
      "label": "能说的一句",
      "text": "Ik ga naar school. = 我去学校。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "去哪里一定带 naar：Ik ga naar de supermarkt.；“回家”是固定的 naar huis。",
+     "added": true
     }
    ]
   },
@@ -6810,6 +7423,11 @@
     {
      "label": "差异提醒",
      "text": "完整动词是 zien；ik 形式是 zie。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "道别常说 Tot ziens 和 Ik zie je morgen，都来自 zien。",
+     "added": true
     }
    ]
   },
@@ -6863,7 +7481,12 @@
     },
     {
      "label": "接法提醒",
-     "text": "water willen = 想要水"
+     "text": "Ik wil water. = 我想要水。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "点餐时 Ik wil... 有点直，更礼貌说 Ik wil graag... 或 Mag ik...?",
+     "added": true
     }
    ]
   },
@@ -6899,6 +7522,11 @@
     {
      "label": "接法提醒",
      "text": "Nederlands kunnen spreken = 会说荷兰语"
+    },
+    {
+     "label": "日常卡点",
+     "text": "问能不能刷卡：Kan ik met kaart betalen?",
+     "added": true
     }
    ]
   },
@@ -6933,7 +7561,12 @@
     },
     {
      "label": "差异提醒",
-     "text": "不只是 make 东西；荷兰语还能 maken afspraak。"
+     "text": "不只是 make 东西；荷兰语还能说 een afspraak maken。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "预约医生：Ik wil een afspraak maken.；“坏了”说 kapot，修理说 maken：Kun je dit maken?",
+     "added": true
     }
    ]
   },
@@ -6976,6 +7609,11 @@
     {
      "label": "差异提醒",
      "text": "do 只帮认意思；荷兰语完整动词是 doen，当前词形可能是 doe/doet。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "口语“开门/关门”常说 de deur opendoen / dichtdoen。",
+     "added": true
     }
    ]
   },
@@ -7014,6 +7652,11 @@
     {
      "label": "结构提醒",
      "text": "een kleine tas = 一个小包"
+    },
+    {
+     "label": "使用提醒",
+     "text": "名词前要变 kleine：een kleine tas。",
+     "added": true
     }
    ]
   },
@@ -7052,6 +7695,11 @@
     {
      "label": "结构提醒",
      "text": "een grote tas = 一个大包"
+    },
+    {
+     "label": "英文桥梁",
+     "text": "groot ≈ great（巨大）。名词前变 grote：een grote stad。",
+     "added": true
     }
    ]
   },
@@ -7091,6 +7739,11 @@
     {
      "label": "差异提醒",
      "text": "名词前常变 nieuwe：een nieuwe kaart。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "新年快乐是 Gelukkig nieuwjaar!",
+     "added": true
     }
    ]
   },
@@ -7151,6 +7804,11 @@
     {
      "label": "差异提醒",
      "text": "区别卡 l/u：English old，荷兰语 oud。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "问年龄：Hoe oud ben je?（你多大？）答：Ik ben dertig (jaar).",
+     "added": true
     }
    ]
   },
@@ -7189,6 +7847,11 @@
     {
      "label": "能说的一句",
      "text": "Dat is makkelijk. = 那是容易的。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "荷兰人常说 Doe maar makkelijk!（别客气、随意点）",
+     "added": true
     }
    ]
   },
@@ -7233,6 +7896,11 @@
     {
      "label": "能说的一句",
      "text": "Dat is moeilijk. = 那是难的。"
+    },
+    {
+     "label": "构词",
+     "text": "moeite = 费力 + -lijk：费力的 = 难。Geen moeite! = 不费事。",
+     "added": true
     }
    ]
   },
@@ -7274,7 +7942,7 @@
   ],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Dat is snel. = 那是快地的。",
+   "explanation": "Dat is snel. = 那很快。",
    "steps": [
     {
      "label": "记忆钩子",
@@ -7282,11 +7950,16 @@
     },
     {
      "label": "能说的一句",
-     "text": "Dat is snel. = 那是快地的。"
+     "text": "Dat is snel. = 那很快。"
     },
     {
      "label": "结构提醒",
-     "text": "te snel = 快地"
+     "text": "te snel = 太快"
+    },
+    {
+     "label": "日常卡点",
+     "text": "道别时说 Tot snel!（回头见）；别人说太快：U praat te snel.",
+     "added": true
     }
    ]
   },
@@ -7316,15 +7989,20 @@
   ],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Dat is klaar. = 那是完成的。",
+   "explanation": "Het is klaar. = 好了／做完了。",
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "描述状态：Dat is klaar. = 那是完成的。"
+     "text": "描述状态：Het is klaar. = 好了／做完了。"
     },
     {
      "label": "结构提醒",
      "text": "klaar zijn = 准备好了/完成了"
+    },
+    {
+     "label": "日常卡点",
+     "text": "服务员问 Bent u klaar?（您点好了吗/您好了吗？）",
+     "added": true
     }
    ]
   },
@@ -7356,6 +8034,11 @@
     {
      "label": "结构提醒",
      "text": "is juist = 是正确的"
+    },
+    {
+     "label": "别混淆",
+     "text": "juist 也能当副词“正好、恰恰”：Juist! = 没错！",
+     "added": true
     }
    ]
   },
@@ -7395,6 +8078,11 @@
     {
      "label": "差异提醒",
      "text": "别按 English fault 拼写；荷兰语是 de fout，复数 fouten。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "既是形容词“错的”，也是名词 een fout“一个错误”：Ik maak veel fouten.",
+     "added": true
     }
    ]
   },
@@ -7468,6 +8156,11 @@
     {
      "label": "差异提醒",
      "text": "完整动词是 zien；ik 形式是 zie。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "约好下次见：Ik zie je morgen!（明天见）",
+     "added": true
     }
    ]
   },
@@ -7507,6 +8200,11 @@
     {
      "label": "差异提醒",
      "text": "wait 给动作意思；荷兰语完整形是 wachten。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "排队、看病时常听到 Wacht even（等一下）和 wachtkamer（候诊室）。",
+     "added": true
     }
    ]
   },
@@ -7575,6 +8273,11 @@
     {
      "label": "差异提醒",
      "text": "荷兰语形式：de persoon，复数 personen。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "餐厅、门票常写 per persoon（每人）。",
+     "added": true
     }
    ]
   },
@@ -7631,6 +8334,11 @@
     {
      "label": "差异提醒",
      "text": "普通朋友更清楚可说 een vriend van mij；mijn vriend 容易听成男朋友。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "mijn vriend 常被理解成“我男朋友”；普通朋友说 een vriend van mij。",
+     "added": true
     }
    ]
   },
@@ -7687,6 +8395,11 @@
     {
      "label": "能说的一句",
      "text": "Een vriendin van mij belt mij. = 我的一个女性朋友给我打电话。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "mijn vriendin 常被理解成“我女朋友”；普通女性朋友说 een vriendin van mij。",
+     "added": true
     }
    ]
   },
@@ -7731,6 +8444,11 @@
     {
      "label": "差异提醒",
      "text": "荷兰语形式：de baby，复数 baby's。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "复数写 baby's（加撇号）；荷兰人也常用小称 een baby'tje。",
+     "added": true
     }
    ]
   },
@@ -7793,6 +8511,11 @@
     {
      "label": "能说的一句",
      "text": "Het meisje speelt in de tuin. = 女孩在花园里玩。"
+    },
+    {
+     "label": "类别规则",
+     "text": "所有 -je 结尾的小称词都是 het：het meisje，虽然是女孩也用 het。",
+     "added": true
     }
    ]
   },
@@ -7855,6 +8578,11 @@
     {
      "label": "能说的一句",
      "text": "De jongen fietst naar school. = 男孩骑车去学校。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "复数 jongens 也常用来喊一群人：Hoi jongens!（嗨大家）",
+     "added": true
     }
    ]
   },
@@ -7917,6 +8645,11 @@
     {
      "label": "能说的一句",
      "text": "Ik draag een naamkaartje. = 我戴着名牌。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "开会、上课第一天常要戴 naamkaartje。",
+     "added": true
     }
    ]
   },
@@ -7979,6 +8712,11 @@
     {
      "label": "能说的一句",
      "text": "Ik draag een bril. = 我戴眼镜。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "眼镜店叫 opticien；隐形眼镜是 lenzen。",
+     "added": true
     }
    ]
   },
@@ -8039,6 +8777,11 @@
     {
      "label": "能说的一句",
      "text": "Ik schrijf in mijn schrift. = 我写在我的本子里。"
+    },
+    {
+     "label": "别混淆",
+     "text": "schrift 是本子；“书面的”是 schriftelijk，考试分 schriftelijk（笔试）和 mondeling（口试）。",
+     "added": true
     }
    ]
   },
@@ -8105,6 +8848,11 @@
     {
      "label": "差异提醒",
      "text": "别把 appen 当复数：apps 是应用们，appen 是发消息。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "荷兰人说 Ik app je! = 我给你发 WhatsApp。",
+     "added": true
     }
    ]
   },
@@ -8147,6 +8895,11 @@
     {
      "label": "差异提醒",
      "text": "荷兰语形式：de foto，复数 foto's。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "请人帮你拍照：Kunt u een foto maken?",
+     "added": true
     }
    ]
   },
@@ -8213,6 +8966,11 @@
     {
      "label": "差异提醒",
      "text": "荷兰语形式：de soep，复数 soepen。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "荷兰冬天的经典是 erwtensoep（豌豆汤），浓到勺子能立住。",
+     "added": true
     }
    ]
   },
@@ -8269,6 +9027,11 @@
     {
      "label": "能说的一句",
      "text": "Ik kook een ei. = 我煮一个鸡蛋。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "复数 eieren 不是 eis；超市里一盒蛋写 6 eieren。",
+     "added": true
     }
    ]
   },
@@ -8318,6 +9081,11 @@
     {
      "label": "记忆钩子",
      "text": "ja hoor = 当然"
+    },
+    {
+     "label": "使用提醒",
+     "text": "hoor 让语气更轻松友好：Ja hoor = 当然好呀；Nee hoor = 没有啦。",
+     "added": true
     }
    ]
   },
@@ -8349,6 +9117,11 @@
     {
      "label": "记忆钩子",
      "text": "nee hoor = 不"
+    },
+    {
+     "label": "日常卡点",
+     "text": "别人道歉时说 Nee hoor, geen probleem.（没事没事）",
+     "added": true
     }
    ]
   },
@@ -8384,6 +9157,11 @@
     {
      "label": "差异提醒",
      "text": "goed 最通用，fijn 偏感受舒服/愉快，oké 更中性；prima 通常比 oké 更积极一点。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "约时间时最常用的答应：Morgen om tien uur? Prima!",
+     "added": true
     }
    ]
   },
@@ -8431,6 +9209,11 @@
     {
      "label": "差异提醒",
      "text": "确认安排时 oké 很自然；评价很积极时可用 prima 或 goed。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "写法带重音：oké；口语也写 ok。",
+     "added": true
     }
    ]
   },
@@ -8482,6 +9265,11 @@
     {
      "label": "差异提醒",
      "text": "英文给线索，写法固定为荷兰语 welkom。"
+    },
+    {
+     "label": "拆词",
+     "text": "wel（好）+ kom（来）：来得好 = 欢迎，和英文 well + come 一模一样。",
+     "added": true
     }
    ]
   },
@@ -8523,6 +9311,11 @@
     {
      "label": "词块拆开看",
      "text": "拆开：tot = 到 / 直到 + morgen = 早上 / 明天；合起来：明天见"
+    },
+    {
+     "label": "类别规则",
+     "text": "tot + 时间 = ……见：tot morgen、tot straks、tot maandag。",
+     "added": true
     }
    ]
   },
@@ -8564,6 +9357,11 @@
     {
      "label": "词块拆开看",
      "text": "拆开：tot = 到 / 直到 + straks = 一会儿 / 稍后；合起来：一会儿见"
+    },
+    {
+     "label": "使用提醒",
+     "text": "同一天还会再见时说；要隔几天用 tot ziens 或 tot later。",
+     "added": true
     }
    ]
   },
@@ -8601,6 +9399,11 @@
     {
      "label": "记忆钩子",
      "text": "geen probleem = 没问题"
+    },
+    {
+     "label": "使用提醒",
+     "text": "别人说 Dank je 或 Sorry 时都可以回 Geen probleem!",
+     "added": true
     }
    ]
   },
@@ -8642,6 +9445,11 @@
     {
      "label": "能说的一句",
      "text": "Het maakt niet uit. = 没关系/无所谓。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "别人问 Thee of koffie?（茶还是咖啡），无所谓就答 Maakt niet uit.",
+     "added": true
     }
    ]
   },
@@ -8679,6 +9487,11 @@
     {
      "label": "记忆钩子",
      "text": "ik ook = 我也是"
+    },
+    {
+     "label": "别混淆",
+     "text": "同意否定句时用 ik ook niet：Ik heb geen tijd. – Ik ook niet.（我也没有）",
+     "added": true
     }
    ]
   },
@@ -8716,6 +9529,11 @@
     {
      "label": "记忆钩子",
      "text": "ik niet = 我不是"
+    },
+    {
+     "label": "使用提醒",
+     "text": "和别人情况不同时单独回答：Ik drink koffie. – Ik niet.",
+     "added": true
     }
    ]
   },
@@ -8761,6 +9579,11 @@
     {
      "label": "能说的一句",
      "text": "Hier is mijn pas. = 这是我的证件。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "递证件、递钱时说 Hier is mijn pas / Hier is het geld.",
+     "added": true
     }
    ]
   },
@@ -8806,6 +9629,11 @@
     {
      "label": "能说的一句",
      "text": "Daar is de balie. = 柜台在那里。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "看到要等的车来了：Daar is de bus!",
+     "added": true
     }
    ]
   },
@@ -8843,6 +9671,11 @@
     {
      "label": "记忆钩子",
      "text": "kom hier = 来这里"
+    },
+    {
+     "label": "使用提醒",
+     "text": "语气比较直接，常对小孩、宠物说；对大人可说 Kom even hier?",
+     "added": true
     }
    ]
   },
@@ -8884,6 +9717,11 @@
     {
      "label": "词块拆开看",
      "text": "拆开：ga = 去 / 走 + weg = 离开 / 走开；合起来：走开"
+    },
+    {
+     "label": "使用提醒",
+     "text": "Ga weg! 很冲，像“走开”；说自己要走用 Ik ga weg.",
+     "added": true
     }
    ]
   },
@@ -8925,6 +9763,11 @@
     {
      "label": "词块拆开看",
      "text": "拆开：wacht = 等 + even = 一下 / 一会儿；合起来：等一下"
+    },
+    {
+     "label": "使用提醒",
+     "text": "even 让请求变软：Wacht even = 等一下下。礼貌版：Een moment, alstublieft.",
+     "added": true
     }
    ]
   },
@@ -8962,6 +9805,11 @@
     {
      "label": "记忆钩子",
      "text": "kijk hier = 看这里"
+    },
+    {
+     "label": "使用提醒",
+     "text": "指东西给别人看时说；看某样东西用 kijk naar...",
+     "added": true
     }
    ]
   },
@@ -8997,6 +9845,11 @@
     {
      "label": "能说的一句",
      "text": "Zeg maar wat u wilt. = 您可以说您想要什么。"
+    },
+    {
+     "label": "日常卡点",
+     "text": "店员问你要什么时常说 Zeg het maar!（您说吧）",
+     "added": true
     }
    ]
   },
@@ -9039,6 +9892,11 @@
     {
      "label": "差异提醒",
      "text": "give 只帮认意思；荷兰语完整动词是 geven，ik 形式是 geef。"
+    },
+    {
+     "label": "使用提醒",
+     "text": "ik geef：v 变 f。给谁放在前面：Ik geef hem het boek.",
+     "added": true
     }
    ]
   },
@@ -9082,11 +9940,16 @@
     },
     {
      "label": "接法提醒",
-     "text": "mijn telefoon pakken = 我的电话"
+     "text": "mijn telefoon pakken = 拿我的手机"
     },
     {
      "label": "常用搭配",
-     "text": "paspoort pakken = 拿"
+     "text": "je paspoort pakken = 拿护照"
+    },
+    {
+     "label": "日常卡点",
+     "text": "坐车也能说 pakken：Ik pak de bus.（我坐公交）",
+     "added": true
     }
    ]
   },
@@ -9136,7 +9999,12 @@
     },
     {
      "label": "接法提醒",
-     "text": "de stoel zetten = 放置"
+     "text": "de stoel neerzetten = 把椅子放好"
+    },
+    {
+     "label": "别混淆",
+     "text": "竖着放用 zetten（杯子、瓶子），平放用 leggen（书、手机）。",
+     "added": true
     }
    ]
   },
@@ -9183,6 +10051,11 @@
     {
      "label": "差异提醒",
      "text": "leggen 是“放平/放下”；句子里 ik leg，jij legt。"
+    },
+    {
+     "label": "别混淆",
+     "text": "平放用 leggen，竖着放用 zetten：Ik leg het boek op tafel / Ik zet de fles op tafel。",
+     "added": true
     }
    ]
   },
@@ -9214,6 +10087,11 @@
     {
      "label": "接法提醒",
      "text": "op de stoel zitten = 坐"
+    },
+    {
+     "label": "多义词",
+     "text": "zitten 还能说东西“在里面”：Mijn telefoon zit in mijn tas.",
+     "added": true
     }
    ]
   },
@@ -9249,6 +10127,11 @@
     {
      "label": "差异提醒",
      "text": "完整动词是 staan；ik 形式是 sta。"
+    },
+    {
+     "label": "多义词",
+     "text": "staan 也说东西“立在、写在”：Het staat op de website.（网站上写着）",
+     "added": true
     }
    ]
   },
@@ -9284,6 +10167,11 @@
     {
      "label": "结构提醒",
      "text": "veel tijd = 很多时间"
+    },
+    {
+     "label": "日常卡点",
+     "text": "祝福常用 Veel succes!（祝好运）、Veel plezier!（玩得开心）",
+     "added": true
     }
    ]
   },
@@ -9332,6 +10220,11 @@
     {
      "label": "结构提醒",
      "text": "weinig tijd = 很少时间"
+    },
+    {
+     "label": "使用提醒",
+     "text": "比较级 minder（更少）：weinig → minder。",
+     "added": true
     }
    ]
   },
@@ -9380,6 +10273,11 @@
     {
      "label": "结构提醒",
      "text": "meer water = 更多水"
+    },
+    {
+     "label": "使用提醒",
+     "text": "是 veel 的比较级：veel → meer，和英文 much → more 一样。",
+     "added": true
     }
    ]
   },
@@ -9440,6 +10338,11 @@
     {
      "label": "结构提醒",
      "text": "minder suiker = 更少糖"
+    },
+    {
+     "label": "使用提醒",
+     "text": "是 weinig 的比较级：weinig → minder。点餐常说 minder suiker（少糖）。",
+     "added": true
     }
    ]
   },
@@ -9493,6 +10396,11 @@
     {
      "label": "能说的一句",
      "text": "Ik vul mijn voornaam in. = 我填写我的名。"
+    },
+    {
+     "label": "拆词",
+     "text": "voor（前面）+ naam（名字）：写在前面的名字 = 名；姓是 achternaam（后面的名字）。",
+     "added": true
     }
    ]
   },
