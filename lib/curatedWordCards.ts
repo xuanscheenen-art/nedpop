@@ -1,10 +1,11 @@
 import a0Cards from "@/data/curated/A0.json";
+import a1Cards from "@/data/curated/A1.json";
 import type { WordItem } from "@/types/vocabulary";
 import type { WordAssociation } from "@/lib/wordAssociations";
 import type { MemoryRelationType } from "@/lib/relationEngine";
 
 // 定稿词卡：记忆路径、我能说的一句、联想泡泡存成固定数据，页面只读这里，不再现场生成。
-// A0 的底稿是原来页面上显示的内容（2026-12-07 抓取），之后只在这个底稿上做有记录的修改。
+// A0、A1 的底稿是原来页面上显示的内容（A0 2026-12-07、A1 2026-12-08 抓取），之后只在这个底稿上做有记录的修改。
 // 界面不变，只换数据来源。内容是中文说明，所以只在中文界面使用。
 
 export type CuratedWordCard = {
@@ -21,7 +22,7 @@ export type CuratedWordCard = {
 };
 
 const cards = new Map<string, CuratedWordCard>();
-for (const card of a0Cards as CuratedWordCard[]) cards.set(card.id, card);
+for (const card of [...a0Cards, ...a1Cards] as CuratedWordCard[]) cards.set(card.id, card);
 
 export function curatedWordCardFor(wordId: string | undefined) {
   return wordId ? cards.get(wordId) : undefined;
@@ -43,6 +44,10 @@ const toneByLabel: Record<string, MemoryRelationType> = {
   "词族联想": "verb-noun-pair",
   "比较级 / 最高级": "comparative-superlative",
   "时间对照": "time-contrast",
+  "反义": "opposite",
+  "对比/成对": "opposite",
+  "近义": "synonym",
+  "时间单位换算": "time-contrast",
 };
 
 const stripArticle = (value: string) => value.trim().toLowerCase().replace(/^(de|het)\s+/, "");
