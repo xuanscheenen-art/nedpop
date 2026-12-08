@@ -1457,7 +1457,8 @@
     "why": "ben 最先和 ik 绑住：ik ben。它们是“我……”开口框架。",
     "meaning": "我"
    }
-  ]
+  ],
+  "exactFormOnly": true
  },
  {
   "id": "word-mijn",
@@ -4041,8 +4042,9 @@
    ]
   },
   "sayIt": {
-   "nl": "Ik ben Lin.",
-   "zh": "我是 Lin。"
+   "nl": "Mijn naam is Lin.",
+   "zh": "我的名字是 Lin。",
+   "edited": true
   },
   "bubbles": [
    {
@@ -4069,7 +4071,8 @@
     "why": "is 常在 wat is / dit is / dat is / het is 这些开口里出现；het 是它的高频搭子。",
     "meaning": "它/这个"
    }
-  ]
+  ],
+  "exactFormOnly": true
  },
  {
   "id": "word-het",
@@ -4363,7 +4366,8 @@
     "why": "hebben 会直接出现在 heb 的常用短语里，先按整块短语记。",
     "meaning": "有"
    }
-  ]
+  ],
+  "exactFormOnly": true
  },
  {
   "id": "word-hebben",
@@ -7336,7 +7340,8 @@
    "nl": "Ik ga naar school.",
    "zh": "我去学校。"
   },
-  "bubbles": []
+  "bubbles": [],
+  "exactFormOnly": true
  },
  {
   "id": "word-ga-naar",
@@ -7488,7 +7493,8 @@
    "nl": "Ik wil water.",
    "zh": "我想要水。"
   },
-  "bubbles": []
+  "bubbles": [],
+  "exactFormOnly": true
  },
  {
   "id": "word-kan",
@@ -7528,7 +7534,8 @@
    "nl": "Ik kan Nederlands spreken.",
    "zh": "我会说荷兰语。"
   },
-  "bubbles": []
+  "bubbles": [],
+  "exactFormOnly": true
  },
  {
   "id": "word-maken",
@@ -8162,7 +8169,8 @@
    "nl": "Ik zie.",
    "zh": "我看见。"
   },
-  "bubbles": []
+  "bubbles": [],
+  "exactFormOnly": true
  },
  {
   "id": "public-a0-a0-survival-classroom-extra-12-wacht",
@@ -8237,7 +8245,8 @@
     "why": "wacht/wachten 是等；gewacht 是等过，wachtwoord/wachtruimte/wachtrij 都从 wacht 这块扩展。",
     "meaning": "队列"
    }
-  ]
+  ],
+  "exactFormOnly": true
  },
  {
   "id": "public-a0-a0-survival-people-extra-1-persoon",
@@ -10057,7 +10066,8 @@
    "nl": "Leg de brief hier.",
    "zh": "把信放在这里。"
   },
-  "bubbles": []
+  "bubbles": [],
+  "exactFormOnly": true
  },
  {
   "id": "public-a0-a0-survival-basic-actions-extra-6-zitten",

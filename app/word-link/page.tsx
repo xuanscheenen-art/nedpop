@@ -1162,6 +1162,8 @@ function WordLinkContent() {
     })),
   ]
     .filter((sentence) => !firstOutputSentence || !isSameDutchLine(sentence.dutch, firstOutputSentence.dutch))
+    // 定稿里标了 exactFormOnly 的变位词（如 is、heb）：相关句型只放含这个词形本身的句子，不借用同一动词的其他形式。
+    .filter((sentence) => !curatedCard?.exactFormOnly || containsDutchToken(sentence.dutch, selected.dutch))
     .filter((sentence, index, sentences) =>
       sentences.findIndex((item) => isSameDutchLine(item.dutch, sentence.dutch)) === index,
     )

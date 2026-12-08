@@ -16,6 +16,7 @@ export type CuratedWordCard = {
     steps: { label: string; text: string }[];
   };
   sayIt: { nl: string; zh: string } | null;
+  exactFormOnly?: boolean;
   bubbles: { nl: string; label: string; why: string; meaning?: string }[];
 };
 
