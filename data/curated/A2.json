@@ -377,6 +377,10 @@
      "text": "医生问问题从哪里开始，或排查故障时顺着线索找到的根源，就是 oorzaak。"
     },
     {
+     "label": "能说的一句",
+     "text": "Ik zoek de oorzaak. = 我找原因。"
+    },
+    {
      "label": "常用搭配",
      "text": "de oorzaak van het probleem = 问题的原因；对应结果是 gevolg。",
      "added": true
@@ -1814,6 +1818,10 @@
    "explanation": "荷兰语说“哪儿在做疼”：主语是身体部位，Mijn hoofd doet pijn = 我头疼。",
    "steps": [
     {
+     "label": "能说的一句",
+     "text": "Mijn arm doet pijn. = 我的手臂疼。"
+    },
+    {
      "label": "使用提醒",
      "text": "主语是疼的部位：Mijn rug doet pijn. = 我背疼。",
      "added": true
@@ -2388,6 +2396,10 @@
      "text": "op + slaan：本来是把货物“堆起来”存进仓库，电脑里就是保存；可分动词：Ik sla het bestand op."
     },
     {
+     "label": "能说的一句",
+     "text": "Ik sla het document op. = 我保存文件。"
+    },
+    {
      "label": "日常卡点",
      "text": "电脑按钮 Opslaan = 保存；Opslaan als = 另存为。",
      "added": true
@@ -2599,7 +2611,7 @@
   "days": [],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Dit veld is verplicht. = 这个字段是必填的。",
+   "explanation": "表格上带 * 号的栏就是 verplicht：不填就提交不了。",
    "steps": [
     {
      "label": "记忆钩子",
@@ -3281,6 +3293,10 @@
      "text": "spoed=紧急 + post 这里是“岗位/站点”（huisartsenpost），不是邮件，合起来就是「急诊门诊」。"
     },
     {
+     "label": "能说的一句",
+     "text": "Ik ga naar de spoedpost. = 我去急诊门诊。"
+    },
+    {
      "label": "日常卡点",
      "text": "晚上和周末家庭医生关门时打 huisartsenpost / spoedpost 的电话，先打电话再过去。",
      "added": true
@@ -3692,7 +3708,7 @@
   "days": [],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Dit medicijn is receptplichtig. = 这个药需要处方。",
+   "explanation": "recept（处方）+ plichtig（有义务的）：必须凭处方才能买；不用处方的药叫 zelfzorgmiddel。",
    "steps": [
     {
      "label": "记忆钩子",
@@ -4046,6 +4062,10 @@
      "text": "woon=居住 + ruimte=空间，合起来就是「居住空间」。"
     },
     {
+     "label": "能说的一句",
+     "text": "Ik zoek woonruimte. = 我找住处。"
+    },
+    {
      "label": "日常卡点",
      "text": "租房网站上 woonruimte 常写面积：30 m² woonruimte。",
      "added": true
@@ -4096,7 +4116,7 @@
   "days": [],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "De woning is gemeubileerd. = 这套住房带家具。",
+   "explanation": "gemeubileerd 来自 meubel（家具）：带家具出租；只铺了地板、挂了窗帘的叫 gestoffeerd。",
    "steps": [
     {
      "label": "记忆钩子",
@@ -4132,7 +4152,7 @@
   "days": [],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "De woning is ongemeubileerd. = 这套住房不带家具。",
+   "explanation": "on-（不）+ gemeubileerd：不带家具；最空的出租房叫 kaal，连地板都要自己铺。",
    "steps": [
     {
      "label": "记忆钩子",
@@ -6007,7 +6027,7 @@
   "days": [],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Ik heb de trein gemist. = 我错过了火车。",
+   "explanation": "gemist 是 missen 的过去分词：错过了；荷兰电视的回看服务就叫 Uitzending Gemist。",
    "steps": [
     {
      "label": "记忆钩子",
@@ -7657,6 +7677,10 @@
      "text": "gemeente=市政厅 / 市政府 + balie=柜台，合起来就是「市政柜台」。"
     },
     {
+     "label": "能说的一句",
+     "text": "Ik ga naar de gemeentebalie. = 我去市政服务柜台。"
+    },
+    {
      "label": "近义提醒",
      "text": "balie 和 loket 都是柜台/窗口，gemeentebalie = gemeenteloket。",
      "added": true
@@ -7948,6 +7972,10 @@
     {
      "label": "记忆钩子",
      "text": "loket=窗口 / 柜台 + nummer=号码，合起来就是「窗口号」。"
+    },
+    {
+     "label": "能说的一句",
+     "text": "Ik kijk naar het loketnummer. = 我看窗口号码。"
     },
     {
      "label": "日常卡点",
@@ -8253,7 +8281,7 @@
   ],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Het pakket is beschadigd. = 包裹损坏了。",
+   "explanation": "be- + schade（损坏）：受了损坏；收到坏包裹，拍照后写 beschadigd 去申请赔偿。",
    "steps": [
     {
      "label": "记忆钩子",
@@ -8450,6 +8478,10 @@
     {
      "label": "记忆钩子",
      "text": "artikel=商品 / 条目 + nummer=号码，合起来就是「商品编号」。"
+    },
+    {
+     "label": "能说的一句",
+     "text": "Ik zoek het artikelnummer. = 我找商品编号。"
     },
     {
      "label": "日常卡点",
@@ -9086,6 +9118,10 @@
     {
      "label": "记忆钩子",
      "text": "sms=短信 + controle=检查 / 检票，合起来就是「短信验证」。"
+    },
+    {
+     "label": "能说的一句",
+     "text": "Ik vul de sms-code in. = 我填写短信验证码。"
     },
     {
      "label": "日常卡点",
@@ -10754,6 +10790,10 @@
      "text": "openstaan 是“还开着/未结清”，openstaand 是这个状态；账单里最常见 openstaande rekening：未付账单。"
     },
     {
+     "label": "能说的一句",
+     "text": "Ik heb een openstaande rekening. = 我有一笔未付账单。"
+    },
+    {
      "label": "常用搭配",
      "text": "openstaand bedrag = 未付金额（催款信里常见）。",
      "added": true
@@ -12159,7 +12199,7 @@
   ],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Ik heb dat nodig. = 我需要那个。",
+   "explanation": "nodig 也能单独用：Dat is niet nodig! = 不用了、没必要，别人要帮你时可以这样婉拒。",
    "steps": [
     {
      "label": "结构提醒",
@@ -12536,6 +12576,10 @@
      "text": "gemeente=市政厅 / 市政府 + loket=窗口 / 柜台，合起来就是「市政服务窗口」。"
     },
     {
+     "label": "能说的一句",
+     "text": "Ik ga naar het gemeenteloket. = 我去市政服务窗口。"
+    },
+    {
      "label": "日常卡点",
      "text": "去 gemeenteloket 办事一般要先网上 een afspraak maken（预约）。",
      "added": true
@@ -12644,6 +12688,10 @@
     {
      "label": "第一画面",
      "text": "柜台问“这张卡可以吗？”你摇头并指向旁边那张，说“de andere”；那个另一个就是 ander。"
+    },
+    {
+     "label": "能说的一句",
+     "text": "Ik wil een andere datum. = 我想要另一个日期。"
     },
     {
      "label": "使用提醒",
@@ -15274,7 +15322,7 @@
   "days": [],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Roken is verboden. = 禁止吸烟。",
+   "explanation": "verboden 是 verbieden（禁止）的过去分词；荷兰标牌上最常见的是 Verboden toegang（禁止入内）。",
    "steps": [
     {
      "label": "记忆钩子",
@@ -15314,7 +15362,7 @@
   "days": [],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Parkeren is toegestaan. = 允许停车。",
+   "explanation": "toegestaan 是 toestaan（允许）的过去分词，和 verboden 正好相反。",
    "steps": [
     {
      "label": "记忆钩子",
@@ -15951,7 +15999,7 @@
   "days": [],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Mijn pas is geldig. = 我的证件有效。",
+   "explanation": "geldig 里有 geld（钱）：原来是“有价值、有效力的”；证件过期了就是 niet meer geldig。",
    "steps": [
     {
      "label": "记忆钩子",
@@ -15993,7 +16041,7 @@
   "days": [],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Mijn pas is ongeldig. = 我的证件无效。",
+   "explanation": "on- 把 geldig 翻成“无效”：过期的护照、没刷对的票都是 ongeldig。",
    "steps": [
     {
      "label": "记忆钩子",
@@ -22221,7 +22269,7 @@
   ],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Het is druk. = 很忙/人很多。",
+   "explanation": "druk 一词两用：人很忙是 druk，地方人多也是 druk，看场景判断。",
    "steps": [
     {
      "label": "记忆钩子",
@@ -28589,7 +28637,7 @@
   "days": [],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Schikt deze tijd? = 这个时间方便吗？",
+   "explanation": "schikt 是 schikken（方便、合适）的变位；约时间时常听到 Wanneer schikt het u? = 您什么时候方便？",
    "steps": [
     {
      "label": "记忆钩子",

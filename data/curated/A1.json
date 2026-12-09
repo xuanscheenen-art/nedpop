@@ -19,10 +19,6 @@
      "text": "下班或放学回到有门牌、钥匙和自己东西的住处，这个家就是 huis。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik woon in een huis. = 我住在一栋房子里。"
-    },
-    {
      "label": "日常卡点",
      "text": "“回家”说 naar huis，“在家”说 thuis，不说 in huis：Ik ga naar huis. / Ik ben thuis.",
      "added": true
@@ -105,10 +101,6 @@
      "text": "荷兰街边一排 fiets，解锁一辆就能走。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik ga met de fiets. = 我骑自行车去。"
-    },
-    {
      "label": "日常卡点",
      "text": "停车别乱放：车站前写着 fietsenstalling 的地方才是停自行车的地方，乱停会被拖走。",
      "added": true
@@ -166,7 +158,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰火车站大多叫 Centraal Station，简称 CS；票上看到 CS 就知道是市中心那个大站。",
    "steps": [
     {
      "label": "趣味联想",
@@ -249,7 +241,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰人很少说“去超市”，而是直接说店名：Ik ga naar de Albert Heijn / de Jumbo。",
    "steps": [
     {
      "label": "趣味联想",
@@ -315,7 +307,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰人的午饭常常就是 brood：两片面包夹一片奶酪，就是一顿 lunch。",
    "steps": [
     {
      "label": "趣味联想",
@@ -374,7 +366,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰一大半国土和 water 打交道：运河、堤坝、海平面以下，这个词出现得比你想的还多。",
    "steps": [
     {
      "label": "趣味联想",
@@ -464,7 +456,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰坐 trein 最常听到的广播是 vertraging（晚点）；上车前记得刷卡 inchecken。",
    "steps": [
     {
      "label": "趣味联想",
@@ -548,7 +540,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰语的 familie 是“大家族”，叔叔表亲都算；只说自己小家要用 gezin。",
    "steps": [
     {
      "label": "趣味联想",
@@ -614,10 +606,6 @@
      "text": "boodschappen doen = 买日用品/购物"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik doe boodschappen. = 我买日用品/采购。"
-    },
-    {
      "label": "趣味记忆",
      "text": "boodschap 单数是“消息、口信”；变成复数 boodschappen，就是一袋袋要买回家的东西。",
      "added": true
@@ -670,7 +658,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "uur 一个词管两件事：om drie uur 是三点钟，drie uur 是三个小时，差个 om 意思全变。",
    "steps": [
     {
      "label": "趣味联想",
@@ -742,7 +730,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰人约人先问 Heb je tijd?——tijd 就是时间，也是“空闲”。",
    "steps": [
     {
      "label": "趣味联想",
@@ -842,10 +830,6 @@
      "text": "今天来、今天付款、今天有预约。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik kom vandaag. = 我今天来。"
-    },
-    {
      "label": "趣味记忆",
      "text": "van + dag：从“这一天”出发，就是今天。dag 你已经会了。",
      "added": true
@@ -901,10 +885,6 @@
     {
      "label": "第一画面",
      "text": "睡前说明天再做，日历翻到下一天时，那个“明天”就是 morgen。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik kom morgen. = 我明天来。"
     },
     {
      "label": "易混提醒",
@@ -993,10 +973,6 @@
      "text": "讲昨天发生的事、请假、电话、付款。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik was gisteren thuis. = 我昨天在家。"
-    },
-    {
      "label": "使用提醒",
      "text": "前天是 eergisteren，后天是 overmorgen：在 gisteren 前加 eer，在 morgen 前加 over。",
      "added": true
@@ -1057,10 +1033,6 @@
     {
      "label": "时间用法",
      "text": "这周、下周、每周、课程和预约安排。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Deze week heb ik tijd. = 这周我有时间。"
     },
     {
      "label": "日常卡点",
@@ -1130,10 +1102,6 @@
     {
      "label": "时间用法",
      "text": "房租、工资、保险、按月付款。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Deze maand betaal ik de huur. = 这个月我付房租。"
     },
     {
      "label": "易混提醒",
@@ -1222,10 +1190,6 @@
      "text": "出生年份、今年、按年费用、年度计划。"
     },
     {
-     "label": "能说的一句",
-     "text": "Dit jaar leer ik Nederlands. = 今年我学荷兰语。"
-    },
-    {
      "label": "日常卡点",
      "text": "问年龄就用 jaar：Hoe oud ben je? → Ik ben dertig jaar.（我三十岁）",
      "added": true
@@ -1306,10 +1270,6 @@
      "text": "op maandag、maandag kom ik、下一格是 dinsdag。"
     },
     {
-     "label": "能说的一句",
-     "text": "Maandag werk ik. = 星期一我工作。"
-    },
-    {
      "label": "趣味记忆",
      "text": "maan（月亮）+ dag：月亮日，和英文 Monday 是同一个思路。",
      "added": true
@@ -1372,10 +1332,6 @@
      "text": "op vrijdag、vrijdag kom ik、下一格是 zaterdag。"
     },
     {
-     "label": "能说的一句",
-     "text": "Op vrijdag betaal ik de rekening. = 周五我付账单。"
-    },
-    {
      "label": "趣味记忆",
      "text": "vrij 是“空闲、自由”：周五一过就 vrij 了。荷兰人常说 Fijne vrijdag!",
      "added": true
@@ -1427,7 +1383,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "填表写 moeder，平时叫 mama；母亲节就是 Moederdag。",
    "steps": [
     {
      "label": "趣味联想",
@@ -1498,7 +1454,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "填表写 vader，平时叫 papa；父亲节就是 Vaderdag。",
    "steps": [
     {
      "label": "趣味联想",
@@ -1576,10 +1532,6 @@
      "text": "学校表格上要填爸爸妈妈的联系方式，这一对父母就是 ouders。"
     },
     {
-     "label": "能说的一句",
-     "text": "Mijn ouders wonen in China. = 我父母住在中国。"
-    },
-    {
      "label": "易混提醒",
      "text": "ouders 只是父母两个人；ouder（单数）是“家长”或“更老”。比较级 ouder = 更老。",
      "added": true
@@ -1644,7 +1596,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰语不分哥哥弟弟，都是 broer；要分就加 oudere（大的）或 jongere（小的）。",
    "steps": [
     {
      "label": "趣味联想",
@@ -1704,10 +1656,6 @@
      "text": "介绍家人时，和你同辈的女性兄弟姐妹就是 zus。"
     },
     {
-     "label": "能说的一句",
-     "text": "Mijn zus is thuis. = 我姐妹在家。"
-    },
-    {
      "label": "易混提醒",
      "text": "不分姐姐妹妹：都是 zus。正式写法是 zuster，护士也叫 zuster。",
      "added": true
@@ -1746,7 +1694,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "zoon 的复数会“缩水”：een zoon，twee zonen，oo 变成 o。",
    "steps": [
     {
      "label": "趣味联想",
@@ -1817,7 +1765,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "dochter 和英文 daughter、德文 Tochter 是一家人，都是“女儿”。",
    "steps": [
     {
      "label": "趣味联想",
@@ -1888,7 +1836,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰表格和预约里常用 partner：结没结婚、男女都一样，用它最省心。",
    "steps": [
     {
      "label": "趣味联想",
@@ -1967,10 +1915,6 @@
      "text": "关上门后能睡觉、学习或放私人物品的那一间，就是 kamer。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik slaap in mijn kamer. = 我睡在自己的房间里。"
-    },
-    {
      "label": "日常卡点",
      "text": "租房广告里 kamer 常指合租的单间；een kamer huren = 租一个房间。",
      "added": true
@@ -2035,10 +1979,6 @@
      "text": "切菜、开火、洗锅都发生的家里那一块，就是 keuken。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik kook in de keuken. = 我在厨房做饭。"
-    },
-    {
      "label": "使用提醒",
      "text": "keuken 也指“菜系”：de Chinese keuken = 中国菜。",
      "added": true
@@ -2085,7 +2025,7 @@
   ],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "bad（洗澡）+ kamer（房间）：洗澡的房间；荷兰很多家的马桶不在 badkamer，而在单独的 wc。",
    "steps": [
     {
      "label": "记忆钩子",
@@ -2094,10 +2034,6 @@
     {
      "label": "拆开看",
      "text": "bad = 洗澡/浴缸 + kamer = 房间"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik douche in de badkamer. = 我在浴室洗澡。"
     },
     {
      "label": "日常卡点",
@@ -2162,7 +2098,7 @@
   ],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "slaap（睡觉）+ kamer（房间）：睡觉的房间；租房广告上数的就是有几间 slaapkamers。",
    "steps": [
     {
      "label": "记忆钩子",
@@ -2171,10 +2107,6 @@
     {
      "label": "拆开看",
      "text": "slaap = 睡觉 + kamer = 房间"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik slaap in de slaapkamer. = 我在卧室睡觉。"
     },
     {
      "label": "日常卡点",
@@ -2246,10 +2178,6 @@
      "text": "早上拉开窗帘，光从 raam 里进来。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik doe het raam open. = 我打开窗户。"
-    },
-    {
      "label": "易混提醒",
      "text": "raam 是窗户，de deur 是门；开窗 het raam opendoen，关窗 het raam dichtdoen。",
      "added": true
@@ -2302,10 +2230,6 @@
      "text": "杯子、书、晚饭都落在 tafel 上；看到桌面就想 tafel。"
     },
     {
-     "label": "能说的一句",
-     "text": "Mijn boek ligt op de tafel. = 我的书在桌上。"
-    },
-    {
      "label": "日常卡点",
      "text": "餐厅订位：een tafel voor twee = 两人桌；吃饭前喊人 Aan tafel! = 来吃饭了！",
      "added": true
@@ -2356,10 +2280,6 @@
     {
      "label": "第一画面",
      "text": "进教室先拉开一把 stoel，坐下才开始上课。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik zit op de stoel. = 我坐在椅子上。"
     },
     {
      "label": "日常卡点",
@@ -2421,10 +2341,6 @@
      "text": "面包上盖一片 kaas，荷兰早餐立刻出现。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik eet kaas. = 我吃奶酪。"
-    },
-    {
      "label": "趣味记忆",
      "text": "荷兰奶酪按“年纪”分：jong（嫩）、belegen（中熟）、oud（老）。买的时候店员会这样问你。",
      "added": true
@@ -2477,7 +2393,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰人是喝牛奶长大的：午饭配一杯 melk 很常见，超市里的牛奶都是一升一盒的 pak。",
    "steps": [
     {
      "label": "趣味联想",
@@ -2549,7 +2465,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰人一天喝好几杯 koffie；去别人家第一句常是 Wil je koffie?",
    "steps": [
     {
      "label": "趣味联想",
@@ -2608,7 +2524,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰人喝 thee 多半不加奶，只问你要不要糖：Met suiker?",
    "steps": [
     {
      "label": "趣味联想",
@@ -2673,7 +2589,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "appel 藏在一个重要的词里：aardappel = 土里的苹果 = 土豆。",
    "steps": [
     {
      "label": "趣味联想",
@@ -2744,7 +2660,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "rijst 不可数，不说 rijsten；“一份米饭”就说 een portie rijst。",
    "steps": [
     {
      "label": "趣味联想",
@@ -2817,7 +2733,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "eten 既是“吃”，也是名词“饭”：Het eten is klaar! = 饭好了！",
    "steps": [
     {
      "label": "趣味联想",
@@ -2889,7 +2805,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "drinken 也能当名词“饮料”；请人喝东西常问 Wat wil je drinken?",
    "steps": [
     {
      "label": "趣味联想",
@@ -2961,10 +2877,6 @@
      "text": "推门进去买东西，灯光货架一起出现：winkel。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik ga naar de winkel. = 我去商店。"
-    },
-    {
      "label": "日常卡点",
      "text": "门口牌子：open / gesloten。很多 winkel 周日开得晚，koopavond 是开到晚上的购物夜。",
      "added": true
@@ -3023,7 +2935,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "prijs 有两张脸：买东西时是价格，比赛里是奖品（de eerste prijs = 一等奖）。",
    "steps": [
     {
      "label": "趣味联想",
@@ -3101,11 +3013,11 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰写价格用逗号当小数点：€2,50 读作 twee euro vijftig。",
    "steps": [
     {
      "label": "趣味联想",
-     "text": "euro 和英文 euro 同拼写；别按英文意思/发音死记，在荷兰语里连冠词一起记 de euro，复数 euro's。"
+     "text": "拼法和英文一样，但开头 eu 是荷兰语特有的圆唇音，像撅着嘴读“饿”；一分钱叫 cent。"
     },
     {
      "label": "英文桥梁",
@@ -3314,10 +3226,6 @@
      "text": "地图狂搜，眼睛扫街"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik zoek mijn sleutel. = 我找我的钥匙。"
-    },
-    {
      "label": "使用提醒",
      "text": "找工作、找房：werk zoeken / een huis zoeken；在网页上 Zoeken 按钮就是“搜索”。",
      "added": true
@@ -3371,11 +3279,11 @@
   ],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Dat is duur. = 那个很贵。",
+   "explanation": "在荷兰嫌贵就说 Dat is te duur（太贵了）；duur 和 goedkoop 是一对。",
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "描述状态：Dat is duur. = 那个很贵。"
+     "text": "duur 和英文 dear 同源：dear 在老英语里也有“贵”的意思；反义词是 goedkoop。"
     },
     {
      "label": "结构提醒",
@@ -3414,7 +3322,7 @@
   ],
   "memoryPath": {
    "title": "拆词规则",
-   "explanation": "Dat is goedkoop. = 那个很便宜。",
+   "explanation": "荷兰人以精打细算出名：goedkoop 和 korting（折扣）是超市里最受欢迎的两个词。",
    "steps": [
     {
      "label": "拆词",
@@ -3423,7 +3331,7 @@
     },
     {
      "label": "记忆钩子",
-     "text": "描述状态：Dat is goedkoop. = 那个很便宜。"
+     "text": "goedkoop ↔ duur 成对；超市便宜货的标签上常写 voordelig（划算）。"
     },
     {
      "label": "结构提醒",
@@ -3464,7 +3372,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰坐 bus 要刷两次卡：上车 inchecken，下车 uitchecken，忘了下车刷会多扣钱。",
    "steps": [
     {
      "label": "趣味联想",
@@ -3548,7 +3456,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "auto 是 automobiel 的简称；荷兰人说“开车”不用 auto，而是 rijden。",
    "steps": [
     {
      "label": "趣味联想",
@@ -3603,7 +3511,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "halte 来自 halt（停）：车停一下的地方，就是站点；车上报站说 Volgende halte…",
    "steps": [
     {
      "label": "趣味联想",
@@ -3691,10 +3599,6 @@
      "text": "kaartje 是 -je 小称词；小称词通常配 het：het kaartje"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik koop een kaartje. = 我买一张票。"
-    },
-    {
      "label": "日常卡点",
      "text": "在荷兰坐车多用 OV-chipkaart 或银行卡刷卡；买纸质 kaartje 常在自动售票机。",
      "added": true
@@ -3774,10 +3678,6 @@
      "text": "站台边两条钢轨一直延伸，火车沿着它走；那条轨道就是 spoor。"
     },
     {
-     "label": "能说的一句",
-     "text": "Van welk spoor vertrekt de trein? = 火车从几号站台/轨道出发？"
-    },
-    {
      "label": "日常卡点",
      "text": "大屏上写 spoor 5 = 5 号站台；广播说 spoorwijziging 是换站台了，要马上看屏幕。",
      "added": true
@@ -3828,7 +3728,7 @@
   ],
   "memoryPath": {
    "title": "gaan 变位",
-   "explanation": "gaan 是动词原形，也会出现在复数主语后；这组要按主语整块记。",
+   "explanation": "gaan 不只是“去”：Hoe gaat het? 是“你好吗”，字面是“事情走得怎么样”。",
    "steps": [
     {
      "label": "变位钩子",
@@ -3890,7 +3790,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰请病假叫 zich ziek melden：上班前打电话说 Ik meld me ziek。",
    "steps": [
     {
      "label": "趣味联想",
@@ -3976,11 +3876,11 @@
   "days": [],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Ik ben moe. = 我累了。",
+   "explanation": "累到不行荷兰人会说 doodmoe，dood 是“死”，就是“累死了”。",
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "描述状态：Ik ben moe. = 我累了。"
+     "text": "moe 短得像叹气“呣”；累了一天回家，一句 Ik ben moe 就够了。"
     },
     {
      "label": "使用提醒",
@@ -4048,7 +3948,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "pijn 和英文 pain 同源；哪儿疼就在前面拼上部位：hoofdpijn、buikpijn、keelpijn。",
    "steps": [
     {
      "label": "趣味联想",
@@ -4126,7 +4026,7 @@
   "days": [],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "hoofd（头）+ pijn（疼）：头在疼；荷兰语的疼痛都是这样“部位 + pijn”拼出来的。",
    "steps": [
     {
      "label": "记忆钩子",
@@ -4135,10 +4035,6 @@
     {
      "label": "拆开看",
      "text": "hoofd = 头 + pijn = 疼痛"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik heb hoofdpijn. = 我头疼。"
     },
     {
      "label": "使用提醒",
@@ -4182,7 +4078,7 @@
   "days": [],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "buik（肚子）+ pijn（疼）：肚子在疼；看医生时用 Ik heb buikpijn 开口就行。",
    "steps": [
     {
      "label": "记忆钩子",
@@ -4191,10 +4087,6 @@
     {
      "label": "拆开看",
      "text": "buik = 肚子 + pijn = 疼痛"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik heb buikpijn. = 我肚子疼。"
     },
     {
      "label": "日常卡点",
@@ -4236,7 +4128,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "beter 是 goed 的比较级；祝人早日康复只说一个词：Beterschap!",
    "steps": [
     {
      "label": "趣味联想",
@@ -4309,11 +4201,11 @@
   ],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Dat is slecht. = 那样不好。",
+   "explanation": "slecht 和英文 slight 同源，本来是“普通、简单”，后来才变成“差”。",
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "描述状态：Dat is slecht. = 那样不好。"
+     "text": "slecht 的反义词是 goed；天气不好就说 slecht weer。"
     },
     {
      "label": "结构提醒",
@@ -4353,7 +4245,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "在荷兰看病先找 huisarts（家庭医生），但日常口语还是会叫 dokter。",
    "steps": [
     {
      "label": "趣味联想",
@@ -4437,7 +4329,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "rust 是“安静地休息”；荷兰人劝你别急常说 Rustig!（慢慢来、冷静点）。",
    "steps": [
     {
      "label": "趣味联想",
@@ -4576,10 +4468,6 @@
      "text": "具体意思放进短语块记；记忆路径只教你怎么判断。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik kom om tien uur. = 我十点来。"
-    },
-    {
      "label": "日常卡点",
      "text": "问时间用 Hoe laat? 回答用 om：Om drie uur. = 三点。",
      "added": true
@@ -4607,10 +4495,6 @@
     {
      "label": "记忆钩子",
      "text": "bell铃一响就bellen"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik bel de huisarts. = 我打电话给家庭医生。"
     },
     {
      "label": "使用提醒",
@@ -4683,10 +4567,6 @@
      "text": "稍后打电话、以后再说、晚一点来。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik kom later. = 我晚点来。"
-    },
-    {
      "label": "日常卡点",
      "text": "道别常说 Tot later! = 回头见。",
      "added": true
@@ -4743,11 +4623,11 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰人说去睡觉是 naar bed gaan：Ik ga naar bed!",
    "steps": [
     {
      "label": "趣味联想",
-     "text": "bed 和英文 bed 同拼写；别按英文意思/发音死记，在荷兰语里连冠词一起记 het bed，复数 bedden。"
+     "text": "拼法和英文一样，但 e 读得更开；荷兰人常说 Ik lig in bed（我躺在床上）。"
     },
     {
      "label": "英文桥梁",
@@ -4798,7 +4678,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰语 bank 一词两用：坐 op de bank 是在沙发上，去 naar de bank 是去银行。",
    "steps": [
     {
      "label": "趣味联想",
@@ -4888,10 +4768,6 @@
      "text": "衣服、盘子或文件收进去，拉开门才能拿到的柜子就是 kast。"
     },
     {
-     "label": "能说的一句",
-     "text": "Mijn jas hangt in de kast. = 我的外套挂在柜子里。"
-    },
-    {
      "label": "使用提醒",
      "text": "kast 是各种柜子：kledingkast（衣柜）、boekenkast（书柜）、koelkast（冰箱）。",
      "added": true
@@ -4939,11 +4815,11 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰语开灯关灯用 aan/uit：de lamp aandoen = 开灯，uitdoen = 关灯。",
    "steps": [
     {
      "label": "趣味联想",
-     "text": "lamp 和英文 lamp 同拼写；别按英文意思/发音死记，在荷兰语里连冠词一起记 de lamp，复数 lampen。"
+     "text": "拼法和英文一样；街上的路灯叫 lantaarnpaal，台灯叫 bureaulamp。"
     },
     {
      "label": "英文桥梁",
@@ -4994,7 +4870,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "vloer 是脚踩的地板；“在地上”常说 op de grond，楼层要说 verdieping。",
    "steps": [
     {
      "label": "趣味联想",
@@ -5062,10 +4938,6 @@
      "text": "挂画、贴照片、挡住房间边界的那面墙就是 muur。"
     },
     {
-     "label": "能说的一句",
-     "text": "De foto hangt aan de muur. = 照片挂在墙上。"
-    },
-    {
      "label": "易混提醒",
      "text": "muur 是墙；wand 也是墙，多指室内墙面。日常说 muur 就够。",
      "added": true
@@ -5124,10 +4996,6 @@
      "text": "急着洗手或上厕所时找的那个小房间，就是 wc。"
     },
     {
-     "label": "能说的一句",
-     "text": "Waar is de wc? = 厕所在哪里？"
-    },
-    {
      "label": "使用提醒",
      "text": "wc 读 wee-see；也常说 toilet。",
      "added": true
@@ -5179,10 +5047,6 @@
     {
      "label": "第一画面",
      "text": "屋子外能种花、晒太阳或放自行车的小院子，就是 tuin。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik zit in de tuin. = 我坐在花园里。"
     },
     {
      "label": "使用提醒",
@@ -5247,11 +5111,7 @@
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "结构作用：Ik woon boven. = 我住在楼上。 boven 在这里负责“楼上”。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik woon boven. = 我住在楼上。"
+     "text": "boven 和英文 above 同源；boven 也是“超过”：boven de 18 = 18 岁以上。"
     },
     {
      "label": "结构提醒",
@@ -5294,11 +5154,7 @@
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "结构作用：De wc is beneden. = 厕所在楼下。 beneden 在这里负责“楼下”。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "De wc is beneden. = 厕所在楼下。"
+     "text": "beneden 和 boven 成对；英文 beneath（在……下面）是它的亲戚。"
     },
     {
      "label": "结构提醒",
@@ -5341,11 +5197,7 @@
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "结构作用：Ik wacht binnen. = 我在里面等。 binnen 在这里负责“里面”。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik wacht binnen. = 我在里面等。"
+     "text": "binnen 和 buiten 成对；binnen 还表示“在……之内”：binnen een week = 一周之内。"
     },
     {
      "label": "结构提醒",
@@ -5388,11 +5240,7 @@
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "结构作用：Ik wacht buiten. = 我在外面等。 buiten 在这里负责“外面”。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik wacht buiten. = 我在外面等。"
+     "text": "buiten 和 binnen 成对；buitenlander = 外国人。"
     },
     {
      "label": "结构提醒",
@@ -5448,10 +5296,6 @@
      "text": "它天然需要两个端点；看到 en 常一起判断。"
     },
     {
-     "label": "能说的一句",
-     "text": "De bank staat tussen twee winkels. = 银行在两家商店之间。"
-    },
-    {
      "label": "使用提醒",
      "text": "时间段也用 tussen：tussen 9 en 5 uur = 9 点到 5 点之间。",
      "added": true
@@ -5489,10 +5333,6 @@
     {
      "label": "第一画面",
      "text": "买面包、水果或商品时按“一个/一件”数，een stuk 就是其中一个单位。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik neem een stuk kaas. = 我拿一块奶酪。"
     },
     {
      "label": "易混提醒",
@@ -5540,11 +5380,11 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "在荷兰市场买水果按 kilo 算，半公斤就说 een halve kilo。",
    "steps": [
     {
      "label": "趣味联想",
-     "text": "kilo 和英文 kilo 同拼写；别按英文意思/发音死记，在荷兰语里连冠词一起记 de kilo，复数 kilo's。"
+     "text": "kilo 是 kilogram 的简称；荷兰人买东西常说 een pond（一磅），指的是半公斤 500 克。"
     },
     {
      "label": "英文桥梁",
@@ -5594,11 +5434,11 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "在荷兰奶酪柜台按 gram 买：200 gram kaas, alstublieft。",
    "steps": [
     {
      "label": "趣味联想",
-     "text": "gram 和英文 gram 同拼写；别按英文意思/发音死记，在荷兰语里连冠词一起记 de gram，复数 grammen。"
+     "text": "拼法和英文一样，但荷兰语 g 是喉咙里的“赫”音，读起来像“赫拉姆”。"
     },
     {
      "label": "英文桥梁",
@@ -5655,10 +5495,6 @@
      "text": "拧开盖子后倒水、牛奶或果汁的容器，就是 fles。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik pak een fles water. = 我拿一瓶水。"
-    },
-    {
      "label": "日常卡点",
      "text": "买瓶装饮料要付 statiegeld（押金），空瓶 fles 退回超市机器能退钱。",
      "added": true
@@ -5711,7 +5547,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "pak 是一包一盒，也是“一套西装”：een pak melk 和 een pak dragen 都是它。",
    "steps": [
     {
      "label": "趣味联想",
@@ -5771,10 +5607,6 @@
      "text": "买完东西拎在手里、里面装着面包或蔬菜的袋子，就是 zak。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik pak een zak appels. = 我拿一袋苹果。"
-    },
-    {
      "label": "日常卡点",
      "text": "超市塑料袋要付钱：Wilt u een tasje? 自带 tas 更方便。",
      "added": true
@@ -5824,10 +5656,6 @@
     {
      "label": "第一画面",
      "text": "结账后收银机吐出一张写着商品和金额的小票，这张就是 bon。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik bewaar de bon. = 我保存收据。"
     },
     {
      "label": "日常卡点",
@@ -5891,10 +5719,6 @@
     {
      "label": "第一画面",
      "text": "推着购物篮走到付款处，店员扫码收钱的位置就是 kassa。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik betaal bij de kassa. = 我在收银台付款。"
     },
     {
      "label": "日常卡点",
@@ -5962,10 +5786,6 @@
      "text": "进超市先拿一个手提购物篮，边走边把商品放进去；这个篮子就是 mandje。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik pak een mandje. = 我拿一个小篮子。"
-    },
-    {
      "label": "趣味记忆",
      "text": "mand 是篮子，加 -je 变小篮子：mandje（手提购物篮）。",
      "added": true
@@ -6027,11 +5847,7 @@
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "结构作用：Kan ik contant betalen? = 我可以付现金吗？ contant 在这里负责“现金”。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Kan ik contant betalen? = 我可以付现金吗？"
+     "text": "contant 来自法语 comptant（当场数清）：一手交钱一手交货，就是现金。"
     },
     {
      "label": "结构提醒",
@@ -6094,10 +5910,6 @@
     {
      "label": "第一画面",
      "text": "结账时把银行卡贴到机器上付款，手里的这张卡就是 pinpas。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik betaal met mijn pinpas. = 我用银行卡付款。"
     },
     {
      "label": "使用提醒",
@@ -6230,11 +6042,11 @@
   "days": [],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Ik heb dat nodig. = 我需要那个。",
+   "explanation": "nodig 也能单独用：Dat is niet nodig! = 不用了、没必要，别人要帮你时可以这样婉拒。",
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "描述状态：Ik heb dat nodig. = 我需要那个。"
+     "text": "nodig 里藏着 nood（需要、紧急）：紧急出口 nooduitgang 也是同一个词根。"
     },
     {
      "label": "结构提醒",
@@ -6278,11 +6090,11 @@
   ],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Dat is genoeg. = 那就够了。",
+   "explanation": "单独喊一声 Genoeg! 就是“够了！”，叫人停下来。",
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "描述状态：Dat is genoeg. = 那就够了。"
+     "text": "genoeg 和英文 enough 同源；吃饱了推辞时说 Nee, dank je, ik heb genoeg gehad。"
     },
     {
      "label": "结构提醒",
@@ -6340,7 +6152,7 @@
   ],
   "memoryPath": {
    "title": "第一动作画面",
-   "explanation": "hoofd 先用身体会做的动作/触感来记，不用疼痛句硬套。",
+   "explanation": "hoofd 不只是头：het hoofd 还能指“头头”，校长就是 hoofd van de school。",
    "steps": [
     {
      "label": "第一画面",
@@ -6434,7 +6246,7 @@
   ],
   "memoryPath": {
    "title": "第一动作画面",
-   "explanation": "buik 先用身体会做的动作/触感来记，不用疼痛句硬套。",
+   "explanation": "荷兰人说吃撑了：Mijn buik zit vol!（我肚子满了）",
    "steps": [
     {
      "label": "第一画面",
@@ -6490,11 +6302,11 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "arm 还有另一个身份：形容词“穷的”，een arm land 就是穷国。",
    "steps": [
     {
      "label": "趣味联想",
-     "text": "arm 和英文 arm 同拼写；别按英文意思/发音死记，在荷兰语里连冠词一起记 de arm，复数 armen。"
+     "text": "拼法和英文一样，但 a 读得更开、更长；armband 就是手镯、手环。"
     },
     {
      "label": "英文桥梁",
@@ -6552,7 +6364,7 @@
   ],
   "memoryPath": {
    "title": "第一动作画面",
-   "explanation": "been 先用身体会做的动作/触感来记，不用疼痛句硬套。",
+   "explanation": "been 的复数很特别：een been，twee benen；荷兰语说“起床走动”是 op de been zijn。",
    "steps": [
     {
      "label": "第一画面",
@@ -6607,11 +6419,11 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰人见面常握手，叫 een hand geven，字面就是“给一只手”。",
    "steps": [
     {
      "label": "趣味联想",
-     "text": "hand 和英文 hand 同拼写；别按英文意思/发音死记，在荷兰语里连冠词一起记 de hand，复数 handen。"
+     "text": "拼法和英文一样；有用的东西叫 handig（顺手的），包里的 handtas 就是手提包。"
     },
     {
      "label": "英文桥梁",
@@ -6692,7 +6504,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "走路去荷兰语叫 te voet（用脚）；足球 voetbal 就是“脚球”。",
    "steps": [
     {
      "label": "趣味联想",
@@ -6760,7 +6572,7 @@
   ],
   "memoryPath": {
    "title": "第一动作画面",
-   "explanation": "rug 先用身体会做的动作/触感来记，不用疼痛句硬套。",
+   "explanation": "rug 后面加 zak（袋子）就是背包 rugzak：背在背上的袋子。",
    "steps": [
     {
      "label": "第一画面",
@@ -6822,7 +6634,7 @@
   ],
   "memoryPath": {
    "title": "第一动作画面",
-   "explanation": "keel 先用身体会做的动作/触感来记，不用疼痛句硬套。",
+   "explanation": "keel 是喉咙；感冒嗓子疼说 Ik heb keelpijn。",
    "steps": [
     {
      "label": "第一画面",
@@ -7008,7 +6820,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "rusten 是 rust（休息）的动词形；荷兰人想歇一下常说 Ik rust even。",
    "steps": [
     {
      "label": "趣味联想",
@@ -7065,7 +6877,7 @@
   "days": [],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "在荷兰拿处方药要去 apotheek；普通止痛药 paracetamol 超市和 drogist 就有卖。",
    "steps": [
     {
      "label": "趣味联想",
@@ -7153,10 +6965,6 @@
      "text": "生病时体温计数字升高，额头发烫；这种发烧状态就是 koorts。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik heb koorts. = 我发烧。"
-    },
-    {
      "label": "使用提醒",
      "text": "量体温：Ik heb 39 graden koorts. = 我发烧 39 度。",
      "added": true
@@ -7203,15 +7011,11 @@
   ],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Ik ben gezond. = 我很健康。",
+   "explanation": "gezond 的名词 gezondheid 也是荷兰人对打喷嚏的回应：Gezondheid!",
    "steps": [
     {
      "label": "记忆钩子",
      "text": "gezond ↔ ziek：一个健康，一个生病，成对记。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik ben gezond. = 我很健康。"
     },
     {
      "label": "结构提醒",
@@ -7279,15 +7083,11 @@
   ],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Dat is gratis. = 那个是免费的。",
+   "explanation": "gratis 来自拉丁语 gratia（恩惠）：白送的，就是免费；超市常见 1+1 gratis = 买一送一。",
    "steps": [
     {
      "label": "记忆钩子",
      "text": "gratis 是免费；购物、公共服务、活动里很常见。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Dat is gratis. = 那是免费的。"
     },
     {
      "label": "结构提醒",
@@ -7395,10 +7195,6 @@
      "text": "op dinsdag、dinsdag kom ik、下一格是 woensdag。"
     },
     {
-     "label": "能说的一句",
-     "text": "Op dinsdag heb ik les. = 周二我有课。"
-    },
-    {
      "label": "使用提醒",
      "text": "“每周二”说 op dinsdag 或 elke dinsdag；dinsdags 也表示“每逢周二”。",
      "added": true
@@ -7452,10 +7248,6 @@
     {
      "label": "时间用法",
      "text": "op woensdag、woensdag kom ik、下一格是 donderdag。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Op woensdag ben ik vrij. = 周三我有空。"
     },
     {
      "label": "日常卡点",
@@ -7514,10 +7306,6 @@
      "text": "op donderdag、donderdag kom ik、下一格是 vrijdag。"
     },
     {
-     "label": "能说的一句",
-     "text": "Op donderdag heb ik een afspraak. = 周四我有预约。"
-    },
-    {
      "label": "趣味记忆",
      "text": "donder = 雷：donderdag 是“雷神日”，和英文 Thursday（Thor 的日子）同一个来源。",
      "added": true
@@ -7574,10 +7362,6 @@
      "text": "op zaterdag、zaterdag kom ik、下一格是 zondag。"
     },
     {
-     "label": "能说的一句",
-     "text": "Op zaterdag doe ik boodschappen. = 周六我买日用品。"
-    },
-    {
      "label": "日常卡点",
      "text": "周六是 markt（集市）和购物最忙的一天；很多店周六营业到傍晚。",
      "added": true
@@ -7632,10 +7416,6 @@
     {
      "label": "时间用法",
      "text": "op zondag、zondag kom ik、下一格是 maandag。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Op zondag ben ik thuis. = 周日我在家。"
     },
     {
      "label": "趣味记忆",
@@ -7695,10 +7475,6 @@
      "text": "早上起床后吃的第一顿饭，面包、咖啡或酸奶摆上桌，就是 ontbijt。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik eet ontbijt om acht uur. = 我八点吃早餐。"
-    },
-    {
      "label": "趣味记忆",
      "text": "ont + bijt：bijten 是“咬”，早上第一口咬下去，就是早餐。",
      "added": true
@@ -7756,11 +7532,11 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰人的 lunch 很朴素：几片面包夹奶酪，配一杯牛奶或咖啡，十几分钟吃完。",
    "steps": [
     {
      "label": "趣味联想",
-     "text": "lunch 和英文 lunch 同拼写；别按英文意思/发音死记，在荷兰语里连冠词一起记 de lunch，复数 lunches。"
+     "text": "拼法和英文一样，但荷兰人读成“伦施”；动词 lunchen = 吃午饭。"
     },
     {
      "label": "英文桥梁",
@@ -7828,15 +7604,11 @@
   ],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "avond（晚上）+ eten（饭）：晚上的饭；荷兰人吃得早，六点左右就开饭。",
    "steps": [
     {
      "label": "记忆钩子",
      "text": "avond=晚上 + eten=吃，合起来就是「晚饭」。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik maak avondeten. = 我做晚饭。"
     },
     {
      "label": "日常卡点",
@@ -7901,7 +7673,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "diner 比 avondeten 正式：餐厅里、婚礼上的晚宴才叫 diner。",
    "steps": [
     {
      "label": "趣味联想",
@@ -7973,10 +7745,6 @@
      "text": "pinnen 是用银行卡/借记卡付款；最常见先会问 Kan ik hier pinnen? = 这里能刷卡吗？"
     },
     {
-     "label": "能说的一句",
-     "text": "Kan ik hier pinnen? = 我可以在这里刷卡吗？"
-    },
-    {
      "label": "日常卡点",
      "text": "很多店只能刷卡：门口贴着 Alleen pinnen = 只收银行卡。",
      "added": true
@@ -8039,7 +7807,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "在阿姆斯特丹、海牙、鹿特丹，tram 是最常坐的交通工具，上下车都要刷卡。",
    "steps": [
     {
      "label": "趣味联想",
@@ -8123,7 +7891,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰只有阿姆斯特丹和鹿特丹有 metro，其他城市靠 bus 和 tram。",
    "steps": [
     {
      "label": "趣味联想",
@@ -8220,10 +7988,6 @@
      "text": "boodschappen doen = 买菜"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik wil boodschappen doen. = 我想买菜。"
-    },
-    {
      "label": "使用提醒",
      "text": "“我去买菜”说 Ik ga boodschappen doen；doen 是“做”，荷兰语把采购当成一件要“做”的事。",
      "added": true
@@ -8262,7 +8026,7 @@
   ],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "woon（居住）+ kamer（房间）：一家人日常待着的房间；口语也叫 huiskamer。",
    "steps": [
     {
      "label": "记忆钩子",
@@ -8271,10 +8035,6 @@
     {
      "label": "拆开看",
      "text": "woon = 居住/生活 + kamer = 房间"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik zit in de woonkamer. = 我坐在客厅里。"
     },
     {
      "label": "使用提醒",
@@ -8346,10 +8106,6 @@
      "text": "进门后先脱鞋、挂外套、再通往各个房间的入口空间，就是 hal。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik wacht in de hal. = 我在门厅等。"
-    },
-    {
      "label": "使用提醒",
      "text": "hal 也指大厅：stationshal = 车站大厅，sporthal = 体育馆。",
      "added": true
@@ -8394,10 +8150,6 @@
     {
      "label": "第一画面",
      "text": "顺着楼梯到屋顶下面，放旧箱子和换季物品的阁楼就是 zolder。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "De doos staat op zolder. = 箱子在阁楼上。"
     },
     {
      "label": "使用提醒",
@@ -8446,10 +8198,6 @@
      "text": "往地下走，里面凉、暗，常放储物架的那层就是 kelder。"
     },
     {
-     "label": "能说的一句",
-     "text": "De fiets staat in de kelder. = 自行车在地下室里。"
-    },
-    {
      "label": "易混提醒",
      "text": "kelder 在地下，zolder 在屋顶下：一个最下一个最上，成对记。",
      "added": true
@@ -8489,7 +8237,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "租房广告写 met balkon 就是带阳台；荷兰人常在 balkon 上晒太阳、种花。",
    "steps": [
     {
      "label": "趣味联想",
@@ -8551,10 +8299,6 @@
      "text": "从卧室走到客厅要经过的一条窄通道，就是 gang。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik loop door de gang. = 我走过走廊。"
-    },
-    {
      "label": "易混提醒",
      "text": "gang 也在 Hoe gaat het 的 gaan 家族里：一条让人“走”过去的路，就是走廊。",
      "added": true
@@ -8608,10 +8352,6 @@
      "text": "早上拉开让阳光进来、晚上拉上挡住窗外的布，就是 gordijn。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik doe het gordijn dicht. = 我拉上窗帘。"
-    },
-    {
      "label": "趣味记忆",
      "text": "和英文 curtain 一个来源：c 变 g，结尾 -ijn。荷兰很多人家晚上不拉窗帘，路过能看见客厅。",
      "added": true
@@ -8657,10 +8397,6 @@
     {
      "label": "第一画面",
      "text": "睡觉时盖在身上保暖的一层，就是 deken。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik pak een deken. = 我拿一条毯子。"
     },
     {
      "label": "易混提醒",
@@ -8715,10 +8451,6 @@
      "text": "躺下时托住头或靠在背后的软垫，就是 kussen。"
     },
     {
-     "label": "能说的一句",
-     "text": "Het kussen ligt op bed. = 枕头在床上。"
-    },
-    {
      "label": "易混提醒",
      "text": "kussen 还是动词“亲吻”：Ik kus je. 名词 het kussen 才是枕头/靠垫。",
      "added": true
@@ -8768,7 +8500,7 @@
   "days": [],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "matras 冠词 de、het 都可以；荷兰人常说 op een matras slapen。",
    "steps": [
     {
      "label": "趣味联想",
@@ -8842,10 +8574,6 @@
      "text": "出门前看头发、脸和衣服反射出来的那块镜面，就是 spiegel。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik kijk in de spiegel. = 我照镜子。"
-    },
-    {
      "label": "趣味记忆",
      "text": "和英文 mirror 不像，但和“镜像” spiegelbeeld 一家：spiegel + beeld = 镜子里的像。",
      "added": true
@@ -8888,10 +8616,6 @@
     {
      "label": "第一画面",
      "text": "洗澡时从上面喷水、让人冲干净的装置或洗澡过程，就是 douche。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik neem een douche. = 我洗澡。"
     },
     {
      "label": "使用提醒",
@@ -8947,10 +8671,6 @@
      "text": "洗手时扭一下就流出水的开关，就是 kraan。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik draai de kraan open. = 我打开水龙头。"
-    },
-    {
      "label": "趣味记忆",
      "text": "kraan 也是“起重机”，像鹤（kraan）的长脖子；水龙头弯弯的嘴也像。",
      "added": true
@@ -8992,7 +8712,7 @@
   "days": [],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "goot（排水沟）+ steen（石头）：带排水口的石头台子，就是水槽。",
    "steps": [
     {
      "label": "记忆钩子",
@@ -9001,10 +8721,6 @@
     {
      "label": "拆开看",
      "text": "goot = 排水槽/沟 + steen = 石头/台面"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik spoel het glas in de gootsteen. = 我在水槽里冲杯子。"
     },
     {
      "label": "使用提醒",
@@ -9055,10 +8771,6 @@
      "text": "锅放在火上煮、炒、煎的厨房设备，就是 fornuis。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik kook op het fornuis. = 我在炉灶上做饭。"
-    },
-    {
      "label": "日常卡点",
      "text": "荷兰很多家是电磁炉 inductie 或燃气 gas；做饭“开火”说 het gas aandoen。",
      "added": true
@@ -9104,11 +8816,11 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "oven 是烤箱；荷兰家里更常用的是 magnetron（微波炉），别搞混。",
    "steps": [
     {
      "label": "趣味联想",
-     "text": "oven 和英文 oven 同拼写；别按英文意思/发音死记，在荷兰语里连冠词一起记 de oven，复数 ovens。"
+     "text": "拼法和英文一样，但读成“欧-文”；ovenschotel 是放进烤箱的焗菜。"
     },
     {
      "label": "英文桥梁",
@@ -9171,7 +8883,7 @@
   ],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "koel（凉）+ kast（柜子）：让东西保持凉的柜子；冷冻柜叫 vriezer。",
    "steps": [
     {
      "label": "记忆钩子",
@@ -9180,10 +8892,6 @@
     {
      "label": "拆开看",
      "text": "koel = 凉/冷藏 + kast = 柜子"
-    },
-    {
-     "label": "能说的一句",
-     "text": "De melk staat in de koelkast. = 牛奶在冰箱里。"
     },
     {
      "label": "使用提醒",
@@ -9242,10 +8950,6 @@
      "text": "超市冷柜或肉店里包装好的鸡肉、牛肉等食材，就是 vlees。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik eet vlees. = 我吃肉。"
-    },
-    {
      "label": "日常卡点",
      "text": "素食的说 Ik eet geen vlees. 或 Ik ben vegetariër.",
      "added": true
@@ -9292,7 +8996,7 @@
   ],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "rund（牛）+ vlees（肉）：牛的肉；超市里牛肉末写作 rundergehakt。",
    "steps": [
     {
      "label": "记忆钩子",
@@ -9301,10 +9005,6 @@
     {
      "label": "拆开看",
      "text": "rund = 牛 + vlees = 肉"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik eet rundvlees. = 我吃牛肉。"
     },
     {
      "label": "趣味记忆",
@@ -9344,7 +9044,7 @@
   ],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "varken（猪）+ s + vlees（肉）：中间那个 s 是荷兰语复合词常见的“连接音”。",
    "steps": [
     {
      "label": "记忆钩子",
@@ -9353,10 +9053,6 @@
     {
      "label": "拆开看",
      "text": "varken = 猪 + vlees = 肉"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik eet varkensvlees. = 我吃猪肉。"
     },
     {
      "label": "使用提醒",
@@ -9405,10 +9101,6 @@
     {
      "label": "记忆钩子",
      "text": "groen 是绿色；groente 多个 te，变成菜摊上的绿色食材。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik snijd groente. = 我切蔬菜。"
     },
     {
      "label": "使用提醒",
@@ -9474,7 +9166,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "tomaat 一变复数 aa 就缩成 a：tomaten；荷兰温室出产大量番茄。",
    "steps": [
     {
      "label": "趣味联想",
@@ -9540,10 +9232,6 @@
      "text": "切开后里面浅绿、多水，常放进沙拉的长条蔬菜就是 komkommer。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik snijd komkommer. = 我切黄瓜。"
-    },
-    {
      "label": "趣味记忆",
      "text": "和英文 cucumber 一个来源：c 都变成 k。",
      "added": true
@@ -9593,10 +9281,6 @@
     {
      "label": "第一画面",
      "text": "橙色、脆脆的，削皮后切进汤或沙拉的蔬菜就是 wortel。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik snijd een wortel. = 我切一根胡萝卜。"
     },
     {
      "label": "易混提醒",
@@ -9651,10 +9335,6 @@
      "text": "切它时容易流眼泪、炒菜前常先下锅的球状蔬菜就是 ui。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik snijd een ui. = 我切一个洋葱。"
-    },
-    {
      "label": "使用提醒",
      "text": "ui 是荷兰语特有的音，复数是 uien。",
      "added": true
@@ -9699,10 +9379,6 @@
     {
      "label": "第一画面",
      "text": "切菜时闻到浓烈的蒜味，案板上那几瓣白色蒜瓣就是 knoflook。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik gebruik knoflook. = 我用大蒜。"
     },
     {
      "label": "趣味记忆",
@@ -9751,10 +9427,6 @@
      "text": "红黄绿几种颜色、切开里面有籽的甜椒就是 paprika。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik snijd paprika. = 我切彩椒。"
-    },
-    {
      "label": "易混提醒",
      "text": "荷兰的 paprika 是甜椒；辣椒说 de peper 或 chilipeper。",
      "added": true
@@ -9801,10 +9473,6 @@
      "text": "沙拉碗里一片片绿色叶子打底的蔬菜就是 sla。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik eet sla. = 我吃生菜。"
-    },
-    {
      "label": "易混提醒",
      "text": "sla 也是动词 slaan（打）的 ik 形式；在菜单上就是生菜/沙拉。",
      "added": true
@@ -9844,7 +9512,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰人爱吃 sperziebonen（四季豆）；boon 的复数是 bonen，oo 也缩成 o。",
    "steps": [
     {
      "label": "趣味联想",
@@ -9904,11 +9572,11 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "pasta 在荷兰语里还能指“膏”：tandpasta 就是牙膏。",
    "steps": [
     {
      "label": "趣味联想",
-     "text": "pasta 和英文 pasta 同拼写；别按英文意思/发音死记，在荷兰语里连冠词一起记 de pasta，复数 pasta's。"
+     "text": "拼法和英文一样，但读成“帕斯塔”；荷兰人家常菜里 pasta 和 rijst 一样常见。"
     },
     {
      "label": "英文桥梁",
@@ -9970,7 +9638,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰超市的亚洲面条常写 mie 或 noedels；中餐馆的炒面荷兰人叫 bami。",
    "steps": [
     {
      "label": "趣味联想",
@@ -10042,10 +9710,6 @@
      "text": "咖啡、茶或甜点旁边的小糖包/糖罐，往里面加的甜味就是 suiker。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik doe suiker in mijn koffie. = 我往咖啡里加糖。"
-    },
-    {
      "label": "趣味记忆",
      "text": "和英文 sugar 一个来源：s+ui+k。荷兰人说“糖尿病”是 suikerziekte（糖 + 病）。",
      "added": true
@@ -10104,10 +9768,6 @@
      "text": "做饭或吃饭时手伸向小盐罐，往菜里撒的那一点白色调味就是 zout。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik doe een beetje zout in de soep. = 我往汤里放一点盐。"
-    },
-    {
      "label": "易混提醒",
      "text": "zout 也是形容词“咸的”：De soep is te zout. = 汤太咸了。",
      "added": true
@@ -10152,7 +9812,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰人说“盐和胡椒”是 peper en zout，顺序和中文相反，胡椒在前。",
    "steps": [
     {
      "label": "趣味联想",
@@ -10212,7 +9872,7 @@
   ],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "vlieg（飞）+ tuig（器具）：会飞的器具，就是飞机。",
    "steps": [
     {
      "label": "记忆钩子",
@@ -10221,10 +9881,6 @@
     {
      "label": "拆开看",
      "text": "vlieg = 飞 + tuig = 工具/设备"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik neem het vliegtuig. = 我乘坐飞机。"
     },
     {
      "label": "日常卡点",
@@ -10314,7 +9970,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "阿姆斯特丹到处是 boot：游运河、渡船过河，水上交通是日常。",
    "steps": [
     {
      "label": "趣味联想",
@@ -10369,11 +10025,11 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰打 taxi 很贵，大多数人坐火车和公交；复数写 taxi's。",
    "steps": [
     {
      "label": "趣味联想",
-     "text": "taxi 和英文 taxi 同拼写；别按英文意思/发音死记，在荷兰语里连冠词一起记 de taxi，复数 taxi's。"
+     "text": "拼法和英文一样；荷兰的 taxi 车顶灯写着 TAXI，车牌是蓝色的。"
     },
     {
      "label": "英文桥梁",
@@ -10420,11 +10076,11 @@
   "days": [],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰很多 scooter 跟自行车走同一条车道，路上要留神。",
    "steps": [
     {
      "label": "趣味联想",
-     "text": "scooter 和英文 scooter 同拼写；别按英文意思/发音死记，在荷兰语里连冠词一起记 de scooter，复数 scooters。"
+     "text": "拼法和英文一样，但读成“斯阔特”；荷兰的 scooter 分两种：蓝牌限速 25，黄牌限速 45。"
     },
     {
      "label": "英文桥梁",
@@ -10483,7 +10139,7 @@
   "days": [],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "motor 既是摩托车，也是“发动机”；de motor van de auto 就是汽车发动机。",
    "steps": [
     {
      "label": "趣味联想",
@@ -10554,10 +10210,6 @@
      "text": "戴头盔、拧油门、比自行车快的小型机动车就是 brommer。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik ga met de brommer. = 我骑/坐轻便摩托去。"
-    },
-    {
      "label": "趣味记忆",
      "text": "brommen 是“嗡嗡响”：开起来嗡嗡响的小摩托就叫 brommer。",
      "added": true
@@ -10614,10 +10266,6 @@
     {
      "label": "第一画面",
      "text": "坐在出租车、巴士或接送车前排负责开车的人就是 chauffeur。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "De chauffeur rijdt. = 司机在开车。"
     },
     {
      "label": "使用提醒",
@@ -10689,10 +10337,6 @@
      "text": "reizen 是旅行；做这件事的人是 reiziger。"
     },
     {
-     "label": "能说的一句",
-     "text": "De reiziger stapt in. = 乘客上车。"
-    },
-    {
      "label": "日常卡点",
      "text": "火车广播开头常是 Beste reizigers = 各位旅客。",
      "added": true
@@ -10743,7 +10387,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "rit 来自 rijden（坐车、骑车）：一段车程；OV 卡 app 里能看到你所有的 ritten。",
    "steps": [
     {
      "label": "趣味联想",
@@ -10821,10 +10465,6 @@
     {
      "label": "第一画面",
      "text": "看车站屏幕，列车要从这里出发的那一刻或那一栏就是 vertrek。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Wanneer is het vertrek? = 什么时候出发？"
     },
     {
      "label": "使用提醒",
@@ -10908,10 +10548,6 @@
      "text": "举着牌子在出口等人，航班或列车到达的那一刻就是 aankomst。"
     },
     {
-     "label": "能说的一句",
-     "text": "Wanneer is de aankomst? = 什么时候到达？"
-    },
-    {
      "label": "趣味记忆",
      "text": "aan + komst（komen 的名词）：来到跟前，就是到达。",
      "added": true
@@ -10961,10 +10597,6 @@
     {
      "label": "第一画面",
      "text": "站在路口或站台前，看箭头、线路和目的地指向哪边；这个指向就是 richting。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Welke richting moet ik op? = 我该往哪个方向走？"
     },
     {
      "label": "日常卡点",
@@ -11026,7 +10658,7 @@
   "days": [],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "公交线路就是 lijn：lijn 5 = 5 路；打电话等待时听到 Blijft u aan de lijn = 请别挂。",
    "steps": [
     {
      "label": "趣味联想",
@@ -11086,7 +10718,7 @@
   ],
   "memoryPath": {
    "title": "第一动作画面",
-   "explanation": "oog 先用身体会做的动作/触感来记，不用疼痛句硬套。",
+   "explanation": "oog 的复数是 ogen；荷兰语说“盯着”是 een oogje houden op，字面是“留一只小眼睛”。",
    "steps": [
     {
      "label": "第一画面",
@@ -11159,10 +10791,6 @@
     {
      "label": "第一画面",
      "text": "证件照、视频通话或镜子里能看到眼睛鼻子嘴巴的这一面，就是 gezicht。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik wijs naar mijn gezicht. = 我指向我的脸。"
     },
     {
      "label": "趣味记忆",
@@ -11290,7 +10918,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "vinger 是手指；大拇指另有名字 duim，duim omhoog 就是点赞。",
    "steps": [
     {
      "label": "趣味联想",
@@ -11359,10 +10987,6 @@
      "text": "穿鞋时最前面挤到、走路时脚尖上那一根根小脚趾就是 teen。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik wijs naar mijn teen. = 我指向我的脚趾。"
-    },
-    {
      "label": "使用提醒",
      "text": "复数是 tenen：ee 变 e，多了一个音节。",
      "added": true
@@ -11399,7 +11023,7 @@
   "days": [],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "knie 复数写 knieën，ë 上的两点提醒你 i 和 e 要分开读。",
    "steps": [
     {
      "label": "趣味联想",
@@ -11451,7 +11075,7 @@
   "days": [],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "耸肩荷兰语说 met je schouders ophalen，字面是“把肩膀提起来”。",
    "steps": [
     {
      "label": "趣味联想",
@@ -11508,7 +11132,7 @@
   "days": [],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "nek 偏指脖子后面；前面的喉咙是 keel。",
    "steps": [
     {
      "label": "趣味联想",
@@ -11559,7 +11183,7 @@
   "days": [],
   "memoryPath": {
    "title": "第一动作画面",
-   "explanation": "borst 先用身体会做的动作/触感来记，不用疼痛句硬套。",
+   "explanation": "borst 是胸口；胸口疼说 pijn op de borst，注意用 op。",
    "steps": [
     {
      "label": "第一画面",
@@ -11617,7 +11241,7 @@
   "days": [],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "hart 是心脏，也是心意：荷兰人最常用的祝福 Hartelijk gefeliciteerd! 就从它来。",
    "steps": [
     {
      "label": "趣味联想",
@@ -11675,7 +11299,7 @@
   "days": [],
   "memoryPath": {
    "title": "第一动作画面",
-   "explanation": "maag 先用身体会做的动作/触感来记，不用疼痛句硬套。",
+   "explanation": "maag 是里面的胃，buik 是外面的肚子；胃疼说 maagpijn。",
    "steps": [
     {
      "label": "第一画面",
@@ -11727,7 +11351,7 @@
   "days": [],
   "memoryPath": {
    "title": "第一动作画面",
-   "explanation": "huid 先用身体会做的动作/触感来记，不用疼痛句硬套。",
+   "explanation": "huid 和英文 hide（兽皮）同源；护肤品店的 huidverzorging 就是“皮肤护理”。",
    "steps": [
     {
      "label": "第一画面",
@@ -11783,7 +11407,7 @@
   ],
   "memoryPath": {
    "title": "第一动作画面",
-   "explanation": "lichaam 先用身体会做的动作/触感来记，不用疼痛句硬套。",
+   "explanation": "lichaam 是从头到脚的整个身体；复数 lichamen，aa 缩成 a。",
    "steps": [
     {
      "label": "第一画面",
@@ -11845,11 +11469,11 @@
   ],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Dat is ongezond. = 那不健康。",
+   "explanation": "ongezond 是 gezond 的反面；荷兰的健康饮食指南叫 Schijf van Vijf（五格餐盘）。",
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "描述状态：Dat is ongezond. = 那不健康。"
+     "text": "ongezond ↔ gezond 成对；薯条 patat 就是荷兰人眼里典型的 ongezond。"
     },
     {
      "label": "结构提醒",
@@ -11901,7 +11525,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "zwak 不只说身体：Mijn Nederlands is nog zwak = 我的荷兰语还很弱。",
    "steps": [
     {
      "label": "趣味联想",
@@ -11949,11 +11573,11 @@
   ],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Hij is sterk. = 他很强壮。",
+   "explanation": "sterk 还能当夸奖：Sterk gedaan! = 干得漂亮！",
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "描述状态：Hij is sterk. = 他很强壮。"
+     "text": "sterk 和英文 stark、strong 是一家；sterk 的反义词是 zwak。"
     },
     {
      "label": "结构提醒",
@@ -11989,7 +11613,7 @@
   "days": [],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "抽血荷兰语说 bloed prikken，prikken 就是“扎一下”。",
    "steps": [
     {
      "label": "趣味联想",
@@ -12059,10 +11683,6 @@
      "text": "钱包底部叮当作响、用来投机器或找零的金属钱币就是 munten。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik heb geen munten. = 我没有硬币。"
-    },
-    {
      "label": "使用提醒",
      "text": "单数是 de munt：een munt van twee euro = 一枚两欧硬币。",
      "added": true
@@ -12109,10 +11729,6 @@
     {
      "label": "第一画面",
      "text": "付款时从钱包里拿出的一张纸币，不是硬币；这一张就是 biljet。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik betaal met een biljet. = 我用一张纸币付款。"
     },
     {
      "label": "日常卡点",
@@ -12170,10 +11786,6 @@
      "text": "付钱前伸手去包里摸到的钱包，里面放卡、纸币和硬币；这个就是 portemonnee。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik pak mijn portemonnee. = 我拿出钱包。"
-    },
-    {
      "label": "趣味记忆",
      "text": "从法语来：porte（拿）+ monnaie（钱）= 装钱的东西；读 port-mo-nee。",
      "added": true
@@ -12221,15 +11833,11 @@
   "days": [],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "prijs（价格）+ kaart（卡）+ -je（小）：挂在商品上的小价格卡。",
    "steps": [
     {
      "label": "拆开看",
      "text": "prijs = 价格 + kaart = 卡片/标签 + -je = 小称后缀，通常配 het"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Op het prijskaartje staat de prijs. = 价签上写着价格。"
     },
     {
      "label": "趣味记忆",
@@ -12302,10 +11910,6 @@
      "text": "很多动词/动词词干接 -ing，会变成表示动作、结果或记录的名词：aanbieden -> aanbieding"
     },
     {
-     "label": "能说的一句",
-     "text": "Deze jas is in de aanbieding. = 这件外套正在打折。"
-    },
-    {
      "label": "日常卡点",
      "text": "超市黄标签写 aanbieding 或 actie，就是特价。",
      "added": true
@@ -12351,7 +11955,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰小票最下面一行 Totaal 就是总价，付钱就看这一行。",
    "steps": [
     {
      "label": "趣味联想",
@@ -12419,19 +12023,15 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "extra 在荷兰语里常和钱挂钩：extra kosten 就是额外费用，订票时要看清。",
    "steps": [
     {
      "label": "趣味联想",
-     "text": "extra 和英文 extra 同拼写；别按英文意思/发音死记，实际使用时按荷兰语发音和用法走。"
+     "text": "拼法和英文一样；超市促销写 1+1 gratis 或 extra voordeel，都是额外优惠。"
     },
     {
      "label": "英文桥梁",
      "text": "extra ≈ extra"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Dat kost extra. = 那要额外收费。"
     },
     {
      "label": "日常卡点",
@@ -12489,16 +12089,8 @@
   "days": [],
   "memoryPath": {
    "title": "词块联想",
-   "explanation": "te veel = 太多",
+   "explanation": "te（太）+ veel（多）：多过头了；荷兰人说“太多了”就是 Dat is te veel!",
    "steps": [
-    {
-     "label": "短语用法",
-     "text": "te veel = 太多"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Dat is te veel. = 那太多。"
-    },
     {
      "label": "易混提醒",
      "text": "te veel（太多）分开写；teveel 连写是“多出来的量”，日常记分开写就行。",
@@ -12547,16 +12139,8 @@
   "days": [],
   "memoryPath": {
    "title": "词块联想",
-   "explanation": "te weinig = 太少",
+   "explanation": "te（太）+ weinig（少）：少过头了；找零少了就说 U heeft me te weinig teruggegeven。",
    "steps": [
-    {
-     "label": "短语用法",
-     "text": "te weinig = 太少"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Dat is te weinig. = 那太少。"
-    },
     {
      "label": "日常卡点",
      "text": "找零少了说 U heeft me te weinig teruggegeven. = 您少找我钱了。",
@@ -12677,7 +12261,7 @@
   ],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "terug（回去）+ brengen（带去）：把东西带回去，退货、还书、送回原处都是它。",
    "steps": [
     {
      "label": "记忆钩子",
@@ -12686,10 +12270,6 @@
     {
      "label": "拆开看",
      "text": "terug = 回去/回来/退回 + brengen = 带过去/送过去"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik breng het terug. = 我拿回来/退回。"
     },
     {
      "label": "使用提醒",
@@ -12800,10 +12380,6 @@
      "text": "bonnetje 是 -je 小称词；小称词通常配 het：het bonnetje"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik bewaar het bonnetje. = 我保存小票。"
-    },
-    {
      "label": "日常卡点",
      "text": "收银员问 Wilt u het bonnetje? 想要就说 Ja, graag.",
      "added": true
@@ -12850,10 +12426,6 @@
     {
      "label": "第一画面",
      "text": "在店里挑东西、排队、付款的那个人，从店员角度看就是 klant。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "De klant betaalt. = 顾客付款。"
     },
     {
      "label": "日常卡点",
@@ -12926,10 +12498,6 @@
      "text": "店里回答问题、找尺码、收钱或介绍商品的人，就是 verkoper。"
     },
     {
-     "label": "能说的一句",
-     "text": "De verkoper helpt mij. = 售货员帮我。"
-    },
-    {
      "label": "使用提醒",
      "text": "女售货员是 verkoopster；ver + koop + er = 卖东西的人。",
      "added": true
@@ -12985,10 +12553,6 @@
      "text": "verkopen 和 kopen 从买卖双方对着记：de winkel verkoopt，de klant koopt。"
     },
     {
-     "label": "能说的一句",
-     "text": "De winkel verkoopt fietsen. = 这家店卖自行车。"
-    },
-    {
      "label": "趣味记忆",
      "text": "ver- 让动作反过来：kopen 是买，verkopen 是卖。",
      "added": true
@@ -13032,10 +12596,6 @@
     {
      "label": "第一画面",
      "text": "闹钟响、刷牙、吃早餐到出门的那段时间，就是 ochtend。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik werk in de ochtend. = 我上午工作。"
     },
     {
      "label": "使用提醒",
@@ -13100,7 +12660,7 @@
   ],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "na（之后）+ middag（中午）：过了中午之后，就是下午晚些时候。",
    "steps": [
     {
      "label": "记忆钩子",
@@ -13109,10 +12669,6 @@
     {
      "label": "拆开看",
      "text": "na = 之后 + middag = 中午/下午"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik kom in de namiddag. = 我下午晚些时候来。"
     },
     {
      "label": "使用提醒",
@@ -13153,7 +12709,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰人睡前说 Welterusten，也可以说 Goedenacht!——里面就是 nacht。",
    "steps": [
     {
      "label": "趣味联想",
@@ -13236,7 +12792,7 @@
   ],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "midden（中间）+ nacht（夜）：夜的正中间，就是午夜十二点。",
    "steps": [
     {
      "label": "记忆钩子",
@@ -13245,10 +12801,6 @@
     {
      "label": "拆开看",
      "text": "midden = 中间 + nacht = 夜晚"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Het is middernacht. = 现在是午夜。"
     },
     {
      "label": "使用提醒",
@@ -13313,15 +12865,11 @@
   ],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "middag（中午）+ pauze（暂停）：中午停一下；很多荷兰小店中午会关门。",
    "steps": [
     {
      "label": "记忆钩子",
      "text": "middag=中午 / 下午 + pauze=休息 / 暂停，合起来就是「午休」。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik heb middagpauze. = 我有午休。"
     },
     {
      "label": "日常卡点",
@@ -13362,15 +12910,11 @@
   ],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "werk（工作）+ dag（天）：上班的日子；快递写 binnen 3 werkdagen，周末不算。",
    "steps": [
     {
      "label": "记忆钩子",
      "text": "werk=工作 + dag=天 / 白天，合起来就是「工作日」。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Vandaag is een werkdag. = 今天是工作日。"
     },
     {
      "label": "日常卡点",
@@ -13411,15 +12955,11 @@
   ],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "feest（庆祝）+ dag（天）：庆祝的日子；荷兰最热闹的 feestdag 是 Koningsdag。",
    "steps": [
     {
      "label": "记忆钩子",
      "text": "feest=聚会 / 节日 + dag=天 / 白天，合起来就是「节日」。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Vandaag is een feestdag. = 今天是节日/假日。"
     },
     {
      "label": "日常卡点",
@@ -13472,7 +13012,7 @@
   ],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "verjaar（满一年）+ dag（天）：又满一岁的那天；荷兰人过生日还会祝贺在场的家人。",
    "steps": [
     {
      "label": "记忆钩子",
@@ -13481,10 +13021,6 @@
     {
      "label": "拆开看",
      "text": "verjaar = 过生日/长一岁 + dag = 日子"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Vandaag is mijn verjaardag. = 今天是我的生日。"
     },
     {
      "label": "日常卡点",
@@ -13555,7 +13091,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰人家厕所墙上常挂一本 verjaardagskalender，专门记亲友的生日。",
    "steps": [
     {
      "label": "趣味联想",
@@ -13620,11 +13156,7 @@
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "结构作用：Ik begin nu. = 我现在开始。 nu 在这里负责“现在”。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik begin nu. = 我现在开始。"
+     "text": "nu 和英文 now 同源；nu en dan = 时不时，和英文 now and then 一模一样。"
     },
     {
      "label": "使用提醒",
@@ -13680,10 +13212,6 @@
     {
      "label": "用法规则",
      "text": "一会儿来、一会儿打电话、稍后处理。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik kom straks. = 我一会儿来。"
     },
     {
      "label": "易混提醒",
@@ -13745,10 +13273,6 @@
     {
      "label": "用法规则",
      "text": "马上来、马上付款、马上处理。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik kom meteen. = 我马上来。"
     },
     {
      "label": "易混提醒",
@@ -13822,10 +13346,6 @@
     {
      "label": "用法规则",
      "text": "之后回家、之后付款、之后联系。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Daarna ga ik naar huis. = 之后我回家。"
     },
     {
      "label": "使用提醒",
@@ -13902,10 +13422,6 @@
      "text": "先付款、先填表、先打电话。"
     },
     {
-     "label": "能说的一句",
-     "text": "Eerst betaal ik. = 我先付款。"
-    },
-    {
      "label": "易混提醒",
      "text": "eerst（先）和 eerste（第一）：eerst 修饰动作，eerste 放名词前：de eerste dag。",
      "added": true
@@ -13971,10 +13487,6 @@
     {
      "label": "用法规则",
      "text": "最近生病、前阵子打过电话、上次遇到。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik was laatst ziek. = 我最近生病了。"
     },
     {
      "label": "易混提醒",
@@ -14138,10 +13650,6 @@
      "text": "介绍住在一起的小家庭时，父母和孩子组成的这一家就是 gezin。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik woon met mijn gezin. = 我和家人一起住。"
-    },
-    {
      "label": "易混提醒",
      "text": "gezin 是住在一起的父母和孩子；familie 是整个大家族。",
      "added": true
@@ -14197,15 +13705,11 @@
   ],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "klein（小）+ kind（孩子）：孩子的孩子，就是孙辈；复数 kleinkinderen。",
    "steps": [
     {
      "label": "记忆钩子",
      "text": "klein=小的 + kind=孩子，合起来就是「孙辈」。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Mijn kleinkind komt op bezoek. = 我的孙辈孩子来拜访。"
     },
     {
      "label": "使用提醒",
@@ -14270,10 +13774,6 @@
      "text": "家族聚会里，爸爸或妈妈的兄弟，或嫁进来的长辈男性就是 oom。"
     },
     {
-     "label": "能说的一句",
-     "text": "Mijn oom komt op bezoek. = 我叔叔/舅舅来拜访。"
-    },
-    {
      "label": "日常卡点",
      "text": "荷兰小孩也会把父母的好朋友叫 oom / tante，不一定是亲戚。",
      "added": true
@@ -14322,10 +13822,6 @@
     {
      "label": "第一画面",
      "text": "家族聚会里，爸爸或妈妈的姐妹，或嫁进来的长辈女性就是 tante。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Mijn tante belt mij. = 我阿姨/姑姑给我打电话。"
     },
     {
      "label": "使用提醒",
@@ -14378,10 +13874,6 @@
      "text": "亲戚家的男孩，和你同一辈、一起在聚会玩的人就是 neef。"
     },
     {
-     "label": "能说的一句",
-     "text": "Mijn neef woont dichtbij. = 我的堂/表兄弟住得很近。"
-    },
-    {
      "label": "易混提醒",
      "text": "neef 一个词管两种：堂表兄弟，也管侄子/外甥。要说清楚就解释：de zoon van mijn broer。",
      "added": true
@@ -14431,7 +13923,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "nicht 一个词包了好几种亲戚：堂姐妹、表姐妹、侄女、外甥女都是 nicht。",
    "steps": [
     {
      "label": "趣味联想",
@@ -14494,10 +13986,6 @@
      "text": "生日时包着纸、递到你手里要你拆开的礼物就是 cadeau。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik geef een cadeau. = 我送一份礼物。"
-    },
-    {
      "label": "日常卡点",
      "text": "送礼时说 Dit is voor jou!；店员问 Is het een cadeautje? 是问要不要包装。",
      "added": true
@@ -14558,10 +14046,6 @@
      "text": "feestje 是 -je 小称词；小称词通常配 het：het feestje"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik ga naar het feestje. = 我去小聚会。"
-    },
-    {
      "label": "日常卡点",
      "text": "荷兰生日会常是 kringverjaardag：大家坐成一圈喝咖啡吃蛋糕，挨个握手说 Gefeliciteerd。",
      "added": true
@@ -14608,10 +14092,6 @@
     {
      "label": "第一画面",
      "text": "有人按门铃进来坐一会儿，或你去别人家看望，这次来访就是 bezoek。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik krijg bezoek. = 我有客人来访。"
     },
     {
      "label": "日常卡点",
@@ -14797,16 +14277,8 @@
   "days": [],
   "memoryPath": {
    "title": "词块联想",
-   "explanation": "komen eten = 来吃饭",
+   "explanation": "komen（来）+ eten（吃）：荷兰人请人到家吃饭就这么说，Kom je bij ons eten?",
    "steps": [
-    {
-     "label": "短语用法",
-     "text": "komen eten = 来吃饭"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik wil komen eten. = 我想来吃饭。"
-    },
     {
      "label": "日常卡点",
      "text": "邀请朋友：Kom je zaterdag bij ons eten? = 周六来我们家吃饭吗？",
@@ -14847,11 +14319,7 @@
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "句中作用：Ik ben thuis. = 我在家。 thuis 在这里负责“在家”。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik ben thuis. = 我在家。"
+     "text": "thuis 是 te + huis 缩成的“在家”；Voel je thuis! = 别客气，当自己家。"
     },
     {
      "label": "使用提醒",
@@ -14891,15 +14359,11 @@
   ],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "samen（一起）+ wonen（住）：住在一起；荷兰很多情侣不结婚，只 samenwonen。",
    "steps": [
     {
      "label": "记忆钩子",
      "text": "samen=一起 / 共同 + wonen=居住，合起来就是「同住」。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Wij willen samenwonen. = 我们想一起住。"
     },
     {
      "label": "日常卡点",
@@ -14966,10 +14430,6 @@
     {
      "label": "变位钩子",
      "text": "scheiden 是关系正式分开；说婚姻结束时常说 Wij gaan scheiden / Ik ben gescheiden。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Wij gaan scheiden. = 我们要离婚了。"
     },
     {
      "label": "易混提醒",
@@ -15039,11 +14499,11 @@
   "days": [],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Ik ben in 1990 geboren. = 我出生于 1990 年。",
+   "explanation": "geboren 来自 baren（生孩子）：被生出来了，就是出生的；出生证明叫 geboorteakte。",
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "描述状态：Ik ben in 1990 geboren. = 我出生于 1990 年。"
+     "text": "geboren 和英文 born 同源，都来自“生出来”；出生地在表格上写 geboorteplaats。"
     },
     {
      "label": "日常卡点",
@@ -15089,7 +14549,7 @@
   "days": [],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "pleister 就是创可贴；贴上去叫 een pleister plakken。",
    "steps": [
     {
      "label": "趣味联想",
@@ -15153,10 +14613,6 @@
      "text": "小伤口上先消毒再包住的纱布、绷带，就是 verband。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik doe verband om mijn arm. = 我给手臂缠绷带。"
-    },
-    {
      "label": "易混提醒",
      "text": "verband 也是“联系、关系”：in verband met = 由于/关于，信件里很常见。",
      "added": true
@@ -15198,10 +14654,6 @@
     {
      "label": "第一画面",
      "text": "雨水、水龙头或药瓶落下的一小滴，就是 druppel。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik gebruik één druppel. = 我用一滴。"
     },
     {
      "label": "使用提醒",
@@ -15326,10 +14778,6 @@
      "text": "branden = 烧；常见动作骨架：branden + mijn hand brandt。"
     },
     {
-     "label": "能说的一句",
-     "text": "Mijn hand brandt. = 我的手有灼烧感。"
-    },
-    {
      "label": "日常卡点",
      "text": "灯亮着也说 branden：Het licht brandt nog. = 灯还亮着。",
      "added": true
@@ -15384,10 +14832,6 @@
      "text": "jeuken = 发痒；常见动作骨架：jeuken + mijn arm jeukt。"
     },
     {
-     "label": "能说的一句",
-     "text": "Mijn arm jeukt. = 我的手臂发痒。"
-    },
-    {
      "label": "使用提醒",
      "text": "主语是痒的部位：Mijn arm jeukt.（不是 Ik jeuk）。",
      "added": true
@@ -15431,7 +14875,7 @@
   "days": [],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰人让你等一下常说 Een minuutje!，加 -je 显得更轻松。",
    "steps": [
     {
      "label": "趣味联想",
@@ -15485,7 +14929,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "dag 是“一天”，单独说 Dag! 又是你好、再见；荷兰人祝你今天愉快就说 Fijne dag!",
    "steps": [
     {
      "label": "趣味联想",
@@ -15581,10 +15025,6 @@
      "text": "吃完晚饭、天色变暗、准备放松或睡觉的那段时间，就是 avond。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik kom in de avond. = 我晚上来。"
-    },
-    {
      "label": "使用提醒",
      "text": "“今晚”连写成 vanavond；“晚上好”是 goedenavond。",
      "added": true
@@ -15658,7 +15098,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "kind 就是 kindergarten（幼儿园）开头那个词；复数是不规则的 kinderen。",
    "steps": [
     {
      "label": "趣味联想",
@@ -15741,7 +15181,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "man 既是“男人”也是“丈夫”：mijn man 就是我老公。",
    "steps": [
     {
      "label": "趣味联想",
@@ -15818,10 +15258,6 @@
      "text": "成人女性在表格、介绍或日常对话中的称呼，就是 vrouw。"
     },
     {
-     "label": "能说的一句",
-     "text": "De vrouw heet Anna. = 这个女人叫 Anna。"
-    },
-    {
      "label": "使用提醒",
      "text": "mijn vrouw = 我妻子；称呼女士用 mevrouw（me + vrouw）。",
      "added": true
@@ -15888,10 +15324,6 @@
     {
      "label": "记忆钩子",
      "text": "werken 是工作这个动作，werk 是工作这件事/岗位。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik ga naar mijn werk. = 我去上班。"
     },
     {
      "label": "日常卡点",
@@ -15970,11 +15402,11 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰小学叫 basisschool（基础学校）；去上学说 naar school，不加 de。",
    "steps": [
     {
      "label": "趣味联想",
-     "text": "school 和英文 school 同拼写；别按英文意思/发音死记，在荷兰语里连冠词一起记 de school，复数 scholen。"
+     "text": "拼法和英文一样，但 sch 读“斯赫”，oo 读长“欧”：s-chool；复数 scholen。"
     },
     {
      "label": "英文桥梁",
@@ -16046,15 +15478,11 @@
   "days": [],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "voor（前面）+ naam（名字）：排在前面的名字，就是名；表格上还常问 voorletters（名字首字母）。",
    "steps": [
     {
      "label": "记忆钩子",
      "text": "voor=为 / 给 / 在……前 + naam=名字，合起来就是「名」。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik vul mijn voornaam in. = 我填写我的名。"
     },
     {
      "label": "日常卡点",
@@ -16122,15 +15550,11 @@
   "days": [],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "achter（后面）+ naam（名字）：排在后面的名字，就是姓；荷兰人接电话常先报姓。",
    "steps": [
     {
      "label": "记忆钩子",
      "text": "achter=后面 + naam=名字，合起来就是「姓」。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik vul mijn achternaam in. = 我填写我的姓。"
     },
     {
      "label": "日常卡点",
@@ -16182,7 +15606,7 @@
   ],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "leef（活）+ tijd（时间）：活了多少时间，就是年龄。",
    "steps": [
     {
      "label": "记忆钩子",
@@ -16191,10 +15615,6 @@
     {
      "label": "拆开看",
      "text": "leef = 活/生活 + tijd = 时间"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Wat is uw leeftijd? = 您的年龄是多少？"
     },
     {
      "label": "日常卡点",
@@ -16244,7 +15664,7 @@
   "days": [],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰地址先写街名再写门牌号：Kerkstraat 12，下一行写邮编和城市。",
    "steps": [
     {
      "label": "趣味联想",
@@ -16328,15 +15748,11 @@
   ],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "telefoon（电话）+ nummer（号码）：荷兰手机号都以 06 开头。",
    "steps": [
     {
      "label": "记忆钩子",
      "text": "telefoon=电话 + nummer=号码，合起来就是「电话号码」。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Wat is uw telefoonnummer? = 您的电话号码是多少？"
     },
     {
      "label": "日常卡点",
@@ -16386,7 +15802,7 @@
   "days": [],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰人念邮箱时，@ 叫 apenstaartje，字面是“小猴子尾巴”。",
    "steps": [
     {
      "label": "趣味联想",
@@ -16466,15 +15882,11 @@
   "days": [],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "post（邮政）+ code（代码）：荷兰邮编 4 个数字 + 2 个字母，加上门牌号就能找到你家。",
    "steps": [
     {
      "label": "记忆钩子",
      "text": "post=邮政 / 邮件 + code=代码，合起来就是「邮编」。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik vul mijn postcode in. = 我填写我的邮编。"
     },
     {
      "label": "日常卡点",
@@ -16536,15 +15948,11 @@
   "days": [],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "geboorte（出生）+ datum（日期）：荷兰写日期是日-月-年，别填反了。",
    "steps": [
     {
      "label": "记忆钩子",
      "text": "geboorte=出生 + datum=日期，合起来就是「出生日期」。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik vul mijn geboortedatum in. = 我填写我的出生日期。"
     },
     {
      "label": "使用提醒",
@@ -16601,10 +16009,6 @@
     {
      "label": "第一画面",
      "text": "出门前看温度、雨、风和云，今天外面的天气就是 weer。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Het weer is mooi. = 天气很好。"
     },
     {
      "label": "易混提醒",
@@ -16668,10 +16072,6 @@
     {
      "label": "第一画面",
      "text": "晴天抬头看到、晒在脸上发暖的太阳就是 zon。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "De zon schijnt. = 太阳在照耀。"
     },
     {
      "label": "趣味记忆",
@@ -16744,10 +16144,6 @@
      "text": "撑伞时从天上落下、把地面打湿的雨就是 regen。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik loop door de regen. = 我在雨中走。"
-    },
-    {
      "label": "使用提醒",
      "text": "动词是 regenen：Het regent. = 下雨了。荷兰天气 app 叫 Buienradar（buien = 阵雨）。",
      "added": true
@@ -16816,11 +16212,11 @@
   "days": [],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰是风的国家：风车、风力发电、骑车最怕的 tegenwind（逆风）。",
    "steps": [
     {
      "label": "趣味联想",
-     "text": "wind 和英文 wind 同拼写；别按英文意思/发音死记，在荷兰语里连冠词一起记 de wind。"
+     "text": "拼法和英文一样；风车 windmolen 就是“风的磨坊”。"
     },
     {
      "label": "英文桥梁",
@@ -16876,11 +16272,11 @@
   ],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Het is koud. = 天冷。",
+   "explanation": "荷兰的冷是湿冷：温度不算低，但风一吹就很 koud。",
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "描述状态：Het is koud. = 天冷。"
+     "text": "koud 和英文 cold 同源，l 变成了 u，就像 old → oud、gold → goud。"
     },
     {
      "label": "易混提醒",
@@ -16920,19 +16316,15 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰语说“我觉得热”是 Ik heb het warm，不说 Ik ben warm。",
    "steps": [
     {
      "label": "趣味联想",
-     "text": "warm 和英文 warm 同拼写；别按英文意思/发音死记，实际使用时按荷兰语发音和用法走。"
+     "text": "拼法和英文一样，但 a 读得更开；热饮叫 warme dranken，冬天的 warme chocolademelk 很受欢迎。"
     },
     {
      "label": "英文桥梁",
      "text": "warm ≈ warm"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Het is warm. = 天气暖和/热。"
     },
     {
      "label": "易混提醒",
@@ -16984,10 +16376,6 @@
     {
      "label": "第一画面",
      "text": "出门前抓起 jas，风一吹就知道要穿它。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "De jas verandert snel. = 外套变化很快。"
     },
     {
      "label": "使用提醒",
@@ -17044,10 +16432,6 @@
     {
      "label": "第一画面",
      "text": "两条裤腿套上去、腰部扣住的下装就是 broek。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "De broek verandert snel. = 裤子变化很快。"
     },
     {
      "label": "使用提醒",
@@ -17107,7 +16491,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "schoenen 是复数，单数 de schoen；进荷兰人家里常被问 Schoenen uit?",
    "steps": [
     {
      "label": "趣味联想",
@@ -17229,7 +16613,7 @@
   "days": [],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "collega 的复数写 collega's；新同事第一天常听到 Welkom, nieuwe collega!",
    "steps": [
     {
      "label": "趣味联想",
@@ -17298,10 +16682,6 @@
      "text": "简历和招聘网站里写的那份工作职位，就是 baan。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik heb een baan. = 我有一份工作。"
-    },
-    {
      "label": "易混提醒",
      "text": "baan 也是“跑道、车道”：fietsbaan、zwembaan。在找工作时就是“职位”。",
      "added": true
@@ -17341,7 +16721,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "在公司工作荷兰语用 bij：Ik werk bij een bank，不说 in。",
    "steps": [
     {
      "label": "趣味联想",
@@ -17427,7 +16807,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "leren 在荷兰语里既是“学”又是“教”：Ik leer Nederlands / Zij leert mij fietsen。",
    "steps": [
     {
      "label": "趣味联想",
@@ -17572,7 +16952,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰人互道晚安最常说 Slaap lekker!——“睡得香”。",
    "steps": [
     {
      "label": "趣味联想",
@@ -17637,16 +17017,8 @@
   "days": [],
   "memoryPath": {
    "title": "时间词块",
-   "explanation": "elke dag = 每天",
+   "explanation": "elke（每个）+ dag（天）：每一天；也可以说 dagelijks（每日的）。",
    "steps": [
-    {
-     "label": "短语用法",
-     "text": "elke dag = 每天"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik oefen elke dag. = 我每天练习。"
-    },
     {
      "label": "易混提醒",
      "text": "elke dag 是每天；dagelijks 是“每日的”，也能当副词。",
@@ -17756,11 +17128,7 @@
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "结构作用：Ga links. = 向左走。 links 在这里负责“左边”。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ga links. = 向左走。"
+     "text": "links 和 rechts 成对记；政治上 links 也指“左派”。"
     },
     {
      "label": "结构提醒",
@@ -17820,11 +17188,7 @@
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "结构作用：Ga rechts. = 向右走。 rechts 在这里负责“右边”。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ga rechts. = 向右走。"
+     "text": "rechts 和英文 right 同源；荷兰路口没有标志时，右边来的车优先：rechts heeft voorrang。"
     },
     {
      "label": "结构提醒",
@@ -17872,11 +17236,7 @@
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "结构作用：Ga rechtdoor. = 直走。 rechtdoor 在这里负责“直走”。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ga rechtdoor. = 直走。"
+     "text": "rechtdoor 常和 linksaf、rechtsaf 一起出现：问路时这三个词就够用了。"
     },
     {
      "label": "结构提醒",
@@ -17927,7 +17287,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰地址里 straat 常缩写成 str.：Kerkstr. 12 就是 Kerkstraat 12 号。",
    "steps": [
     {
      "label": "趣味联想",
@@ -18011,10 +17371,6 @@
      "text": "城市里没有车道、可走路集合或摆市场的开阔广场，就是 plein。"
     },
     {
-     "label": "能说的一句",
-     "text": "Het plein is naast het station. = 广场在车站旁边。"
-    },
-    {
      "label": "日常卡点",
      "text": "很多城市的 markt 就在 plein 上：het Marktplein。",
      "added": true
@@ -18057,11 +17413,7 @@
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "结构作用：De apotheek is naast de supermarkt. = 药房在超市旁边。 naast 在这里负责“旁边”。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "De apotheek is naast de supermarkt. = 药房在超市旁边。"
+     "text": "naast 和英文 next 同源：next to = 在旁边。"
     },
     {
      "label": "结构提醒",
@@ -18129,10 +17481,6 @@
     {
      "label": "判断方式",
      "text": "不要只背 for；它也能表示“之前/前面”。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Dit is voor u. = 这是给您的。"
     },
     {
      "label": "易混提醒",
@@ -18208,11 +17556,11 @@
   ],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Het eten is lekker. = 饭/食物很好吃。",
+   "explanation": "lekker 是荷兰人最爱的词之一：吃的、天气、睡觉，只要舒服都能叫 lekker。",
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "描述状态：Het eten is lekker. = 饭/食物很好吃。"
+     "text": "lekker 来自 likken（舔）：好吃到想舔手指。"
     },
     {
      "label": "结构提醒",
@@ -18268,10 +17616,6 @@
      "text": "点餐、预约、表达愿意做。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik wil graag een afspraak maken. = 我想预约。"
-    },
-    {
      "label": "日常卡点",
      "text": "回答“要不要”最常用 Ja, graag! = 好的，谢谢。",
      "added": true
@@ -18313,11 +17657,7 @@
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "结构作用：Ik wil liever thee. = 我更想要茶。 liever 在这里负责“更愿意”。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik wil liever thee. = 我更想要茶。"
+     "text": "liever 来自 lief（亲爱的）：更“亲”你的那个选项；Liever niet = 最好不要。"
     },
     {
      "label": "结构提醒",
@@ -18410,7 +17750,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "vinden 一词两用：找到东西（Ik vind mijn sleutel），也表达看法（Ik vind het leuk）。",
    "steps": [
     {
      "label": "趣味联想",
@@ -18464,7 +17804,7 @@
   ],
   "memoryPath": {
    "title": "willen 变位",
-   "explanation": "willen 是动词原形，也会出现在复数主语后；这组要按主语整块记。",
+   "explanation": "willen 是“想要”的原形；客气点要加 graag：Ik wil graag een koffie。",
    "steps": [
     {
      "label": "变位钩子",
@@ -18543,10 +17883,6 @@
      "text": "问选择时，of 后面就是另一个选项。"
     },
     {
-     "label": "能说的一句",
-     "text": "Wilt u koffie of thee? = 您要咖啡还是茶？"
-    },
-    {
      "label": "易混提醒",
      "text": "of 还表示“是否”：Ik weet niet of hij komt. = 我不知道他来不来。",
      "added": true
@@ -18596,10 +17932,6 @@
      "text": "maar 后面正常接一句完整信息。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik wil koffie, maar ik heb geen tijd. = 我想喝咖啡，但是我没有时间。"
-    },
-    {
      "label": "易混提醒",
      "text": "maar 也能软化语气：Kom maar! = 来吧；Zeg het maar. = 您说吧。",
      "added": true
@@ -18642,7 +17974,7 @@
   "days": [],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "车站和机场的问讯处就挂着 Informatie，常缩写成 i。",
    "steps": [
     {
      "label": "趣味联想",
@@ -18778,10 +18110,6 @@
      "text": "课本里从大写字母开始、到句号结束的一整句话，就是 zin。"
     },
     {
-     "label": "能说的一句",
-     "text": "Lees de zin. = 读这个句子。"
-    },
-    {
      "label": "易混提醒",
      "text": "zin 还是“兴致”：Ik heb zin in koffie. = 我想喝咖啡；Ik heb geen zin. = 我不想。",
      "added": true
@@ -18853,7 +18181,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰语考试阅读题第一句常是 Lees de tekst：读这篇文章。",
    "steps": [
     {
      "label": "趣味联想",
@@ -18945,10 +18273,6 @@
      "text": "两个人面对面或打电话，一来一回地说话；这一段对话就是 gesprek。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik heb een gesprek. = 我有一次谈话。"
-    },
-    {
      "label": "日常卡点",
      "text": "面试叫 sollicitatiegesprek；电话里说 Ik ben in gesprek = 我在通话中。",
      "added": true
@@ -19027,10 +18351,6 @@
      "text": "你决定是否保留"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik oefen Nederlands. = 我练习荷兰语。"
-    },
-    {
      "label": "使用提醒",
      "text": "“练习说荷兰语”说 Nederlands oefenen；名词是 de oefening（练习题）。",
      "added": true
@@ -19079,10 +18399,6 @@
     {
      "label": "时间用法",
      "text": "in januari，常见于新年、合同起始、年度账单。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "In januari begint het jaar. = 一月是一年的开始。"
     },
     {
      "label": "使用提醒",
@@ -19145,10 +18461,6 @@
      "text": "in februari，常见于短月、付款周期、预约日期。"
     },
     {
-     "label": "能说的一句",
-     "text": "In februari is de maand kort. = 二月这个月很短。"
-    },
-    {
      "label": "使用提醒",
      "text": "februari 中间有 r：feb-ru-a-ri，别漏。",
      "added": true
@@ -19207,10 +18519,6 @@
     {
      "label": "时间用法",
      "text": "in maart，常见于春天开头、搬家和新安排。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "In maart maak ik een afspraak. = 三月我预约。"
     },
     {
      "label": "日常卡点",
@@ -19273,10 +18581,6 @@
      "text": "in april，常见于春季安排、学校假期、账单。"
     },
     {
-     "label": "能说的一句",
-     "text": "In april betaal ik de huur. = 四月我付房租。"
-    },
-    {
      "label": "日常卡点",
      "text": "4 月 27 日是 Koningsdag（国王节），全国穿橙色。",
      "added": true
@@ -19335,10 +18639,6 @@
     {
      "label": "时间用法",
      "text": "in mei，常见于假期、工资、春末安排。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "In mei heb ik vakantie. = 五月我有假期。"
     },
     {
      "label": "日常卡点",
@@ -19401,10 +18701,6 @@
      "text": "in juni，常见于年中、暑假前、续约。"
     },
     {
-     "label": "能说的一句",
-     "text": "In juni heb ik een gesprek. = 六月我有一次谈话/面谈。"
-    },
-    {
      "label": "易混提醒",
      "text": "juni 和 juli 只差一个字母：juni 是 6 月，juli 是 7 月；口语里常说 juno 和 julei 区分。",
      "added": true
@@ -19463,10 +18759,6 @@
     {
      "label": "时间用法",
      "text": "in juli，常见于暑假、旅行、学校安排。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "In juli reis ik. = 七月我旅行。"
     },
     {
      "label": "日常卡点",
@@ -19529,10 +18821,6 @@
      "text": "in augustus，常见于暑假尾巴、新学期前。"
     },
     {
-     "label": "能说的一句",
-     "text": "In augustus ben ik vrij. = 八月我有空。"
-    },
-    {
      "label": "使用提醒",
      "text": "读 au-gus-tus，重音在 gus。",
      "added": true
@@ -19591,10 +18879,6 @@
     {
      "label": "时间用法",
      "text": "in september，常见于新学期、课程、租房。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "In september begint de cursus. = 九月课程开始。"
     },
     {
      "label": "日常卡点",
@@ -19657,10 +18941,6 @@
      "text": "in oktober，常见于秋季安排、保险比较。"
     },
     {
-     "label": "能说的一句",
-     "text": "In oktober controleer ik mijn verzekering. = 十月我检查我的保险。"
-    },
-    {
      "label": "使用提醒",
      "text": "荷兰语用 k：oktober，不是英文 October 的 c。",
      "added": true
@@ -19719,10 +18999,6 @@
     {
      "label": "时间用法",
      "text": "in november，常见于保险切换、年底信件。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "In november krijg ik een brief. = 十一月我收到一封信。"
     },
     {
      "label": "日常卡点",
@@ -19785,10 +19061,6 @@
      "text": "in december，常见于年底、假期、年度结算。"
     },
     {
-     "label": "能说的一句",
-     "text": "In december sluit ik het jaar af. = 十二月我结束这一年。"
-    },
-    {
      "label": "日常卡点",
      "text": "12 月 5 日是 Sinterklaasavond，荷兰人这天送礼物，比圣诞还重要。",
      "added": true
@@ -19845,10 +19117,6 @@
      "text": "天气开始变暖、树冒新芽、花开起来的季节就是 lente。"
     },
     {
-     "label": "能说的一句",
-     "text": "In de lente is het mooi. = 春天很美。"
-    },
-    {
      "label": "使用提醒",
      "text": "lente 也可以说 voorjaar（voor + jaar：一年的前段）。",
      "added": true
@@ -19897,10 +19165,6 @@
     {
      "label": "第一画面",
      "text": "白天很长、穿短袖、去海边或度假的季节就是 zomer。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "In de zomer is het warm. = 夏天天气热。"
     },
     {
      "label": "使用提醒",
@@ -19953,10 +19217,6 @@
      "text": "叶子变黄落下、风变凉的季节就是 herfst。"
     },
     {
-     "label": "能说的一句",
-     "text": "In de herfst regent het vaak. = 秋天经常下雨。"
-    },
-    {
      "label": "使用提醒",
      "text": "herfst 也说 najaar（na + jaar：一年的后段），和 voorjaar 成对。",
      "added": true
@@ -20000,11 +19260,11 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰的 winter 阴冷多雨；遇到运河结冰，全国都兴奋地去滑冰。",
    "steps": [
     {
      "label": "趣味联想",
-     "text": "winter 和英文 winter 同拼写；别按英文意思/发音死记，在荷兰语里连冠词一起记 de winter，复数 winters。"
+     "text": "拼法和英文一样；冬季时间叫 wintertijd，十月底时钟拨回一小时。"
     },
     {
      "label": "英文桥梁",
@@ -20058,11 +19318,11 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "shirt 指 T 恤或运动衫；正式的衬衫荷兰语叫 overhemd。",
    "steps": [
     {
      "label": "趣味联想",
-     "text": "shirt 和英文 shirt 同拼写；别按英文意思/发音死记，在荷兰语里连冠词一起记 het shirt，复数 shirts。"
+     "text": "拼法和英文一样；球迷穿的队服也叫 shirt，荷兰队就是 het oranje shirt。"
     },
     {
      "label": "英文桥梁",
@@ -20109,10 +19369,6 @@
     {
      "label": "第一画面",
      "text": "天冷时从头套下去、覆盖上半身的针织衣物就是 trui。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik draag de trui. = 我穿毛衣。"
     },
     {
      "label": "日常卡点",
@@ -20173,10 +19429,6 @@
      "text": "一件式、从肩膀垂到腿部的女装就是 jurk。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik draag een jurk. = 我穿着一条连衣裙。"
-    },
-    {
      "label": "使用提醒",
      "text": "“穿上”用 aantrekken：Ik trek een jurk aan.",
      "added": true
@@ -20220,10 +19472,6 @@
     {
      "label": "第一画面",
      "text": "围在腰部、没有两条裤腿的下装就是 rok。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik draag een rok. = 我穿着一条裙子。"
     },
     {
      "label": "易混提醒",
@@ -20270,7 +19518,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "袜子总是成对：een paar sokken = 一双袜子。",
    "steps": [
     {
      "label": "趣味联想",
@@ -20336,10 +19584,6 @@
      "text": "冬天戴在头上保暖的帽子就是 muts。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik draag een muts. = 我戴着一顶毛线帽。"
-    },
-    {
      "label": "易混提醒",
      "text": "muts 是保暖的毛线帽；带帽檐的棒球帽是 de pet。",
      "added": true
@@ -20383,7 +19627,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "rood 放名词前变 rode：de rode kaart（红牌）、het rode licht（红灯）。",
    "steps": [
     {
      "label": "趣味联想",
@@ -20442,7 +19686,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰俗语 een blauwtje lopen 是表白被拒，字面是“走了一回蓝”。",
    "steps": [
     {
      "label": "趣味联想",
@@ -20496,7 +19740,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "groen 是绿色，蔬菜 groente 就是从它来的：绿色的东西。",
    "steps": [
     {
      "label": "趣味联想",
@@ -20560,10 +19804,6 @@
      "text": "描述物品、衣服、交通灯。"
     },
     {
-     "label": "能说的一句",
-     "text": "Dat is geel. = 那是黄色的。"
-    },
-    {
      "label": "日常卡点",
      "text": "荷兰火车是黄色的；NS 的 gele kaartautomaat = 黄色售票机。",
      "added": true
@@ -20614,10 +19854,6 @@
      "text": "描述物品、衣服、交通灯。"
     },
     {
-     "label": "能说的一句",
-     "text": "Dat is zwart. = 那是黑色的。"
-    },
-    {
      "label": "日常卡点",
      "text": "黑咖啡说 zwarte koffie；zwartrijden = 逃票（坐“黑”车）。",
      "added": true
@@ -20656,7 +19892,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "wit 放名词前变 witte：witte wijn（白葡萄酒）；白面包是 wit brood。",
    "steps": [
     {
      "label": "趣味联想",
@@ -20715,11 +19951,11 @@
   ],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "De lucht is grijs. = 天空是灰色的。",
+   "explanation": "荷兰天空一年大半是 grijs，所以一出太阳，大家都冲到露台上。",
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "描述状态：De lucht is grijs. = 天空是灰色的。"
+     "text": "grijs 和英文 grey 同源；白头发荷兰语叫 grijze haren（灰头发）。"
     },
     {
      "label": "结构提醒",
@@ -20770,7 +20006,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰面包店里最常见的选择：bruin brood（全麦面包）还是 wit brood（白面包）。",
    "steps": [
     {
      "label": "趣味联想",
@@ -20824,7 +20060,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "跟着路牌上的 Centrum 箭头走，就能到市中心。",
    "steps": [
     {
      "label": "趣味联想",
@@ -20884,7 +20120,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰很多城市每周固定一天有露天 markt，卖菜、奶酪、鱼，常比超市便宜。",
    "steps": [
     {
      "label": "趣味联想",
@@ -20943,11 +20179,11 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "小心：parkeren 是停车，不是去公园；停车场叫 parkeerplaats。",
    "steps": [
     {
      "label": "趣味联想",
-     "text": "park 和英文 park 同拼写；别按英文意思/发音死记，在荷兰语里连冠词一起记 het park，复数 parken。"
+     "text": "拼法和英文一样；阿姆斯特丹最有名的公园是 Vondelpark，夏天满是野餐的人。"
     },
     {
      "label": "英文桥梁",
@@ -21014,10 +20250,6 @@
      "text": "进去借书、还书、安静学习的公共场所就是 bibliotheek。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik ga naar de bibliotheek. = 我去图书馆。"
-    },
-    {
      "label": "日常卡点",
      "text": "口语常简称 de bieb；办一张 bibliotheekpas 就能免费借书和上语言课。",
      "added": true
@@ -21049,7 +20281,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰餐厅进门常被问 Heeft u gereserveerd?（您订位了吗？），热门店最好先订。",
    "steps": [
     {
      "label": "趣味联想",
@@ -21109,7 +20341,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰的 café 多半是喝啤酒聊天的小酒馆，只想喝咖啡可以找 koffiebar。",
    "steps": [
     {
      "label": "趣味联想",
@@ -21163,7 +20395,7 @@
   ],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "in（进）+ gang（通道）：往里走的通道，就是入口；把 in 换成 uit 就是出口。",
    "steps": [
     {
      "label": "记忆钩子",
@@ -21172,10 +20404,6 @@
     {
      "label": "拆开看",
      "text": "in = 进/进入 + gang = 走/通道"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Waar is de ingang? = 入口在哪里？"
     },
     {
      "label": "趣味记忆",
@@ -21221,15 +20449,11 @@
   ],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "uit（出）+ gang（通道）：往外走的通道，就是出口；紧急出口是 nooduitgang。",
    "steps": [
     {
      "label": "记忆钩子",
      "text": "uit = 出去 + gang = 通道，合起来就是「出口」。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Waar is de uitgang? = 出口在哪里？"
     },
     {
      "label": "日常卡点",
@@ -21276,15 +20500,11 @@
   ],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "dicht（紧挨着）+ bij（在旁边）：紧挨在旁边，就是附近、很近。",
    "steps": [
     {
      "label": "记忆钩子",
      "text": "dicht=关着的 / 近的 + bij=附带 / 在旁边，合起来就是「附近」。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Het station is dichtbij. = 车站很近。"
     },
     {
      "label": "使用提醒",
@@ -21334,11 +20554,7 @@
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "结构作用：Het station is ver. = 车站很远。 ver 在这里负责“远”。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Het station is ver. = 车站很远。"
+     "text": "ver 和英文 far 同源；“远方”是 de verte，望远镜叫 verrekijker（看远处的东西）。"
     },
     {
      "label": "结构提醒",
@@ -21389,15 +20605,11 @@
   ],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "tegen（对着）+ over（越过）：隔着一条路面对面，就是对面。",
    "steps": [
     {
      "label": "记忆钩子",
      "text": "tegen=相对 / 反对 + over=关于 / 经过，合起来就是「对面」。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Het station is tegenover de winkel. = 车站在商店对面。"
     },
     {
      "label": "日常卡点",
@@ -21447,11 +20659,7 @@
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "结构作用：De fiets staat achter het huis. = 自行车在房子后面。 achter 在这里负责“后面”。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "De fiets staat achter het huis. = 自行车在房子后面。"
+     "text": "achter 和 voor 成对：前面 ↔ 后面；姓 achternaam 就是“后面的名字”。"
     },
     {
      "label": "结构提醒",
@@ -21510,10 +20718,6 @@
     {
      "label": "用法规则",
      "text": "总是迟到、总是工作、一直如此。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik neem altijd mijn pas mee. = 我总是带上证件。"
     },
     {
      "label": "使用提醒",
@@ -21583,10 +20787,6 @@
      "text": "经常去、经常打电话、经常使用。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik fiets vaak naar school. = 我经常骑车去学校。"
-    },
-    {
      "label": "日常卡点",
      "text": "问频率：Hoe vaak? = 多久一次？回答 vaak / soms / nooit。",
      "added": true
@@ -21651,10 +20851,6 @@
     {
      "label": "用法规则",
      "text": "有时迟到、有时在家、有时需要。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Soms werk ik thuis. = 有时候我在家工作。"
     },
     {
      "label": "使用提醒",
@@ -21723,10 +20919,6 @@
      "text": "从不做、从没去过、绝不这样。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik kom nooit te laat. = 我从不迟到。"
-    },
-    {
      "label": "使用提醒",
      "text": "“再也不”说 nooit meer：Ik rook nooit meer. = 我再也不抽烟了。",
      "added": true
@@ -21786,11 +20978,7 @@
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "结构作用：Meestal kom ik om acht uur. = 我通常八点来。 meestal 在这里负责“通常”。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Meestal kom ik om acht uur. = 我通常八点来。"
+     "text": "meestal、soms（有时）、nooit（从不）：一组频率词一起记。"
     },
     {
      "label": "结构提醒",
@@ -21857,11 +21045,7 @@
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "结构作用：Ik kom vroeg. = 我来得早。 vroeg 在这里负责“早”。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik kom vroeg. = 我来得早。"
+     "text": "vroeg 和 laat 成对：早 ↔ 晚；早餐叫 ontbijt，不叫 vroeg eten。"
     },
     {
      "label": "结构提醒",
@@ -21899,7 +21083,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "Hoe laat is het? 是问“几点了”，这里的 laat 不是“晚”。",
    "steps": [
     {
      "label": "趣味联想",
@@ -21957,7 +21141,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "洗衣服荷兰语说 de was doen；洗衣机就是 wasmachine。",
    "steps": [
     {
      "label": "趣味联想",
@@ -22269,7 +21453,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "koken 既是“做饭”也是“烧开”：Het water kookt = 水开了。",
    "steps": [
     {
      "label": "趣味联想",
@@ -22446,10 +21630,6 @@
      "text": "老师讲、学生听或练习的一节课就是 les。"
     },
     {
-     "label": "能说的一句",
-     "text": "De les begint om negen uur. = 课九点开始。"
-    },
-    {
      "label": "使用提醒",
      "text": "“上课”说 les hebben 或 les volgen；“讲课/教课”是 les geven。",
      "added": true
@@ -22532,10 +21712,6 @@
      "text": "站在教室前讲课、布置作业的老师就是 docent。"
     },
     {
-     "label": "能说的一句",
-     "text": "De docent legt de les uit. = 老师讲解课程。"
-    },
-    {
      "label": "易混提醒",
      "text": "小学老师常叫 juf（女）/ meester（男）；大学、成人课叫 docent。",
      "added": true
@@ -22593,7 +21769,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "cursus 是一整门课；在荷兰最重要的那门叫 inburgeringscursus（融入课）。",
    "steps": [
     {
      "label": "趣味联想",
@@ -22660,7 +21836,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "computer 拼法和英文一样，但读成 com-pjoe-ter；在电脑上用 op：op de computer。",
    "steps": [
     {
      "label": "趣味联想",
@@ -22720,7 +21896,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰语“在笔记本上”也用 op：Het staat op mijn laptop。",
    "steps": [
     {
      "label": "趣味联想",
@@ -22787,7 +21963,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "复数 papieren 常指“证件”：Heeft u uw papieren bij zich? = 您带证件了吗？",
    "steps": [
     {
      "label": "趣味联想",
@@ -22868,10 +22044,6 @@
      "text": "能削尖、写错后能擦掉的铅笔就是 potlood。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik schrijf met het potlood. = 我用铅笔写。"
-    },
-    {
      "label": "趣味记忆",
      "text": "pot + lood（铅）：铅笔里的“铅”就是 lood。",
      "added": true
@@ -22914,7 +22086,7 @@
   "days": [],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰语 agenda 多半是日程本：约时间时常听到 Ik kijk even in mijn agenda。",
    "steps": [
     {
      "label": "趣味联想",
@@ -22973,10 +22145,6 @@
     {
      "label": "第一画面",
      "text": "上课或工作中间停下来喝水、上厕所、休息的那一段就是 pauze。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik heb pauze. = 我在休息。"
     },
     {
      "label": "使用提醒",
@@ -23201,10 +22369,6 @@
      "text": "probe一下，不会也试"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik probeer het. = 我尝试。"
-    },
-    {
      "label": "日常卡点",
      "text": "试衣服用 passen，试别的用 proberen：Probeer het nog een keer! = 再试一次！",
      "added": true
@@ -23241,10 +22405,6 @@
     {
      "label": "记忆钩子",
      "text": "把信息倒给别人"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik vertel mijn naam. = 我说出我的名字。"
     },
     {
      "label": "易混提醒",
@@ -23291,10 +22451,6 @@
      "text": "weten 是脑子里知道答案或信息；最小块先记 Ik weet het = 我知道这件事/答案。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik weet het. = 我知道。"
-    },
-    {
      "label": "易混提醒",
      "text": "weten 是知道事情；kennen 是认识人：Ik ken hem, maar ik weet zijn naam niet.",
      "added": true
@@ -23331,10 +22487,6 @@
     {
      "label": "记忆钩子",
      "text": "脑内开会=denken"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik denk aan morgen. = 我在想明天。"
     },
     {
      "label": "使用提醒",
@@ -23380,10 +22532,6 @@
     {
      "label": "记忆钩子",
      "text": "mee一起，nemen拿走"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik neem mijn pas mee. = 我带上我的证件。"
     },
     {
      "label": "使用提醒",
@@ -23443,15 +22591,11 @@
   ],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "De deur is dicht. = 门关着。",
+   "explanation": "dicht 是关着，也是“紧挨着”：门关了是 dicht，很近是 dichtbij。",
    "steps": [
     {
      "label": "记忆钩子",
      "text": "dicht 可以是关着的，也可以是近的；A1 先学 open/dicht。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "De deur is dicht. = 门关着。"
     },
     {
      "label": "易混提醒",
@@ -23491,15 +22635,11 @@
   ],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Dat is eenvoudig. = 那个很简单。",
+   "explanation": "een（一）+ voud（层）+ -ig：只有一层，不复杂，就是简单。",
    "steps": [
     {
      "label": "记忆钩子",
      "text": "eenvoudig 是简单的；和 moeilijk 对比记。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Dat is eenvoudig. = 那个很简单。"
     },
     {
      "label": "结构提醒",
@@ -23543,15 +22683,11 @@
   ],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Het is hier rustig. = 这里很安静。",
+   "explanation": "rustig 来自 rust（安静）：荷兰人劝你别急常说 Rustig aan! = 慢慢来。",
    "steps": [
     {
      "label": "记忆钩子",
      "text": "rustig 是安静/不忙；也可请别人 rustig praten。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Het is hier rustig. = 这里很安静。"
     },
     {
      "label": "结构提醒",
@@ -23605,10 +22741,6 @@
     {
      "label": "判断方式",
      "text": "want 后面不用把动词推到句尾。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik blijf thuis, want ik ben ziek. = 我待在家，因为我生病了。"
     },
     {
      "label": "易混提醒",
@@ -23666,10 +22798,6 @@
     {
      "label": "判断方式",
      "text": "先看前一句原因，再看 daarom 后面的决定或结果。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik ben ziek. Daarom blijf ik thuis. = 我病了。因此我待在家里。"
     },
     {
      "label": "易混提醒",
@@ -23732,10 +22860,6 @@
      "text": "听到 ook，就找“谁也一样/什么也一样”。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik wil ook koffie. = 我也想要咖啡。"
-    },
-    {
      "label": "日常卡点",
      "text": "回应别人最常用：Ik ook! = 我也是！否定时说 Ik ook niet. = 我也不。",
      "added": true
@@ -23790,10 +22914,6 @@
      "text": "它常把时间感拉长：还在、还没、再来。"
     },
     {
-     "label": "能说的一句",
-     "text": "Kunt u dat nog een keer zeggen? = 您可以再说一遍吗？"
-    },
-    {
      "label": "日常卡点",
      "text": "店员常问 Verder nog iets? = 还要别的吗？回答 Nee, dank u.",
      "added": true
@@ -23842,10 +22962,6 @@
      "text": "al 和 nog 常成对：al = 已经，nog = 还。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik ben al thuis. = 我已经在家了。"
-    },
-    {
      "label": "易混提醒",
      "text": "al 和 nog 成对：Ben je al klaar? — Nee, nog niet. = 好了吗？还没。",
      "added": true
@@ -23885,16 +23001,8 @@
   ],
   "memoryPath": {
    "title": "词块联想",
-   "explanation": "Nederlandse les = 荷兰语课",
+   "explanation": "Nederlands 加个 -e 放到名词前：Nederlandse les = 荷兰语课。",
    "steps": [
-    {
-     "label": "短语用法",
-     "text": "Nederlandse les = 荷兰语课"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik heb Nederlandse les. = 我有荷兰语课。"
-    },
     {
      "label": "使用提醒",
      "text": "形容词加 -e：Nederlands → Nederlandse les；语言本身是 het Nederlands。",
@@ -23927,11 +23035,11 @@
   ],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Ik ben alleenstaand. = 我是单身。",
+   "explanation": "alleenstaand 在荷兰表格上很常见：补贴、房租补助常按你是不是 alleenstaand 来算。",
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "描述状态：Ik ben alleenstaand. = 我是单身。"
+     "text": "alleen（独自）+ staand（站着的）：一个人站着，就是单身。"
     },
     {
      "label": "结构提醒",
@@ -23976,11 +23084,11 @@
   ],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Ik ben getrouwd. = 我已婚。",
+   "explanation": "getrouwd 是 trouwen（结婚）的过去分词：已经结了婚，就是已婚。",
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "描述状态：Ik ben getrouwd. = 我已婚。"
+     "text": "getrouwd 来自 trouw（忠诚）：许下忠诚，就是结婚；婚礼叫 bruiloft。"
     },
     {
      "label": "结构提醒",
@@ -24043,7 +23151,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "在荷兰市政厅、医院办事先取号：屏幕叫到你的 nummer 就去窗口。",
    "steps": [
     {
      "label": "趣味联想",
@@ -24138,10 +23246,6 @@
      "text": "你家周围常走的街、邻居和小店构成的片区，就是 buurt。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik woon in deze buurt. = 我住在这个街区。"
-    },
-    {
      "label": "日常卡点",
      "text": "荷兰很多 buurt 有 buurthuis（社区中心），常有免费语言咖啡。",
      "added": true
@@ -24225,10 +23329,6 @@
      "text": "隔壁住着、偶尔借东西或在门口打招呼的人就是 buur。"
     },
     {
-     "label": "能说的一句",
-     "text": "Mijn buur groet mij. = 我的邻居向我打招呼。"
-    },
-    {
      "label": "使用提醒",
      "text": "日常更常说 buurman（男邻居）/ buurvrouw（女邻居），复数 buren。",
      "added": true
@@ -24285,10 +23385,6 @@
      "text": "正式礼貌地称呼一位成年女性时说 mevrouw。"
     },
     {
-     "label": "能说的一句",
-     "text": "De mevrouw wacht. = 那位女士在等。"
-    },
-    {
      "label": "使用提醒",
      "text": "缩写 mevr.；信件开头 Geachte mevrouw ... = 尊敬的…女士。",
      "added": true
@@ -24337,10 +23433,6 @@
     {
      "label": "第一画面",
      "text": "正式礼貌地称呼一位成年男性时说 meneer。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "De meneer wacht. = 那位先生在等。"
     },
     {
      "label": "使用提醒",
@@ -24906,10 +23998,6 @@
      "text": "语言能力、学习、翻译或沟通。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik spreek Duits. = 我说德语。"
-    },
-    {
      "label": "趣味记忆",
      "text": "Duits 和英文 Dutch 同一个来源，但 Duits 是德语！荷兰语是 Nederlands。",
      "added": true
@@ -24954,10 +24042,6 @@
     {
      "label": "用法规则",
      "text": "语言能力、学习、翻译或沟通。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik spreek Frans. = 我说法语。"
     },
     {
      "label": "使用提醒",
@@ -25008,10 +24092,6 @@
      "text": "语言能力、学习、翻译或沟通。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik spreek Spaans. = 我说西班牙语。"
-    },
-    {
      "label": "使用提醒",
      "text": "语言名首字母大写：Spaans，不像月份小写。",
      "added": true
@@ -25051,10 +24131,6 @@
     {
      "label": "用法规则",
      "text": "语言能力、学习、翻译或沟通。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik spreek Arabisch. = 我说阿拉伯语。"
     },
     {
      "label": "使用提醒",
@@ -25105,10 +24181,6 @@
      "text": "语言能力、学习、翻译或沟通。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik spreek Pools. = 我说波兰语。"
-    },
-    {
      "label": "使用提醒",
      "text": "国家 Polen → 语言 Pools；同样 Turkije → Turks。",
      "added": true
@@ -25148,10 +24220,6 @@
     {
      "label": "用法规则",
      "text": "语言能力、学习、翻译或沟通。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik spreek Turks. = 我说土耳其语。"
     },
     {
      "label": "日常卡点",
@@ -25200,10 +24268,6 @@
      "text": "盛着晚饭、用叉子吃东西时放在面前的盘子就是 bord。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik eet van het bord. = 我从盘子里吃。"
-    },
-    {
      "label": "易混提醒",
      "text": "bord 也是“牌子、黑板”：het verkeersbord = 交通牌。在餐桌上就是盘子。",
      "added": true
@@ -25242,10 +24306,6 @@
     {
      "label": "用法规则",
      "text": "餐具/厨房场景里说 de kom；动作句里才读作来。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik eet soep uit de kom. = 我从碗里喝汤。"
     },
     {
      "label": "使用提醒",
@@ -25299,11 +24359,11 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "glas 既是“玻璃”也是“玻璃杯”；街边的玻璃回收箱叫 glasbak。",
    "steps": [
     {
      "label": "趣味联想",
-     "text": "glass 里的硬 c 到荷兰语常写成 k：glass→glas。"
+     "text": "glass 去掉一个 s，荷兰语写 glas。"
     },
     {
      "label": "英文桥梁",
@@ -25384,10 +24444,6 @@
      "text": "没有把手、运动或刷牙时常用来喝水的杯子就是 beker。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik drink uit de beker. = 我用杯子喝。"
-    },
-    {
      "label": "易混提醒",
      "text": "beker 也是“奖杯”：de beker winnen = 赢得奖杯。",
      "added": true
@@ -25436,10 +24492,6 @@
     {
      "label": "第一画面",
      "text": "有把手、盛咖啡或茶的小杯子就是 kop。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik drink koffie uit de kop. = 我用杯子喝咖啡。"
     },
     {
      "label": "日常卡点",
@@ -25498,10 +24550,6 @@
      "text": "切面包、蔬菜或肉时握在手里的刀就是 mes。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik snijd met het mes. = 我用刀切。"
-    },
-    {
      "label": "使用提醒",
      "text": "复数是 messen（双写 s）。",
      "added": true
@@ -25546,7 +24594,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰餐桌规矩是左手 vork、右手 mes；叉子尖叫 tanden，就是“牙齿”。",
    "steps": [
     {
      "label": "趣味联想",
@@ -25605,10 +24653,6 @@
      "text": "喝汤、舀酸奶或搅咖啡时用的勺子就是 lepel。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik eet soep met de lepel. = 我用勺子喝汤。"
-    },
-    {
      "label": "使用提醒",
      "text": "小勺叫 theelepel（茶匙），食谱里写 tl.；大勺 eetlepel，写 el.。",
      "added": true
@@ -25660,11 +24704,11 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰煎饼 pannenkoek 就是 pan + koek：在锅里煎出来的饼。",
    "steps": [
     {
      "label": "趣味联想",
-     "text": "pan 和英文 pan 同拼写；别按英文意思/发音死记，在荷兰语里连冠词一起记 de pan，复数 pannen。"
+     "text": "拼法和英文一样；复数写 pannen：短元音后面加词尾，辅音要写两遍。"
     },
     {
      "label": "英文桥梁",
@@ -25726,11 +24770,11 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "pot 是罐子也是锅：een pot jam 是一罐果酱，een pot thee 是一壶茶。",
    "steps": [
     {
      "label": "趣味联想",
-     "text": "pot 和英文 pot 同拼写；别按英文意思/发音死记，在荷兰语里连冠词一起记 de pot，复数 potten。"
+     "text": "拼法和英文一样；小称 potje 在口语里还能指“一局”：een potje schaken = 下一盘棋。"
     },
     {
      "label": "英文桥梁",
@@ -25793,10 +24837,6 @@
      "text": "把食物、玩具或杂物装进去的盒、盆或容器就是 bak。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik doe het in de bak. = 我把它放进盒/桶里。"
-    },
-    {
      "label": "日常卡点",
      "text": "垃圾分类箱都叫 bak：glasbak（玻璃）、papierbak（纸）、groene bak（厨余）。",
      "added": true
@@ -25842,7 +24882,7 @@
   ],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "bord（盘子、牌子）+ -je（小）：小盘子，更常指小牌子，比如禁烟的 bordje。",
    "steps": [
     {
      "label": "记忆钩子",
@@ -25851,10 +24891,6 @@
     {
      "label": "拆开看",
      "text": "bord = 盘子/牌子 + -je = 小称后缀，通常配 het"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik eet van het bordje. = 我从小盘子里吃。"
     },
     {
      "label": "易混提醒",
@@ -25913,10 +24949,6 @@
      "text": "吃饭时擦嘴、放在盘子旁边的纸巾或布巾就是 servet。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik leg het servet op tafel. = 我把餐巾放在桌上。"
-    },
-    {
      "label": "使用提醒",
      "text": "纸巾/餐巾也叫 servetje；擦鼻涕的纸巾是 zakdoekje。",
      "added": true
@@ -25955,7 +24987,7 @@
   ],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "tafel（桌子）+ kleed（布）：铺在桌上的布；kleed 单独用还可以是地毯。",
    "steps": [
     {
      "label": "记忆钩子",
@@ -25964,10 +24996,6 @@
     {
      "label": "拆开看",
      "text": "tafel = 桌子 + kleed = 布/毯"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Het tafelkleed ligt op tafel. = 桌布在桌上。"
     },
     {
      "label": "使用提醒",
@@ -26018,10 +25046,6 @@
      "text": "吃完饭后水槽里等着洗的盘子、杯子和餐具，这一堆就是 afwas。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik doe de afwas. = 我洗碗。"
-    },
-    {
      "label": "日常卡点",
      "text": "洗碗机是 de vaatwasser；“谁洗碗”常问 Wie doet de afwas?",
      "added": true
@@ -26066,10 +25090,6 @@
     {
      "label": "第一画面",
      "text": "洗手或洗东西时挤出泡沫、把污渍洗掉的就是 zeep。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik was mijn handen met zeep. = 我用肥皂洗手。"
     },
     {
      "label": "使用提醒",
@@ -26123,15 +25143,11 @@
   ],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "hand（手）+ doek（布）：擦手的布；擦碗布叫 theedoek（“茶布”）。",
    "steps": [
     {
      "label": "记忆钩子",
      "text": "hand=手 + doek=布 / 巾，合起来就是「毛巾」。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik droog mijn handen met de handdoek. = 我用毛巾擦干手。"
     },
     {
      "label": "趣味记忆",
@@ -26183,15 +25199,11 @@
   ],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "vuilnis（垃圾）+ zak（袋）：装垃圾的袋；很多荷兰城市要把它扔进地下 container。",
    "steps": [
     {
      "label": "记忆钩子",
      "text": "vuilnis=垃圾 + zak=袋子，合起来就是「垃圾袋」。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik doe afval in de vuilniszak. = 我把垃圾放进垃圾袋。"
     },
     {
      "label": "日常卡点",
@@ -26231,7 +25243,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "peer 是梨；荷兰冬天有道甜点叫 stoofpeertjes，用红酒炖的小梨。",
    "steps": [
     {
      "label": "趣味联想",
@@ -26291,10 +25303,6 @@
      "text": "一串上长着很多颗、剥下来一颗颗吃的小水果就是 druif。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik eet druiven. = 我吃葡萄。"
-    },
-    {
      "label": "使用提醒",
      "text": "复数 druiven：f 变 v。",
      "added": true
@@ -26339,10 +25347,6 @@
      "text": "表面有小籽、红色带绿叶帽的甜水果就是 aardbei。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik eet aardbeien. = 我吃草莓。"
-    },
-    {
      "label": "趣味记忆",
      "text": "aard（土地）+ bei（浆果）：长在地上的浆果，就是草莓。",
      "added": true
@@ -26380,10 +25384,6 @@
     {
      "label": "第一画面",
      "text": "切开酸得皱眉、常挤汁调味的黄色水果就是 citroen。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik snijd een citroen. = 我切一个柠檬。"
     },
     {
      "label": "使用提醒",
@@ -26431,7 +25431,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "meloen 前面加 water 就是西瓜：watermeloen，水多的瓜。",
    "steps": [
     {
      "label": "趣味联想",
@@ -26491,10 +25491,6 @@
      "text": "表皮有绒毛、果肉香甜的桃子就是 perzik。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik eet een perzik. = 我吃一个桃子。"
-    },
-    {
      "label": "使用提醒",
      "text": "复数 perziken；读 per-zik，重音在前。",
      "added": true
@@ -26524,11 +25520,11 @@
   "days": [],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "fruit 不可数：一个水果说 een stuk fruit（一块水果）。",
    "steps": [
     {
      "label": "趣味联想",
-     "text": "fruit 和英文 fruit 同拼写；别按英文意思/发音死记，在荷兰语里连冠词一起记 het fruit。"
+     "text": "拼法和英文一样，但荷兰人读成“弗瑞特”，ui 是荷兰语特有的音。"
     },
     {
      "label": "英文桥梁",
@@ -26602,7 +25598,7 @@
   ],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "aard（土）+ appel（苹果）：土里长的苹果，就是土豆；法语 pomme de terre 也是同一个想法。",
    "steps": [
     {
      "label": "记忆钩子",
@@ -26611,10 +25607,6 @@
     {
      "label": "拆开看",
      "text": "aard = 土地/地 + appel = 苹果"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik kook aardappels. = 我煮土豆。"
     },
     {
      "label": "日常卡点",
@@ -26672,7 +25664,7 @@
   ],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "sinaas 来自 China：从中国传来的苹果，就是橙子。",
    "steps": [
     {
      "label": "记忆钩子",
@@ -26681,10 +25673,6 @@
     {
      "label": "拆开看",
      "text": "sinaas = 橙/橘相关 + appel = 苹果/果子"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik eet een sinaasappel. = 我吃一个橙子。"
     },
     {
      "label": "趣味记忆",
@@ -26749,10 +25737,6 @@
      "text": "从水果里榨出或盒装倒出来喝的果汁就是 sap。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik drink sap. = 我喝果汁。"
-    },
-    {
      "label": "使用提醒",
      "text": "早餐常喝 jus d'orange（法语来的“橙汁”），和 sinaasappelsap 一样。",
      "added": true
@@ -26802,7 +25786,7 @@
   ],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "sinaasappel（橙子）+ sap（汁）：橙子的汁；超市写 versgeperst 就是鲜榨。",
    "steps": [
     {
      "label": "记忆钩子",
@@ -26811,10 +25795,6 @@
     {
      "label": "拆开看",
      "text": "sinaasappel = 橙子 + sap = 果汁/汁"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik drink sinaasappelsap. = 我喝橙汁。"
     },
     {
      "label": "日常卡点",
@@ -26872,7 +25852,7 @@
   ],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "fris（清爽）+ drank（饮料）：清爽的饮料，就是汽水；口语叫 een frisje。",
    "steps": [
     {
      "label": "记忆钩子",
@@ -26881,10 +25861,6 @@
     {
      "label": "拆开看",
      "text": "fris = 清爽/凉 + drank = 饮料"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik drink frisdrank. = 我喝软饮。"
     },
     {
      "label": "日常卡点",
@@ -26936,7 +25912,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰人点啤酒常说 een biertje 或 een pilsje，加 -je 显得随意。",
    "steps": [
     {
      "label": "趣味联想",
@@ -26996,7 +25972,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "wijn 前面加颜色：rode wijn（红酒）、witte wijn（白葡萄酒），颜色词要加 -e。",
    "steps": [
     {
      "label": "趣味联想",
@@ -27056,7 +26032,7 @@
   ],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "soja（大豆）+ melk（奶）：大豆做的奶；荷兰咖啡店常问你要 havermelk 还是 sojamelk。",
    "steps": [
     {
      "label": "记忆钩子",
@@ -27065,10 +26041,6 @@
     {
      "label": "拆开看",
      "text": "soja = 大豆/黄豆 + melk = 奶"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik drink sojamelk. = 我喝豆奶。"
     },
     {
      "label": "日常卡点",
@@ -27108,15 +26080,11 @@
   ],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "kraan（水龙头）+ water（水）：水龙头里的水；荷兰的自来水可以直接喝。",
    "steps": [
     {
      "label": "记忆钩子",
      "text": "kraan=水龙头 + water=水，合起来就是「自来水」。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik drink kraanwater. = 我喝自来水。"
     },
     {
      "label": "日常卡点",
@@ -27180,15 +26148,11 @@
   ],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "mineraal（矿物）+ water（水）：含矿物的水；荷兰餐厅常直接说牌子 Spa。",
    "steps": [
     {
      "label": "记忆钩子",
      "text": "mineraal=矿物 + water=水，合起来就是「矿泉水」。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik drink mineraalwater. = 我喝矿泉水。"
     },
     {
      "label": "使用提醒",
@@ -27244,16 +26208,8 @@
   "days": [],
   "memoryPath": {
    "title": "词块联想",
-   "explanation": "warm water = 热水",
+   "explanation": "warm（热）+ water（水）：荷兰水龙头红色那边是 warm，蓝色是 koud。",
    "steps": [
-    {
-     "label": "短语用法",
-     "text": "warm water = 热水"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik wil warm water. = 我想要热水。"
-    },
     {
      "label": "日常卡点",
      "text": "水龙头上红色是 warm，蓝色是 koud；有些老房子 warm water 要先放一会儿才热。",
@@ -27290,19 +26246,11 @@
   "days": [],
   "memoryPath": {
    "title": "词块联想",
-   "explanation": "koud water = 冷水",
+   "explanation": "koud（冷）+ water（水）：water 是 het 词，所以 koud 前面不用加 -e。",
    "steps": [
-    {
-     "label": "短语用法",
-     "text": "koud water = 冷水"
-    },
     {
      "label": "词块拆开看",
      "text": "拆开：koud = 冷的 + water = 水；合起来：冷水"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik wil koud water. = 我想要冷水。"
     },
     {
      "label": "使用提醒",
@@ -27340,16 +26288,8 @@
   "days": [],
   "memoryPath": {
    "title": "结构词块",
-   "explanation": "zonder suiker = 不加糖",
+   "explanation": "zonder（不带）+ suiker（糖）：点咖啡说 zonder suiker，要糖就把 zonder 换成 met。",
    "steps": [
-    {
-     "label": "短语用法",
-     "text": "zonder suiker = 不加糖"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik wil koffie zonder suiker. = 我想要不加糖的咖啡。"
-    },
     {
      "label": "使用提醒",
      "text": "反过来是 met suiker；点咖啡：Koffie met melk, zonder suiker.",
@@ -27389,10 +26329,6 @@
     {
      "label": "第一画面",
      "text": "买票、关灯、对着大银幕看电影的地方就是 bioscoop。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik ga naar de bioscoop. = 我去电影院。"
     },
     {
      "label": "趣味记忆",
@@ -27436,7 +26372,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "在荷兰办一张 Museumkaart（博物馆年卡），全国几百家博物馆随便进。",
    "steps": [
     {
      "label": "趣味联想",
@@ -27499,7 +26435,7 @@
   ],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "zwem（游泳）+ bad（浴池）：游泳的池子；荷兰孩子从小都要考 zwemdiploma。",
    "steps": [
     {
      "label": "记忆钩子",
@@ -27508,10 +26444,6 @@
     {
      "label": "拆开看",
      "text": "zwem = 游泳 + bad = 浴池/水池"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik ga naar het zwembad. = 我去游泳池。"
     },
     {
      "label": "日常卡点",
@@ -27553,15 +26485,11 @@
   ],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "sport（运动）+ school（学校）：听着像体校，其实就是健身房。",
    "steps": [
     {
      "label": "记忆钩子",
      "text": "sport=运动 + school=学校，合起来就是「健身房」。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik ga naar de sportschool. = 我去健身房。"
     },
     {
      "label": "易混提醒",
@@ -27610,10 +26538,6 @@
      "text": "有钟楼、长椅和礼拜活动的教堂就是 kerk。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik ga naar de kerk. = 我去教堂。"
-    },
-    {
      "label": "使用提醒",
      "text": "和英文 church 同源：ch 在荷兰语都变 k。很多老 kerk 现在改成书店或活动场地。",
      "added": true
@@ -27654,7 +26578,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "moskee 是清真寺；复数 moskeeën，两点提醒 ee 和 en 分开读。",
    "steps": [
     {
      "label": "趣味联想",
@@ -27702,11 +26626,11 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰车站、商场的 toilet 常要付几毛钱，门口能刷卡。",
    "steps": [
     {
      "label": "趣味联想",
-     "text": "toilet 和英文 toilet 同拼写；别按英文意思/发音死记，在荷兰语里连冠词一起记 het toilet，复数 toiletten。"
+     "text": "拼法和英文一样，但读法带点法语味：twa-let；口语更常说 de wc（wee-see）。"
     },
     {
      "label": "英文桥梁",
@@ -27763,10 +26687,6 @@
      "text": "有领子、纽扣、比 T 恤更正式的上衣就是 hemd。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik draag een hemd. = 我穿着一件衬衣。"
-    },
-    {
      "label": "易混提醒",
      "text": "hemd 偏指衬衣、背心；正式衬衫说 overhemd（over + hemd：穿在最外面）。",
      "added": true
@@ -27804,11 +26724,11 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "blouse 是从法语借来的，读起来像 bloe-se。",
    "steps": [
     {
      "label": "趣味联想",
-     "text": "blouse 和英文 blouse 同拼写；别按英文意思/发音死记，在荷兰语里连冠词一起记 de blouse，复数 blouses。"
+     "text": "拼法和英文一样；blouse 是带扣子的女式衬衫，男式衬衫叫 overhemd。"
     },
     {
      "label": "英文桥梁",
@@ -27855,15 +26775,11 @@
   "days": [],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "jas（外套）+ zak（袋）：外套上的口袋；裤兜就是 broekzak。",
    "steps": [
     {
      "label": "记忆钩子",
      "text": "jas=外套 + zak=袋子，合起来就是「外套口袋」。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Mijn sleutel zit in mijn jaszak. = 我的钥匙在外套口袋里。"
     },
     {
      "label": "使用提醒",
@@ -27910,10 +26826,6 @@
      "text": "穿裤子时穿过腰间扣住的皮带就是 riem。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik doe mijn riem om. = 我系上腰带。"
-    },
-    {
      "label": "易混提醒",
      "text": "riem 也是狗绳：de hond aan de riem = 牵着狗。",
      "added": true
@@ -27958,10 +26870,6 @@
     {
      "label": "第一画面",
      "text": "前面有帽檐、遮太阳的鸭舌帽就是 pet。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik zet mijn pet op. = 我戴上鸭舌帽。"
     },
     {
      "label": "易混提醒",
@@ -28015,10 +26923,6 @@
      "text": "天冷时绕在脖子上保暖的长条布就是 sjaal。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik doe een sjaal om. = 我围上围巾。"
-    },
-    {
      "label": "使用提醒",
      "text": "sj 读 sh：sjaal 读 shaal。",
      "added": true
@@ -28069,15 +26973,11 @@
   ],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "hand（手）+ schoen（鞋）：给手穿的鞋，就是手套，荷兰人的想象很直接。",
    "steps": [
     {
      "label": "记忆钩子",
      "text": "hand=手 + schoen=鞋，合起来就是「手套」。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik draag handschoenen. = 我戴着手套。"
     },
     {
      "label": "趣味记忆",
@@ -28142,10 +27042,6 @@
      "text": "鞋筒包到脚踝甚至小腿、下雨天常穿的靴子就是 laars。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik draag laarzen in de regen. = 下雨天我穿靴子。"
-    },
-    {
      "label": "日常卡点",
      "text": "雨靴叫 regenlaars；复数 laarzen（s 变 z）。",
      "added": true
@@ -28203,10 +27099,6 @@
      "text": "在家里穿、软软的室内拖鞋就是 pantoffel。"
     },
     {
-     "label": "能说的一句",
-     "text": "Thuis draag ik pantoffels. = 在家我穿拖鞋。"
-    },
-    {
      "label": "易混提醒",
      "text": "pantoffel 是室内拖鞋；夏天穿的夹脚拖叫 slipper。",
      "added": true
@@ -28257,15 +27149,11 @@
   ],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "onder（下面）+ goed（衣物）：穿在最里面的衣物；goed 在这里是“东西”的老意思。",
    "steps": [
     {
      "label": "记忆钩子",
      "text": "onder=下面 / 内层 + goed=好，合起来就是「内衣」。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik koop nieuw ondergoed. = 我买新内衣。"
     },
     {
      "label": "趣味记忆",
@@ -28311,7 +27199,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "一套睡衣荷兰语是单数 een pyjama，不像英文 pyjamas 要用复数。",
    "steps": [
     {
      "label": "趣味联想",
@@ -28373,10 +27261,6 @@
     {
      "label": "第一画面",
      "text": "试衣服、鞋子或量尺寸时要确认的号码就是 maat。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Welke maat heeft u? = 您穿几号？"
     },
     {
      "label": "日常卡点",
@@ -28714,11 +27598,11 @@
   ],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Het is droog. = 天气是干的/没下雨。",
+   "explanation": "droog 还能形容幽默：droge humor 就是冷幽默，荷兰人很擅长。",
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "描述状态：Het is droog. = 天气是干的/没下雨。"
+     "text": "droog 和英文 dry 同源；烘干机叫 droger，干衣服说 drogen。"
     },
     {
      "label": "结构提醒",
@@ -28783,7 +27667,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "brengen 是把东西带过去，halen 是去拿回来，方向正好相反。",
    "steps": [
     {
      "label": "趣味联想",
@@ -28852,10 +27736,6 @@
     {
      "label": "记忆钩子",
      "text": "跑去柜台把它拿回"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik haal brood. = 我去拿/买面包。"
     },
     {
      "label": "使用提醒",
@@ -28963,7 +27843,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "leggen 是平着放，zetten 是立着放：书 leggen，杯子 zetten。",
    "steps": [
     {
      "label": "趣味联想",
@@ -29128,10 +28008,6 @@
     {
      "label": "动作钩子",
      "text": "spelen 是孩子/人在玩这个动作；后面也能接游戏、球类或乐器。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Het kind speelt. = 孩子在玩。"
     },
     {
      "label": "使用提醒",
@@ -29304,10 +28180,6 @@
      "text": "helpen 是动词“帮助”，hulp 是名词“帮助”。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik heb hulp nodig. = 我需要帮助。"
-    },
-    {
      "label": "日常卡点",
      "text": "紧急电话 112；不紧急的问题可以问 Kunt u mij helpen?",
      "added": true
@@ -29369,11 +28241,11 @@
   ],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Het gebouw is hoog. = 这栋楼很高。",
+   "explanation": "荷兰最高点只有 322 米，所以在荷兰说 hoog 的多半是楼、桥和价格。",
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "描述状态：Het gebouw is hoog. = 这栋楼很高。"
+     "text": "hoog 和英文 high 同源；hoog 和 laag 成对：高 ↔ 低。"
     },
     {
      "label": "结构提醒",
@@ -29418,11 +28290,11 @@
   ],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "De tafel is laag. = 这张桌子很低。",
+   "explanation": "laag ↔ hoog 成对；荷兰大约四分之一的国土在海平面以下，是真正的“低地”。",
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "描述状态：De tafel is laag. = 这张桌子很低。"
+     "text": "laag 和英文 low 同源；荷兰 Nederland 本身就是“低的地方”（neder = 低）。"
     },
     {
      "label": "结构提醒",
@@ -29467,7 +28339,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "说人个子高荷兰语用 lang，不用 hoog：Hij is heel lang。",
    "steps": [
     {
      "label": "趣味联想",
@@ -29513,7 +28385,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "kort 放名词前变 korte：een korte vraag；“简单地说”是 kort gezegd。",
    "steps": [
     {
      "label": "趣味联想",
@@ -29571,11 +28443,11 @@
   "days": [],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Hij is nog jong. = 他还很年轻。",
+   "explanation": "jong 的比较级是 jonger：mijn jongere broer = 我弟弟。",
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "描述状态：Hij is nog jong. = 他还很年轻。"
+     "text": "jong 和英文 young 同源；het jong 还能指动物幼崽。"
     },
     {
      "label": "使用提醒",
@@ -29609,7 +28481,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "licht 一身两用：形容词“轻的、亮的”，名词“灯光”（het licht aandoen = 开灯）。",
    "steps": [
     {
      "label": "趣味联想",
@@ -29655,11 +28527,11 @@
   ],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "De tas is zwaar. = 这个包很重。",
+   "explanation": "zwaar 不只是分量重：工作累、考试难，荷兰语都能说 zwaar。",
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "描述状态：De tas is zwaar. = 这个包很重。"
+     "text": "zwaar ↔ licht 成对；zwaar weer 不是“重天气”，是暴风雨天。"
     },
     {
      "label": "结构提醒",
@@ -29697,7 +28569,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "vol 是满；荷兰人吃饱了说 Ik zit vol，字面是“我坐满了”。",
    "steps": [
     {
      "label": "趣味联想",
@@ -29743,11 +28615,11 @@
   ],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "De fles is leeg. = 瓶子空了。",
+   "explanation": "空瓶子 lege flessen 可以拿回超市退押金（statiegeld）。",
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "描述状态：De fles is leeg. = 瓶子空了。"
+     "text": "leeg ↔ vol 成对；清空是 leegmaken：垃圾桶满了就要 leegmaken。"
     },
     {
      "label": "结构提醒",
@@ -29785,11 +28657,11 @@
   ],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "De kamer is schoon. = 房间很干净。",
+   "explanation": "荷兰人爱干净，春天的大扫除叫 de grote schoonmaak。",
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "描述状态：De kamer is schoon. = 房间很干净。"
+     "text": "schoon 和 vies 成对：干净 ↔ 脏；打扫卫生叫 schoonmaken（弄干净）。"
     },
     {
      "label": "结构提醒",
@@ -29859,11 +28731,11 @@
   ],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "De vloer is vies. = 地板很脏。",
+   "explanation": "vies 一词两用：东西脏是 vies，东西难吃也是 vies。",
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "描述状态：De vloer is vies. = 地板很脏。"
+     "text": "vies ↔ schoon 成对；小孩吃到不喜欢的东西会喊 Vies!"
     },
     {
      "label": "结构提醒",
@@ -29901,11 +28773,11 @@
   ],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Dat is gevaarlijk. = 那很危险。",
+   "explanation": "gevaar（危险）+ -lijk：带着危险的；警示牌上常只写一个词 Gevaar!",
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "描述状态：Dat is gevaarlijk. = 那很危险。"
+     "text": "gevaarlijk 的反义词是 veilig（安全的），成对记。"
     },
     {
      "label": "结构提醒",
@@ -29948,11 +28820,7 @@
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "结构作用：Waarheen gaat u? = 您要去哪里？ waarheen 在这里负责“去哪里”。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Waarheen gaat u? = 您要去哪里？"
+     "text": "waar（哪里）+ heen（去）；heen 就是“往那边去”，往返票叫 heen en terug。"
     },
     {
      "label": "结构提醒",
@@ -30013,11 +28881,7 @@
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "结构作用：Waarvandaan komt u? = 您从哪里来？ waarvandaan 在这里负责“从哪里来”。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Waarvandaan komt u? = 您从哪里来？"
+     "text": "waar（哪里）+ vandaan（从……来）；vandaan 和 heen 方向正好相反。"
     },
     {
      "label": "结构提醒",
@@ -30078,12 +28942,8 @@
   "days": [],
   "memoryPath": {
    "title": "疑问词块",
-   "explanation": "hoe laat = 几点",
+   "explanation": "hoe（怎样）+ laat（晚）：问“多晚了”，就是问几点。",
    "steps": [
-    {
-     "label": "记忆钩子",
-     "text": "hoe laat = 几点"
-    },
     {
      "label": "易混提醒",
      "text": "Hoe laat is het? = 几点了？这里 laat 不是“晚”。",
@@ -30150,12 +29010,8 @@
   "days": [],
   "memoryPath": {
    "title": "疑问词块",
-   "explanation": "hoe vaak = 多频繁",
+   "explanation": "hoe（多）+ vaak（经常）：问多经常；回答常用 … keer per week。",
    "steps": [
-    {
-     "label": "记忆钩子",
-     "text": "hoe vaak = 多频繁"
-    },
     {
      "label": "使用提醒",
      "text": "回答常用 ... keer per week：twee keer per week = 一周两次。",
@@ -30242,10 +29098,6 @@
      "text": "看后面名词：het-词常用 welk。"
     },
     {
-     "label": "能说的一句",
-     "text": "Welk nummer heeft u? = 您是几号？"
-    },
-    {
      "label": "使用提醒",
      "text": "welk 配 het 词：welk huis、welk nummer；de 词要用 welke。",
      "added": true
@@ -30312,10 +29164,6 @@
     {
      "label": "判断方式",
      "text": "de-词和复数名词前，welke 很常见。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Welke dag past het best? = 哪一天最合适？"
     },
     {
      "label": "使用提醒",
@@ -30385,10 +29233,6 @@
      "text": "en 只负责并列，不负责转折或原因。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik drink koffie en thee. = 我喝咖啡和茶。"
-    },
-    {
      "label": "趣味记忆",
      "text": "最短最常用的词之一：和英文 and 一个意思，少了 d。",
      "added": true
@@ -30431,11 +29275,7 @@
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "结构作用：Dat weet ik zeker. = 我确定知道。 zeker 在这里负责“当然”。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Dat weet ik zeker. = 我确定知道。"
+     "text": "zeker 和英文 secure 同源；保险叫 verzekering，就是“让你有把握”的东西。"
     },
     {
      "label": "结构提醒",
@@ -30491,11 +29331,7 @@
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "结构作用：Het kost ongeveer tien euro. = 大约十欧。 ongeveer 在这里负责“大约”。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Het kost ongeveer tien euro. = 大约十欧。"
+     "text": "书面上常写 ca.（circa），意思和 ongeveer 一样。"
     },
     {
      "label": "结构提醒",
@@ -30545,15 +29381,11 @@
   "days": [],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "boek（书）+ tas（包）：装书的包；中间的 en 是复数连接，这个词比利时人更常用。",
    "steps": [
     {
      "label": "记忆钩子",
      "text": "boek=书 + tas=包，合起来就是「书包」。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Mijn boeken zitten in mijn boekentas. = 我的书在书包里。"
     },
     {
      "label": "使用提醒",
@@ -30604,10 +29436,6 @@
      "text": "铅笔写错后用来擦掉字迹的小橡皮就是 gum。"
     },
     {
-     "label": "能说的一句",
-     "text": "Mag ik je gum lenen? = 我能借你的橡皮吗？"
-    },
-    {
      "label": "易混提醒",
      "text": "gum 是橡皮；口香糖是 kauwgom（kauwen = 嚼）。",
      "added": true
@@ -30651,10 +29479,6 @@
      "text": "画直线、量厘米时靠着纸边的尺子就是 liniaal。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik trek een lijn met de liniaal. = 我用尺子画一条线。"
-    },
-    {
      "label": "使用提醒",
      "text": "读 li-ni-aal，四个音节。",
      "added": true
@@ -30694,10 +29518,6 @@
     {
      "label": "第一画面",
      "text": "教室里规定时间完成、老师用来评分的测验就是 toets。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik maak een toets. = 我参加测验。"
     },
     {
      "label": "易混提醒",
@@ -30773,7 +29593,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "考过荷兰语说 slagen（Ik ben geslaagd!），没过叫 zakken。",
    "steps": [
     {
      "label": "趣味联想",
@@ -30834,15 +29654,11 @@
   ],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "huis（家）+ werk（工作）：带回家做的工作，就是作业；“做作业”用 maken。",
    "steps": [
     {
      "label": "记忆钩子",
      "text": "huis=房子 / 家 + werk=工作，合起来就是「作业」。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik maak mijn huiswerk. = 我做作业。"
     },
     {
      "label": "使用提醒",
@@ -30909,10 +29725,6 @@
     {
      "label": "第一画面",
      "text": "课堂、工作或表格里出现一项要完成并交出去的事，这一项就是 opdracht。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik lever de opdracht morgen in. = 我明天提交这项任务/作业。"
     },
     {
      "label": "使用提醒",
@@ -30991,7 +29803,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰小学年级就叫 groep：groep 1 是四岁入学那年，groep 8 毕业。",
    "steps": [
     {
      "label": "趣味联想",
@@ -31073,10 +29885,6 @@
      "text": "课表上标注的、学生坐进去上课的教室就是 lokaal。"
     },
     {
-     "label": "能说的一句",
-     "text": "De les is in lokaal twee. = 课在二号教室。"
-    },
-    {
      "label": "易混提醒",
      "text": "lokaal 也是形容词“本地的”：lokaal nieuws = 本地新闻。",
      "added": true
@@ -31139,10 +29947,6 @@
      "text": "电脑、工位和同事都在的办公地点就是 kantoor。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik werk op kantoor. = 我在办公室工作。"
-    },
-    {
      "label": "使用提醒",
      "text": "“在办公室”说 op kantoor，不加 het。",
      "added": true
@@ -31185,10 +29989,6 @@
     {
      "label": "第一画面",
      "text": "办公室里负责带团队、作决定的管理层，就是 leiding。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Wie heeft hier de leiding? = 这里谁负责？"
     },
     {
      "label": "易混提醒",
@@ -31275,10 +30075,6 @@
     {
      "label": "第一画面",
      "text": "工作时分配任务、检查进度的主管，就是 chef。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik bespreek het met mijn chef. = 我和我的主管讨论这件事。"
     },
     {
      "label": "易混提醒",
@@ -31380,7 +30176,7 @@
   "days": [],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "voet（脚）+ bal（球）：用脚踢的球；荷兰国家队穿橙色，叫 Oranje。",
    "steps": [
     {
      "label": "记忆钩子",
@@ -31389,10 +30185,6 @@
     {
      "label": "拆开看",
      "text": "voet = 脚 + bal = 球"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik speel voetbal. = 我踢足球。"
     },
     {
      "label": "日常卡点",
@@ -31436,11 +30228,11 @@
   "days": [],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "tennis 不可数；网球场叫 tennisbaan，baan 是“场地、跑道”。",
    "steps": [
     {
      "label": "趣味联想",
-     "text": "tennis 和英文 tennis 同拼写；别按英文意思/发音死记，在荷兰语里连冠词一起记 het tennis，tennis 不可数，没有复数。"
+     "text": "拼法和英文一样；打网球是 tennissen，荷兰语能把球类直接变成动词。"
     },
     {
      "label": "英文桥梁",
@@ -31549,10 +30341,6 @@
      "text": "rennen 是具体的奔跑动作，比 lopen 更快；和 hardlopen 相比，它不一定是在做跑步运动。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik ren naar de bus. = 我跑向公交车。"
-    },
-    {
      "label": "易混提醒",
      "text": "rennen 是赶着跑；当运动来跑步说 hardlopen。",
      "added": true
@@ -31602,7 +30390,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "dansen 前面加 gaan 就是“去跳舞”：Zullen we gaan dansen?",
    "steps": [
     {
      "label": "趣味联想",
@@ -31662,7 +30450,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "zingen 过去式不规则：ik zong，ik heb gezongen；生日时大家一起 zingen。",
    "steps": [
     {
      "label": "趣味联想",
@@ -31768,11 +30556,11 @@
   "days": [],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰街上看到 Cameratoezicht 牌子，就是“此处有监控”。",
    "steps": [
     {
      "label": "趣味联想",
-     "text": "camera 和英文 camera 同拼写；别按英文意思/发音死记，在荷兰语里连冠词一起记 de camera，复数 camera's。"
+     "text": "拼法和英文一样，但读成“卡-么-拉”；拉丁语 camera 原意是“房间”。"
     },
     {
      "label": "英文桥梁",
@@ -31819,7 +30607,7 @@
   "days": [],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "tele（远）+ visie（看见）：看到远处的东西，就是电视；口语简称 tv。",
    "steps": [
     {
      "label": "趣味联想",
@@ -31883,7 +30671,7 @@
   "days": [],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "programma 既是电视节目，也是“日程安排”：Wat is het programma vandaag?",
    "steps": [
     {
      "label": "趣味联想",
@@ -31934,19 +30722,11 @@
   "days": [],
   "memoryPath": {
    "title": "动作词块",
-   "explanation": "boek lezen = 读书",
+   "explanation": "boek（书）+ lezen（读）：读书；平时说 een boek lezen，要带 een。",
    "steps": [
-    {
-     "label": "短语用法",
-     "text": "boek lezen = 读书"
-    },
     {
      "label": "词块拆开看",
      "text": "拆开：boek = 书 + lezen = 读；合起来：读书"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik wil een boek lezen. = 我想读一本书。"
     },
     {
      "label": "使用提醒",
@@ -32003,10 +30783,6 @@
      "text": "uitgaan 在日常里常指晚上出去社交或娱乐：vanavond uitgaan = 今晚出去玩；删掉这半句。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik ga vanavond uit. = 我今晚出去玩。"
-    },
-    {
      "label": "易混提醒",
      "text": "uitgaan 也是“熄灭”：Het licht gaat uit. = 灯灭了。",
      "added": true
@@ -32047,10 +30823,6 @@
     {
      "label": "第一画面",
      "text": "音乐、蛋糕、朋友和庆祝活动聚在一起，就是 feest。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik ga naar het feest. = 我去聚会。"
     },
     {
      "label": "使用提醒",
@@ -32107,10 +30879,6 @@
     {
      "label": "第一画面",
      "text": "不用上班或上课、可以旅行休息的一段假期就是 vakantie。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik heb vakantie. = 我放假。"
     },
     {
      "label": "使用提醒",
@@ -32185,10 +30953,6 @@
      "text": "门上Duw：手往前怼"
     },
     {
-     "label": "能说的一句",
-     "text": "Duw tegen de deur. = 推门。"
-    },
-    {
      "label": "日常卡点",
      "text": "商店门上贴着 Duwen / Trekken，就是“推 / 拉”。",
      "added": true
@@ -32225,10 +30989,6 @@
     {
      "label": "记忆钩子",
      "text": "Trek门把往自己拽"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Trek aan de deur. = 拉门。"
     },
     {
      "label": "易混提醒",
@@ -32281,11 +31041,11 @@
   "days": [],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "De volgende afspraak is morgen. = 下一个预约是明天。",
+   "explanation": "volgende week = 下周，de volgende keer = 下次：说将来最常用的一个词。",
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "描述状态：De volgende afspraak is morgen. = 下一个预约是明天。"
+     "text": "volgende 来自 volgen（跟随）：跟在后面的那个，就是下一个。"
     },
     {
      "label": "日常卡点",
@@ -32317,11 +31077,11 @@
   "days": [],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "De vorige afspraak was gisteren. = 上一个预约是昨天。",
+   "explanation": "vorige week = 上周，de vorige keer = 上次：和 volgende 正好对着用。",
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "描述状态：De vorige afspraak was gisteren. = 上一个预约是昨天。"
+     "text": "vorige ↔ volgende 成对：上一个 ↔ 下一个。"
     },
     {
      "label": "使用提醒",
@@ -32993,15 +31753,11 @@
   ],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "in（进去）+ pakken（拿）：把东西放进去包好；买礼物时店员会问 Zal ik het inpakken?",
    "steps": [
     {
      "label": "记忆钩子",
      "text": "in=在……里 / 到……里 + pakken=拿 / 抓，合起来就是「打包」。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik pak mijn tas in. = 我收拾好包。"
     },
     {
      "label": "日常卡点",
@@ -33053,15 +31809,11 @@
   ],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "uit（出来）+ pakken（拿）：把东西拿出来，就是拆包；和 inpakken 正好相反。",
    "steps": [
     {
      "label": "记忆钩子",
      "text": "uit=从……出 / 关着 + pakken=拿 / 抓，合起来就是「拆包」。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik pak de doos uit. = 我拆开箱子。"
     },
     {
      "label": "使用提醒",
@@ -33279,11 +32031,11 @@
   ],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Ik ben verdrietig. = 我很难过。",
+   "explanation": "verdrietig 是心里难过；安慰难过的人可以说 Wat erg voor je。",
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "描述状态：Ik ben verdrietig. = 我很难过。"
+     "text": "verdrietig ↔ blij：难过 ↔ 高兴，成对记。"
     },
     {
      "label": "结构提醒",
@@ -33328,11 +32080,11 @@
   ],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Ik ben boos. = 我生气了。",
+   "explanation": "boos 是生气；生谁的气加 op：Ik ben boos op hem。",
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "描述状态：Ik ben boos. = 我生气了。"
+     "text": "boos 还有“坏、恶”的老意思：童话里的坏巫婆叫 de boze heks。"
     },
     {
      "label": "结构提醒",
@@ -33384,11 +32136,11 @@
   ],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Ik ben bang. = 我害怕。",
+   "explanation": "bang 和中文的“怕”一样短；怕什么用 voor：bang voor honden。",
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "描述状态：Ik ben bang. = 我害怕。"
+     "text": "bang 像一声巨响“砰”：被吓了一跳，就害怕了。"
     },
     {
      "label": "使用提醒",
@@ -33436,7 +32188,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "nerveus 是从法语来的；荷兰人更常说 zenuwachtig，意思一样。",
    "steps": [
     {
      "label": "趣味联想",
@@ -33494,7 +32246,7 @@
   "days": [],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰人说饿是“有饿”：Ik heb honger，不说 Ik ben honger。",
    "steps": [
     {
      "label": "趣味联想",
@@ -33557,10 +32309,6 @@
      "text": "运动后口干，第一反应是找水喝；这种“渴”的感觉就是 dorst。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik heb dorst. = 我渴。"
-    },
-    {
      "label": "使用提醒",
      "text": "和 honger 一样用 hebben：Ik heb dorst. = 我渴了。",
      "added": true
@@ -33598,11 +32346,11 @@
   ],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Ik ben wakker. = 我醒着。",
+   "explanation": "wakker 是醒着；醒来说 wakker worden，叫醒别人是 wakker maken。",
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "描述状态：Ik ben wakker. = 我醒着。"
+     "text": "wakker 和英文 wake、awake 同源：醒着的。"
     },
     {
      "label": "使用提醒",
@@ -33656,11 +32404,11 @@
   ],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Ik ben slaperig. = 我困了。",
+   "explanation": "下午犯困也说 Ik ben slaperig；它比 moe（累）更偏“想睡觉”。",
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "描述状态：Ik ben slaperig. = 我困了。"
+     "text": "slaap（睡）+ -erig（有点……）：有点想睡；同样的尾巴还有 koud → kouderig（有点冷）。"
     },
     {
      "label": "结构提醒",
@@ -33705,11 +32453,11 @@
   ],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Ik ben vrijdag vrij. = 我周五有空/休息。",
+   "explanation": "vrij 一词三用：有空、自由、免费；座位空着也是 vrij。",
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "描述状态：Ik ben vrijdag vrij. = 我周五有空/休息。"
+     "text": "vrij 和英文 free 同源：有空、自由、免费；周五 vrijdag 却和它无关，来自女神 Frigg。"
     },
     {
      "label": "结构提醒",
@@ -33747,11 +32495,11 @@
   ],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Ik ben tevreden. = 我很满意。",
+   "explanation": "tevreden 是“心满意足”；对什么满意用 over：tevreden over de cursus。",
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "描述状态：Ik ben tevreden. = 我很满意。"
+     "text": "te + vrede（和平）：心里很平和，就是满意。"
     },
     {
      "label": "结构提醒",
@@ -33802,11 +32550,11 @@
   ],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Ik ben verrast. = 我很惊讶。",
+   "explanation": "verrast 是被惊到了；给人惊喜时大喊 Verrassing!",
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "描述状态：Ik ben verrast. = 我很惊讶。"
+     "text": "verrast 是 verrassen 的过去分词：被惊喜“击中”之后的状态。"
     },
     {
      "label": "结构提醒",
@@ -33845,11 +32593,11 @@
   ],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Ik ben verlegen. = 我很害羞。",
+   "explanation": "verlegen 是害羞，小孩躲在妈妈身后那种；尴尬要说 gênant。",
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "描述状态：Ik ben verlegen. = 我很害羞。"
+     "text": "verlegen ↔ brutaal（大胆、没礼貌）：一个太害羞，一个太敢说。"
     },
     {
      "label": "结构提醒",
@@ -33894,11 +32642,11 @@
   ],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Ik ben trots. = 我很骄傲。",
+   "explanation": "trots 是骄傲；为谁骄傲用 op：Ik ben trots op jou。",
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "描述状态：Ik ben trots. = 我很骄傲。"
+     "text": "荷兰语有句 zo trots als een pauw = 像孔雀一样骄傲。"
     },
     {
      "label": "结构提醒",
@@ -33948,10 +32696,6 @@
      "text": "路边那棵高高的 boom，等人时就站在树下。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik sta onder de boom. = 我站在树下。"
-    },
-    {
      "label": "易混提醒",
      "text": "boom 读 bohm，是树；不是英文 boom（爆炸声）。复数 bomen。",
      "added": true
@@ -33994,10 +32738,6 @@
     {
      "label": "第一画面",
      "text": "花瓶里插着、花瓣展开有香味的花就是 bloem。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "De bloem staat in de tuin. = 花在花园里。"
     },
     {
      "label": "日常卡点",
@@ -34043,11 +32783,11 @@
   "days": [],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰公园旧牌子写 Verboden het gras te betreden（禁止踩草），现在大多可以随便坐。",
    "steps": [
     {
      "label": "趣味联想",
-     "text": "grass 里的硬 c 到荷兰语常写成 k：grass→gras。"
+     "text": "grass 去掉一个 s，荷兰语写 gras。"
     },
     {
      "label": "英文桥梁",
@@ -34107,10 +32847,6 @@
      "text": "抬头看云、太阳、飞机所在的那片天空就是 lucht。"
     },
     {
-     "label": "能说的一句",
-     "text": "De lucht is blauw. = 天空是蓝的。"
-    },
-    {
      "label": "易混提醒",
      "text": "lucht 还是“空气”：frisse lucht = 新鲜空气；还有“气味”：Wat is dat voor lucht?",
      "added": true
@@ -34165,10 +32901,6 @@
     {
      "label": "第一画面",
      "text": "天空里一团团聚起来、会遮太阳或带来雨的云就是 wolken。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Er zijn wolken. = 有云。"
     },
     {
      "label": "使用提醒",
@@ -34226,7 +32958,7 @@
   "days": [],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "rivier 是天然的河；城里人工挖的河道叫 gracht。",
    "steps": [
     {
      "label": "趣味联想",
@@ -34290,10 +33022,6 @@
      "text": "站在海边看见没有尽头的咸水和浪，就是 zee。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik zwem in de zee. = 我在海里游泳。"
-    },
-    {
      "label": "使用提醒",
      "text": "“去海边”说 naar zee（不加 de）：We gaan naar zee!",
      "added": true
@@ -34343,10 +33071,6 @@
      "text": "海边踩到细沙、晒太阳或散步的地方就是 strand。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik loop op het strand. = 我走在海滩上。"
-    },
-    {
      "label": "日常卡点",
      "text": "夏天荷兰人说 Lekker naar het strand! 海边小餐馆叫 strandtent。",
      "added": true
@@ -34390,10 +33114,6 @@
      "text": "跨过河、运河或道路，让人和车从一边到另一边的桥就是 brug。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik loop over de brug. = 我走过桥。"
-    },
-    {
      "label": "日常卡点",
      "text": "运河上的吊桥会开：骑车遇到 De brug is open 要等船过去。",
      "added": true
@@ -34435,10 +33155,6 @@
     {
      "label": "第一画面",
      "text": "有墙、门、窗和楼层，能进去办公或居住的一栋建筑就是 gebouw。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Het gebouw is hoog. = 这栋楼很高。"
     },
     {
      "label": "趣味记忆",
@@ -34488,10 +33204,6 @@
     {
      "label": "第一画面",
      "text": "很多住户上下分层住在同一栋楼里的公寓楼就是 flat。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik woon in een flat. = 我住在公寓楼里。"
     },
     {
      "label": "易混提醒",
@@ -34544,10 +33256,6 @@
      "text": "坐进理发店，拿剪刀帮你剪头发的人就是 kapper。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik ga naar de kapper. = 我去理发店/找理发师。"
-    },
-    {
      "label": "使用提醒",
      "text": "“去剪头发”就说 naar de kapper gaan；剪发是 knippen。",
      "added": true
@@ -34585,7 +33293,7 @@
   "days": [],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "bakken（烤）+ er（人）：烤东西的人；荷兰很多职业都是这样 -er 结尾。",
    "steps": [
     {
      "label": "趣味联想",
@@ -34644,10 +33352,6 @@
      "text": "走进肉店，柜台后切肉、称重并卖给顾客的人就是 slager。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik koop vlees bij de slager. = 我在肉店买肉。"
-    },
-    {
      "label": "趣味记忆",
      "text": "slaan（打、砍）+ er：砍肉的人，就是屠夫/肉铺。",
      "added": true
@@ -34685,7 +33389,7 @@
   "days": [],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "scherm 是屏幕；“在屏幕上”用 op：op het scherm。",
    "steps": [
     {
      "label": "趣味联想",
@@ -34762,10 +33466,6 @@
      "text": "用手移动、点电脑屏幕上箭头的小设备就是 muis。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik klik met de muis. = 我用鼠标点击。"
-    },
-    {
      "label": "趣味记忆",
      "text": "muis 本来是“老鼠”，鼠标长得像，就借用了。复数 muizen。",
      "added": true
@@ -34832,10 +33532,6 @@
      "text": "opladen 是充电；用来做这个动作的东西是 oplader。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik sluit de oplader aan. = 我接上充电器。"
-    },
-    {
      "label": "趣味记忆",
      "text": "op（向上）+ laden（装）：把电往上装满，就是充电器。",
      "added": true
@@ -34884,7 +33580,7 @@
   "days": [],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰超市门口常有 batterijbak，旧电池扔那里回收。",
    "steps": [
     {
      "label": "趣味联想",
@@ -34949,10 +33645,6 @@
      "text": "把电器插进墙上插座、让它通电的插头就是 stekker。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik doe de stekker in het stopcontact. = 我把插头插进插座。"
-    },
-    {
      "label": "趣味记忆",
      "text": "steken 是“插、刺”：插进去的那个就是 stekker。",
      "added": true
@@ -34995,15 +33687,11 @@
   "days": [],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "stop（插进去）+ contact（接触）：把插头插进去接通电，就是插座。",
    "steps": [
     {
      "label": "记忆钩子",
      "text": "stop=停靠 / 站 + contact=联系 / 联系方式，合起来就是「插座」。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "De stekker zit in het stopcontact. = 插头在插座里。"
     },
     {
      "label": "使用提醒",
@@ -35066,10 +33754,6 @@
      "text": "手机上很短、以文字发出去的一条信息就是 sms。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik stuur een sms. = 我发一条短信。"
-    },
-    {
      "label": "使用提醒",
      "text": "读 es-em-es；现在大家多用 WhatsApp，动词 appen：Ik app je.",
      "added": true
@@ -35099,11 +33783,11 @@
   "days": [],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰语“在网站上”说 op de website，用 op 不用 in。",
    "steps": [
     {
      "label": "趣味联想",
-     "text": "website 和英文 website 同拼写；别按英文意思/发音死记，在荷兰语里连冠词一起记 de website，复数 websites。"
+     "text": "拼法和英文一样，但荷兰人读成“外伯赛特”；网址最后常见 .nl。"
     },
     {
      "label": "英文桥梁",
@@ -35176,10 +33860,6 @@
      "text": "书、表格或网站里翻过去的一整页就是 pagina。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik lees de pagina. = 我读这一页。"
-    },
-    {
      "label": "使用提醒",
      "text": "翻页提示：volgende pagina / vorige pagina；缩写 p. 或 blz.（bladzijde）。",
      "added": true
@@ -35241,10 +33921,6 @@
      "text": "按一下就开关、提交或进入下一步的小按钮就是 knop。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik druk op de knop. = 我按按钮。"
-    },
-    {
      "label": "趣味记忆",
      "text": "knoop 是纽扣，knop 是按钮：都是圆圆一个小点。",
      "added": true
@@ -35300,7 +33976,7 @@
   "days": [],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰餐厅里要菜单也常说 Mag ik de kaart?，kaart 和 menu 都行。",
    "steps": [
     {
      "label": "趣味联想",
@@ -35377,10 +34053,6 @@
      "text": "手机或电脑里调语言、声音、通知的选项页面就是 instelling。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik verander de instelling. = 我更改设置。"
-    },
-    {
      "label": "易混提醒",
      "text": "instelling 也是“机构”：een zorginstelling = 医疗机构。",
      "added": true
@@ -35435,10 +34107,6 @@
     {
      "label": "第一画面",
      "text": "门铃、音乐、说话或车经过时耳朵听到的声音就是 geluid。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik zet het geluid uit. = 我关掉声音。"
     },
     {
      "label": "使用提醒",
@@ -35498,10 +34166,6 @@
      "text": "屏幕、照片或镜头里出现的画面就是 beeld。"
     },
     {
-     "label": "能说的一句",
-     "text": "Het beeld is duidelijk. = 画面很清楚。"
-    },
-    {
      "label": "日常卡点",
      "text": "视频通话卡了说 Het beeld bevriest. = 画面卡住了。",
      "added": true
@@ -35550,10 +34214,6 @@
     {
      "label": "动作钩子",
      "text": "账号场景里 inloggen 是进入系统，uitloggen 是退出系统；这一组按进/出对照记。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik log uit. = 我退出登录。"
     },
     {
      "label": "使用提醒",
@@ -35616,11 +34276,11 @@
   "days": [],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰人量身高用 centimeter：Ik ben 165 centimeter。",
    "steps": [
     {
      "label": "趣味联想",
-     "text": "centimeter 和英文 centimeter 同拼写；别按英文意思/发音死记，在荷兰语里连冠词一起记 de centimeter，复数 centimeters。"
+     "text": "拼法和英文一样；centi 是“百分之一”，一厘米就是一米的百分之一。"
     },
     {
      "label": "英文桥梁",
@@ -35667,11 +34327,11 @@
   "days": [],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "meter 也是“表”：家里的 gasmeter 就是燃气表。",
    "steps": [
     {
      "label": "趣味联想",
-     "text": "meter 和英文 meter 同拼写；别按英文意思/发音死记，在荷兰语里连冠词一起记 de meter，复数 meters。"
+     "text": "拼法和英文一样；meter 也是“教母”，peter 是“教父”。"
     },
     {
      "label": "英文桥梁",
@@ -35732,11 +34392,11 @@
   "days": [],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "一升半荷兰语说 anderhalve liter，anderhalf 就是“一个半”。",
    "steps": [
     {
      "label": "趣味联想",
-     "text": "liter 和英文 liter 同拼写；别按英文意思/发音死记，在荷兰语里连冠词一起记 de liter，复数 liters。"
+     "text": "拼法和英文一样；超市里牛奶、果汁多是一 liter 一盒。"
     },
     {
      "label": "英文桥梁",
@@ -35783,7 +34443,7 @@
   "days": [],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "half 放 de 词前变 halve：een halve liter；放 het 词前不变：een half brood。",
    "steps": [
     {
      "label": "趣味联想",
@@ -35840,11 +34500,11 @@
   "days": [],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Ik wil een heel brood. = 我想要一整个面包。",
+   "explanation": "heel 有两张脸：een heel brood 是一整个面包，heel goed 是很好。",
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "描述状态：Ik wil een heel brood. = 我想要一整个面包。"
+     "text": "heel 和英文 whole 同源：整个的；heel Nederland = 全荷兰。"
     },
     {
      "label": "易混提醒",
@@ -35889,11 +34549,11 @@
   "days": [],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Ik betaal dubbel. = 我付双倍。",
+   "explanation": "dubbel 是双倍；停车多付了一次就是 dubbel betaald。",
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "描述状态：Ik betaal dubbel. = 我付双倍。"
+     "text": "dubbel 和英文 double 同源；双人床就叫 tweepersoonsbed，不叫 dubbel bed。"
     },
     {
      "label": "日常卡点",
@@ -35945,11 +34605,11 @@
   "days": [],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Ik ben eerste. = 我是第一名。",
+   "explanation": "eerste 是第一；荷兰日期也用它：de eerste mei = 5 月 1 日。",
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "描述状态：Ik ben eerste. = 我是第一名。"
+     "text": "急救在荷兰叫 EHBO：Eerste Hulp Bij Ongelukken，“事故时的第一帮助”。"
     },
     {
      "label": "使用提醒",
@@ -35993,11 +34653,11 @@
   "days": [],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Ik ben tweede. = 我是第二名。",
+   "explanation": "tweede 是第二；二手的东西叫 tweedehands，“第二只手”。",
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "描述状态：Ik ben tweede. = 我是第二名。"
+     "text": "twee（二）+ -de：第二；荷兰的二院 Tweede Kamer 就是“第二议院”。"
     },
     {
      "label": "使用提醒",
@@ -36048,11 +34708,11 @@
   "days": [],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Ik ben derde. = 我是第三名。",
+   "explanation": "derde 是第三；前三个都不规则，从 vierde 开始才规律加 -de。",
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "描述状态：Ik ben derde. = 我是第三名。"
+     "text": "drie 变 derde，r 和 e 换了位置；第三方叫 derde partij。"
     },
     {
      "label": "使用提醒",
@@ -36096,11 +34756,11 @@
   "days": [],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Dit is de laatste bus. = 这是最后一班公交。",
+   "explanation": "laatste 还是“最近的”：de laatste tijd = 最近这段时间。",
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "描述状态：Dit is de laatste bus. = 这是最后一班公交。"
+     "text": "laatste 是 laat（晚）的最高级：最晚的那个，就是最后一个。"
     },
     {
      "label": "日常卡点",
@@ -36155,11 +34815,7 @@
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "句中作用：Ga linksaf. = 向左转。 linksaf 在这里负责“向左转”。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ga linksaf. = 向左转。"
+     "text": "linksaf ↔ rechtsaf 成对；导航里常听到 Sla linksaf（左转）。"
     },
     {
      "label": "趣味记忆",
@@ -36207,11 +34863,7 @@
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "句中作用：Ga rechtsaf. = 向右转。 rechtsaf 在这里负责“向右转”。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ga rechtsaf. = 向右转。"
+     "text": "rechtsaf ↔ linksaf 成对；在荷兰骑车右转前要伸出右手示意。"
     },
     {
      "label": "日常卡点",
@@ -36271,11 +34923,7 @@
     },
     {
      "label": "记忆钩子",
-     "text": "句中作用：Ga omhoog. = 往上走。 omhoog 在这里负责“向上”。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ga omhoog. = 往上走。"
+     "text": "omhoog ↔ omlaag 成对；举手是 je hand omhoog steken。"
     }
    ]
   },
@@ -36318,11 +34966,7 @@
     },
     {
      "label": "记忆钩子",
-     "text": "句中作用：Ga omlaag. = 往下走。 omlaag 在这里负责“向下”。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ga omlaag. = 往下走。"
+     "text": "omlaag ↔ omhoog 成对；价格下降说 De prijzen gaan omlaag。"
     }
    ]
   },
@@ -36356,15 +35000,11 @@
   "days": [],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "voor（前）+ uit（出去）：往前走出去，就是向前；催人时说 Vooruit!（快走吧！）",
    "steps": [
     {
      "label": "记忆钩子",
      "text": "voor=为 / 给 / 在……前 + uit=从……出 / 关着，合起来就是「向前」。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ga vooruit. = 往前走。"
     },
     {
      "label": "日常卡点",
@@ -36406,11 +35046,7 @@
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "句中作用：Ga terug. = 回去。 terug 在这里负责“回来”。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ga terug. = 回去。"
+     "text": "退款是 geld terug，退货是 terugbrengen：terug 就是“回到原处”。"
     },
     {
      "label": "使用提醒",
@@ -36493,11 +35129,11 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰语“打印”说 printen 或 afdrukken，打印机就是 printer。",
    "steps": [
     {
      "label": "趣味联想",
-     "text": "printer 和英文 printer 同拼写；别按英文意思/发音死记，在荷兰语里连冠词一起记 de printer，复数 printers。"
+     "text": "拼法和英文一样，但读成“普林特”；打印说 printen，复印是 kopiëren。"
     },
     {
      "label": "英文桥梁",
@@ -36560,7 +35196,7 @@
   ],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "bal（球）+ pen（笔）：笔尖里有颗小球滚着出墨，就是圆珠笔。",
    "steps": [
     {
      "label": "记忆钩子",
@@ -36569,10 +35205,6 @@
     {
      "label": "拆开看",
      "text": "bal = 球 + pen = 笔"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik schrijf met een balpen. = 我用圆珠笔写。"
     },
     {
      "label": "使用提醒",
@@ -36619,10 +35251,6 @@
     {
      "label": "第一画面",
      "text": "上面放电脑、文件和笔，坐着学习或工作的桌子就是 bureau。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik zit aan het bureau. = 我坐在书桌前。"
     },
     {
      "label": "易混提醒",
@@ -36698,10 +35326,6 @@
      "text": "foutje 是 -je 小称词；小称词通常配 het：het foutje"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik maak een foutje. = 我犯了一个小错。"
-    },
-    {
      "label": "日常卡点",
      "text": "道歉时说 Foutje! = 小错误，抱歉；大错误说 een grote fout。",
      "added": true
@@ -36731,19 +35355,11 @@
   "days": [],
   "memoryPath": {
    "title": "词块联想",
-   "explanation": "wachten op = 等待",
+   "explanation": "wachten（等）+ op（在……上）：等谁一定要加 op：Ik wacht op jou。",
    "steps": [
-    {
-     "label": "短语用法",
-     "text": "wachten op = 等待"
-    },
     {
      "label": "词块拆开看",
      "text": "拆开：wachten = 等待 + op = 在……上 / 在某天；合起来：等待"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik wacht op de bus. = 我在等公交。"
     },
     {
      "label": "使用提醒",
@@ -36781,11 +35397,11 @@
   "days": [],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰邮局很少，寄信寄包裹常去超市里的 PostNL-punt。",
    "steps": [
     {
      "label": "趣味联想",
-     "text": "post 和英文 post 同拼写；别按英文意思/发音死记，在荷兰语里连冠词一起记 de post，de post 一般不可数。"
+     "text": "拼法和英文一样；信箱叫 brievenbus，门上的投信口也叫这个。"
     },
     {
      "label": "英文桥梁",
@@ -36837,11 +35453,11 @@
   "days": [],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰很多小区垃圾要扔进地下 container，用小卡刷开盖子。",
    "steps": [
     {
      "label": "趣味联想",
-     "text": "container 和英文 container 同拼写；别按英文意思/发音死记，在荷兰语里连冠词一起记 de container，复数 containers。"
+     "text": "拼法和英文一样；荷兰的地下垃圾 container 按种类分：rest（其他垃圾）、papier、glas。"
     },
     {
      "label": "英文桥梁",
@@ -36887,15 +35503,11 @@
   "days": [],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "glas（玻璃）+ bak（箱）：装玻璃的箱子；很多 glasbak 规定晚上不能扔，怕太吵。",
    "steps": [
     {
      "label": "记忆钩子",
      "text": "glas=玻璃杯 + bak=盒/盆，合起来就是「玻璃回收箱」。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik gooi glas in de glasbak. = 我把玻璃扔进玻璃回收箱。"
     },
     {
      "label": "使用提醒",
@@ -36933,15 +35545,11 @@
   "days": [],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "papier（纸）+ bak（箱）：装废纸的箱子；纸箱要压扁再扔。",
    "steps": [
     {
      "label": "记忆钩子",
      "text": "papier=纸 + bak=盒/盆，合起来就是「纸类回收箱」。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik gooi papier in de papierbak. = 我把纸扔进纸类回收箱。"
     },
     {
      "label": "使用提醒",
@@ -36979,11 +35587,11 @@
   "days": [],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Het is gezellig. = 这里很温馨/气氛很好。",
+   "explanation": "gezellig 是荷兰人的生活哲学：和朋友喝咖啡、家里点蜡烛、聊得开心，都叫 gezellig。",
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "描述状态：Het is gezellig. = 这里很温馨/气氛很好。"
+     "text": "gezellig 来自 gezel（伙伴）：有伙伴在一起的感觉；这个词几乎没法翻译成别的语言。"
     },
     {
      "label": "趣味记忆",
@@ -37015,7 +35623,7 @@
   "days": [],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰人的口头禅 Doe normaal! = 正常点、别夸张，很能代表荷兰人的性格。",
    "steps": [
     {
      "label": "趣味联想",
@@ -37059,11 +35667,11 @@
   "days": [],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Dat is raar. = 那很奇怪。",
+   "explanation": "荷兰人觉得怪会说 Wat raar!，比 vreemd（陌生、奇怪）更口语。",
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "描述状态：Dat is raar. = 那很奇怪。"
+     "text": "raar 和英文 rare 同源：少见的东西就让人觉得奇怪。"
     },
     {
      "label": "使用提醒",
@@ -37095,7 +35703,7 @@
   "days": [],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "handig 里有 hand：顺手就能用的，就是方便。",
    "steps": [
     {
      "label": "趣味联想",
@@ -37146,11 +35754,11 @@
   "days": [],
   "memoryPath": {
    "title": "描述规则",
-   "explanation": "Dat is lastig. = 那很麻烦/困难。",
+   "explanation": "lastig 是“有点麻烦”：荷兰人拒绝时常委婉地说 Dat is een beetje lastig。",
    "steps": [
     {
      "label": "记忆钩子",
-     "text": "描述状态：Dat is lastig. = 那很麻烦/困难。"
+     "text": "last（负担）+ -ig：带着负担的，就是麻烦；“打扰你了”是 Sorry dat ik je lastigval。"
     },
     {
      "label": "易混提醒",
@@ -37188,7 +35796,7 @@
   "days": [],
   "memoryPath": {
    "title": "词形构成",
-   "explanation": "Dat is onmogelijk. = 那不可能。",
+   "explanation": "它的反面 mogelijk 更常用：zo snel mogelijk = 尽快。",
    "steps": [
     {
      "label": "词形构成",
@@ -37197,7 +35805,7 @@
     },
     {
      "label": "记忆钩子",
-     "text": "描述状态：Dat is onmogelijk. = 那不可能。"
+     "text": "mogelijk 来自 mogen（可以）：可以做到的就是 mogelijk，前面加 on- 就做不到。"
     }
    ]
   },
@@ -37224,16 +35832,8 @@
   "days": [],
   "memoryPath": {
    "title": "词块联想",
-   "explanation": "nodig hebben = 需要",
+   "explanation": "nodig（需要的）+ hebben（有）：需要某物，nodig 放在句末：Ik heb een pen nodig。",
    "steps": [
-    {
-     "label": "短语用法",
-     "text": "nodig hebben = 需要"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik heb hulp nodig. = 我需要帮助。"
-    },
     {
      "label": "使用提醒",
      "text": "nodig 放在句末：Ik heb een pen nodig. 不说 Ik nodig heb。",
@@ -37374,11 +35974,11 @@
   "days": [],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰语课程分级：beginners（初学者）→ gevorderden（进阶者）。",
    "steps": [
     {
      "label": "趣味联想",
-     "text": "beginner 和英文 beginner 同拼写；别按英文意思/发音死记，在荷兰语里连冠词一起记 de beginner，复数 beginners。"
+     "text": "begin + -er：开始做某事的人；荷兰语职业和身份常这样加 -er。"
     },
     {
      "label": "英文桥梁",
@@ -37443,10 +36043,6 @@
     {
      "label": "动作钩子",
      "text": "interesseren 有两条常用线：iets interesseert iemand = 某事让某人感兴趣；zich interesseren voor iets = 对某事感兴趣。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Nederlandse kunst interesseert mij. = 我对荷兰艺术感兴趣。"
     },
     {
      "label": "使用提醒",
@@ -37638,7 +36234,7 @@
   "days": [],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "tele（远）+ foon（声音）：把声音传到远处；手机也叫 mobiel。",
    "steps": [
     {
      "label": "趣味联想",
@@ -37685,7 +36281,7 @@
   ],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "email 是常见写法，标准拼写是 e-mail；表格上写 e-mailadres。",
    "steps": [
     {
      "label": "趣味联想",
@@ -37729,11 +36325,11 @@
   "days": [],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "荷兰的 student 一般指大学生；中小学生叫 leerling。",
    "steps": [
     {
      "label": "趣味联想",
-     "text": "student 和英文 student 同拼写；别按英文意思/发音死记，在荷兰语里连冠词一起记 de student，复数 studenten。"
+     "text": "拼法和英文一样；studentenkaart 是学生证，studentenhuis 是学生合租屋。"
     },
     {
      "label": "英文桥梁",
@@ -37815,15 +36411,11 @@
   "days": [],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "buur（邻居）+ man（男人）：男邻居；邻居们统称 de buren。",
    "steps": [
     {
      "label": "记忆钩子",
      "text": "buur=邻居 + man=男人，合起来就是「男邻居」。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Mijn buurman groet mij. = 我的男邻居向我打招呼。"
     },
     {
      "label": "使用提醒",
@@ -37873,15 +36465,11 @@
   "days": [],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "buur（邻居）+ vrouw（女人）：女邻居；荷兰人出远门常请 buurvrouw 帮收快递。",
    "steps": [
     {
      "label": "记忆钩子",
      "text": "buur=邻居 + vrouw=女人 / 妻子，合起来就是「女邻居」。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Mijn buurvrouw helpt mij. = 我的女邻居帮我。"
     },
     {
      "label": "日常卡点",
@@ -37931,7 +36519,7 @@
   "days": [],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "mijn vriend 常被听成“我男朋友”；普通朋友说 een vriend van mij 更清楚。",
    "steps": [
     {
      "label": "趣味联想",
@@ -37998,10 +36586,6 @@
      "text": "vriendin = vriend + -in：女性朋友或女朋友；和 vriend 一样，mijn vriendin 容易带恋爱关系，要说普通女性朋友可用 een vriendin van mij。"
     },
     {
-     "label": "能说的一句",
-     "text": "Een vriendin van mij belt mij. = 我的一个女性朋友给我打电话。"
-    },
-    {
      "label": "使用提醒",
      "text": "-in 是女性后缀：vriend → vriendin，同样 buurvrouw 用 vrouw。",
      "added": true
@@ -38031,7 +36615,7 @@
   "days": [],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "订餐厅说人数用 persoon：een tafel voor vier personen。",
    "steps": [
     {
      "label": "趣味联想",
@@ -38207,10 +36791,6 @@
      "label": "趣味记忆",
      "text": "Amstel（河名）+ dam（坝）：在阿姆斯特尔河上筑坝建的城。",
      "added": true
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik woon in Amsterdam. = 我住在阿姆斯特丹。"
     }
    ]
   },
@@ -38250,19 +36830,15 @@
   "days": [],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "Rotte（河名）+ dam（坝）：在 Rotte 河上修的坝，城市就从这里长起来。",
    "steps": [
     {
      "label": "趣味联想",
-     "text": "Rotterdam 和英文 rotterdam 同拼写；别按英文意思/发音死记，实际使用时按荷兰语发音和用法走。"
+     "text": "Rotterdam 有欧洲最大的港口；和 Amsterdam（Amstel 河上的坝）同样以 -dam 结尾。"
     },
     {
      "label": "英文桥梁",
      "text": "Rotterdam ≈ rotterdam"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik werk in Rotterdam. = 我在鹿特丹工作。"
     },
     {
      "label": "趣味记忆",
@@ -38314,19 +36890,15 @@
   "days": [],
   "memoryPath": {
    "title": "英文桥梁",
-   "explanation": "英文只当入口；真正要抓住荷兰语的形变、冠词和用法差异。",
+   "explanation": "Utrecht 是荷兰的铁路中心，几乎所有火车都经过 Utrecht Centraal。",
    "steps": [
     {
      "label": "趣味联想",
-     "text": "Utrecht 和英文 utrecht 同拼写；别按英文意思/发音死记，实际使用时按荷兰语发音和用法走。"
+     "text": "Utrecht 的标志是 Domtoren（大教堂塔楼），荷兰最高的教堂塔。"
     },
     {
      "label": "英文桥梁",
      "text": "Utrecht ≈ utrecht"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik stap over in Utrecht. = 我在乌得勒支换车。"
     },
     {
      "label": "使用提醒",
@@ -38366,10 +36938,6 @@
     {
      "label": "短语用法",
      "text": "naar Den Haag gaan = 去海牙"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik ga naar Den Haag. = 我去海牙。"
     },
     {
      "label": "使用提醒",
@@ -38428,10 +36996,6 @@
      "text": "有很多街道、商店、车站和居民的城市就是 stad。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik woon in de stad. = 我住在城市里。"
-    },
-    {
      "label": "使用提醒",
      "text": "复数不规则：steden。“进城”说 de stad in gaan。",
      "added": true
@@ -38481,10 +37045,6 @@
      "text": "房子不密、大家容易认识彼此的小型聚居地就是 dorp。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik woon in een klein dorp. = 我住在一个小村子里。"
-    },
-    {
      "label": "使用提醒",
      "text": "小村子常加 -je：een dorpje。",
      "added": true
@@ -38532,10 +37092,6 @@
     {
      "label": "第一画面",
      "text": "用来跟人说话、写字、理解句子的系统，比如 Nederlands，就是 taal。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik leer de taal. = 我学习这门语言。"
     },
     {
      "label": "日常卡点",
@@ -38620,10 +37176,6 @@
      "text": "语言能力、学习、翻译或沟通。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik spreek Chinees. = 我说中文。"
-    },
-    {
      "label": "使用提醒",
      "text": "Chinees 也是“中国人”和“中餐馆”：We gaan naar de Chinees. = 去中餐馆吃。",
      "added": true
@@ -38684,10 +37236,6 @@
      "text": "语言能力、学习、翻译或沟通。"
     },
     {
-     "label": "能说的一句",
-     "text": "Ik spreek Engels. = 我说英语。"
-    },
-    {
      "label": "使用提醒",
      "text": "问别人：Spreekt u Engels? 荷兰人大多会说。",
      "added": true
@@ -38744,10 +37292,6 @@
     {
      "label": "用法规则",
      "text": "语言能力、学习、翻译或沟通。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik spreek Nederlands. = 我说荷兰语。"
     },
     {
      "label": "日常卡点",
@@ -38809,19 +37353,11 @@
   "days": [],
   "memoryPath": {
    "title": "动作词块",
-   "explanation": "kaart aanvragen = 申请卡",
+   "explanation": "kaart（卡）+ aanvragen（申请）：办卡；aanvragen 是正式申请，护照也用它。",
    "steps": [
-    {
-     "label": "短语用法",
-     "text": "kaart aanvragen = 申请卡"
-    },
     {
      "label": "词块拆开看",
      "text": "拆开：kaart = 票 / 卡 + aanvragen = 申请/索取；合起来：申请卡"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik wil een kaart aanvragen. = 我想申请卡。"
     },
     {
      "label": "使用提醒",
@@ -38863,15 +37399,11 @@
   ],
   "memoryPath": {
    "title": "拆词联想",
-   "explanation": "这个词可以自然拆开看，拆完之后意思更容易记。",
+   "explanation": "winkel（商店）+ medewerker（工作人员）：在店里工作的人，就是店员。",
    "steps": [
     {
      "label": "记忆钩子",
      "text": "winkel=商店 + medewerker=工作人员，合起来就是「店员」。"
-    },
-    {
-     "label": "能说的一句",
-     "text": "De winkelmedewerker helpt mij. = 店员帮助我。"
     },
     {
      "label": "使用提醒",
@@ -38921,16 +37453,8 @@
   "days": [],
   "memoryPath": {
    "title": "动作词块",
-   "explanation": "muziek luisteren = 听音乐",
+   "explanation": "muziek（音乐）+ luisteren（听）：标准说法要加 naar：naar muziek luisteren。",
    "steps": [
-    {
-     "label": "短语用法",
-     "text": "muziek luisteren = 听音乐"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik luister naar muziek. = 我在听音乐。"
-    },
     {
      "label": "使用提醒",
      "text": "标准说法要加 naar：naar muziek luisteren；Ik luister naar muziek。",
@@ -38961,16 +37485,8 @@
   "days": [],
   "memoryPath": {
    "title": "词块联想",
-   "explanation": "vrienden bezoeken = 拜访朋友",
+   "explanation": "vrienden（朋友们）+ bezoeken（拜访）：去看朋友；也常说 bij vrienden op bezoek gaan。",
    "steps": [
-    {
-     "label": "短语用法",
-     "text": "vrienden bezoeken = 拜访朋友"
-    },
-    {
-     "label": "能说的一句",
-     "text": "Ik wil vrienden bezoeken. = 我想拜访朋友。"
-    },
     {
      "label": "使用提醒",
      "text": "也常说 bij vrienden op bezoek gaan。",
