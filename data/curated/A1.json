@@ -912,8 +912,8 @@
    },
    {
     "nl": "gisteren",
-    "label": "时间对照",
-    "why": "这组按时间轴记：gisteren 昨天 → vandaag 今天 → morgen 明天 → overmorgen 后天。",
+    "label": "反义/对比",
+    "why": "gisteren 昨天 ↔ morgen 明天：一个往回看，一个往前看。",
     "meaning": "昨天"
    },
    {
@@ -992,8 +992,8 @@
    },
    {
     "nl": "morgen",
-    "label": "时间对照",
-    "why": "按时间轴记：gisteren 昨天 → vandaag 今天 → morgen 明天 → overmorgen 后天。",
+    "label": "反义/对比",
+    "why": "gisteren 昨天 ↔ morgen 明天：一个往回看，一个往前看。",
     "meaning": "早上/明天"
    },
    {
@@ -3108,8 +3108,8 @@
   "bubbles": [
    {
     "nl": "verkopen",
-    "label": "同词族",
-    "why": "kopen 是买，verkopen 是 ver- 扩出来的“卖”；同一笔交易里动作方向相反。",
+    "label": "反义/对比",
+    "why": "kopen 买 ↔ verkopen 卖：前面加 ver-，同一笔交易就换了方向。",
     "meaning": "卖"
    },
    {
@@ -4168,8 +4168,8 @@
    },
    {
     "nl": "ziek",
-    "label": "反向",
-    "why": "ziek 生病 → beter 好转",
+    "label": "反义/对比",
+    "why": "ziek 生病 ↔ beter 好起来：病好了就说 Ik ben weer beter。",
     "meaning": "生病"
    },
    {
@@ -7035,8 +7035,8 @@
   "bubbles": [
    {
     "nl": "ongezond",
-    "label": "同词族",
-    "why": "gezond 是健康的，ongezond 是不健康的，gezondheid 是健康这个名词。",
+    "label": "反义/对比",
+    "why": "gezond 健康 ↔ ongezond 不健康：on- 把意思反过来。",
     "meaning": "不健康的"
    },
    {
@@ -11505,8 +11505,8 @@
    },
    {
     "nl": "gezond",
-    "label": "同词族",
-    "why": "ongezond 里就有 gezond，先认 gezond 再记 ongezond",
+    "label": "反义/对比",
+    "why": "gezond 健康 ↔ ongezond 不健康：on- 把意思反过来。",
     "meaning": "健康"
    }
   ]
@@ -12617,8 +12617,8 @@
    },
    {
     "nl": "avond",
-    "label": "时间对照",
-    "why": "这组按一天的顺序记：ochtend 早上 → middag 中午/下午 → avond 晚上 → nacht 夜里。",
+    "label": "反义/对比",
+    "why": "ochtend（上午）↔ avond（晚上）：意思正好相反，成对记。",
     "meaning": "晚上"
    },
    {
@@ -12773,8 +12773,8 @@
    },
    {
     "nl": "dag",
-    "label": "时间相关",
-    "why": "dag 和 nacht 都是一天里的时间词。",
+    "label": "反义/对比",
+    "why": "dag 白天 ↔ nacht 夜里：一天里亮和暗的两半。",
     "meaning": "天/日子"
    }
   ]
@@ -15077,8 +15077,8 @@
    },
    {
     "nl": "ochtend",
-    "label": "时间对照",
-    "why": "按一天的顺序记：ochtend 早上 → middag 中午/下午 → avond 晚上 → nacht 夜里。",
+    "label": "反义/对比",
+    "why": "avond（晚上）↔ ochtend（上午）：意思正好相反，成对记。",
     "meaning": "上午"
    },
    {
@@ -17583,7 +17583,7 @@
   "bubbles": [
    {
     "nl": "vies",
-    "label": "对照/一对",
+    "label": "反义/对比",
     "why": "反义：lekker 好吃 ↔ vies 难吃/脏",
     "meaning": "脏的"
    },
@@ -19195,8 +19195,8 @@
    },
    {
     "nl": "winter",
-    "label": "时间相关",
-    "why": "按四季顺序记：lente 春天 → zomer 夏天 → herfst 秋天 → winter 冬天。",
+    "label": "反义/对比",
+    "why": "zomer（夏天）↔ winter（冬天）：意思正好相反，成对记。",
     "meaning": "冬天"
    }
   ]
@@ -19297,8 +19297,8 @@
    },
    {
     "nl": "zomer",
-    "label": "时间相关",
-    "why": "按四季顺序记：lente 春天 → zomer 夏天 → herfst 秋天 → winter 冬天。",
+    "label": "反义/对比",
+    "why": "winter（冬天）↔ zomer（夏天）：意思正好相反，成对记。",
     "meaning": "夏天"
    },
    {
@@ -20535,7 +20535,7 @@
    },
    {
     "nl": "ver",
-    "label": "对照/一对",
+    "label": "反义/对比",
     "why": "反义：ver 远 ↔ dichtbij 近",
     "meaning": "远"
    }
@@ -20577,7 +20577,7 @@
   "bubbles": [
    {
     "nl": "dichtbij",
-    "label": "对照/一对",
+    "label": "反义/对比",
     "why": "反义：ver 远 ↔ dichtbij 近",
     "meaning": "附近"
    },
@@ -20748,7 +20748,7 @@
    },
    {
     "nl": "nooit",
-    "label": "频率系列",
+    "label": "反义/对比",
     "why": "altijd 总是 ↔ nooit 从不：频率两头",
     "meaning": "从不"
    },
@@ -20935,8 +20935,8 @@
   "bubbles": [
    {
     "nl": "altijd",
-    "label": "同词族",
-    "why": "hoe vaak 是问频率；vaak/soms/altijd/nooit 都是回答频率的词。",
+    "label": "反义/对比",
+    "why": "nooit（从不）↔ altijd（总是）：意思正好相反，成对记。",
     "meaning": "总是"
    },
    {
@@ -22829,7 +22829,7 @@
    },
    {
     "nl": "dus",
-    "label": "对照/一对",
+    "label": "同义词",
     "why": "同义：都是“所以”，后面都接动词在前：Daarom/Dus ga ik…"
    },
    {
@@ -27474,8 +27474,8 @@
   "bubbles": [
    {
     "nl": "uittrekken",
-    "label": "反义",
-    "why": "aantrekken 穿上 ↔ uittrekken 脱下",
+    "label": "反义/对比",
+    "why": "aantrekken 穿上 ↔ uittrekken 脱下：aan 换成 uit，穿就变成脱。",
     "meaning": "脱下"
    },
    {
@@ -27547,8 +27547,8 @@
   "bubbles": [
    {
     "nl": "aantrekken",
-    "label": "同词族",
-    "why": "aan/uit 这组常做开/关、穿上/脱下的方向提示；aanzetten/uitzetten 是开关设备，aantrekken/uittrekken 是穿脱衣物。",
+    "label": "反义/对比",
+    "why": "aantrekken 穿上 ↔ uittrekken 脱下：aan 换成 uit，穿就变成脱。",
     "meaning": "穿上"
    },
    {
@@ -27711,7 +27711,7 @@
    },
    {
     "nl": "halen",
-    "label": "反向",
+    "label": "反义/对比",
     "why": "brengen 送过去 ↔ halen 取回来：kinderen naar school brengen / van school halen",
     "meaning": "取/接"
    },
@@ -27755,7 +27755,7 @@
   "bubbles": [
    {
     "nl": "brengen",
-    "label": "反向",
+    "label": "反义/对比",
     "why": "brengen 送过去 ↔ halen 取回来：kinderen naar school brengen / van school halen",
     "meaning": "带来/送"
    },
@@ -28844,7 +28844,7 @@
   "bubbles": [
    {
     "nl": "waarvandaan",
-    "label": "对照/一对",
+    "label": "反义/对比",
     "why": "一对：waarheen 去哪儿 ↔ waarvandaan 从哪儿来",
     "meaning": "从哪里来"
    },
@@ -28905,7 +28905,7 @@
   "bubbles": [
    {
     "nl": "waarheen",
-    "label": "对照/一对",
+    "label": "反义/对比",
     "why": "一对：waarheen 去哪儿 ↔ waarvandaan 从哪儿来",
     "meaning": "去哪里"
    },
@@ -29299,7 +29299,7 @@
   "bubbles": [
    {
     "nl": "misschien",
-    "label": "对照/一对",
+    "label": "反义/对比",
     "why": "对照：zeker 肯定 ↔ misschien 也许",
     "meaning": "也许"
    },
@@ -31795,8 +31795,8 @@
    },
    {
     "nl": "uitpakken",
-    "label": "同词族",
-    "why": "pakken 是拿/抓；inpakken 是把东西包进去，uitpakken 是把包好的东西拆出来。",
+    "label": "反义/对比",
+    "why": "inpakken 打包 ↔ uitpakken 拆包：in 换成 uit，动作就反过来。",
     "meaning": "拆包"
    }
   ]
@@ -31851,8 +31851,8 @@
    },
    {
     "nl": "inpakken",
-    "label": "同词族",
-    "why": "pakken 是拿/抓；inpakken 是把东西包进去，uitpakken 是把包好的东西拆出来。",
+    "label": "反义/对比",
+    "why": "inpakken 打包 ↔ uitpakken 拆包：in 换成 uit，动作就反过来。",
     "meaning": "打包"
    }
   ]
@@ -31893,8 +31893,8 @@
   "bubbles": [
    {
     "nl": "uitzetten",
-    "label": "反义",
-    "why": "aanzetten 打开 ↔ uitzetten 关掉",
+    "label": "反义/对比",
+    "why": "aanzetten 打开设备 ↔ uitzetten 关掉：aan 换成 uit，意思就反过来。",
     "meaning": "关闭设备"
    },
    {
@@ -31954,8 +31954,8 @@
    },
    {
     "nl": "aanzetten",
-    "label": "同词族",
-    "why": "aan/uit 这组常做开/关、穿上/脱下的方向提示；aanzetten/uitzetten 是开关设备，aantrekken/uittrekken 是穿脱衣物。",
+    "label": "反义/对比",
+    "why": "aanzetten 打开设备 ↔ uitzetten 关掉：aan 换成 uit，意思就反过来。",
     "meaning": "打开设备"
    },
    {
@@ -32059,7 +32059,7 @@
   "bubbles": [
    {
     "nl": "blij",
-    "label": "对照/一对",
+    "label": "反义/对比",
     "why": "反义：blij 开心 ↔ verdrietig 难过",
     "meaning": "高兴"
    },
@@ -32108,7 +32108,7 @@
   "bubbles": [
    {
     "nl": "blij",
-    "label": "反义",
+    "label": "反义/对比",
     "why": "blij 开心 ↔ boos 生气",
     "meaning": "高兴"
    },
@@ -32376,7 +32376,7 @@
    },
    {
     "nl": "slaperig",
-    "label": "对照/一对",
+    "label": "反义/对比",
     "why": "反义：slaperig 困 ↔ wakker 醒着",
     "meaning": "困的"
    },
@@ -32432,7 +32432,7 @@
   "bubbles": [
    {
     "nl": "wakker",
-    "label": "对照/一对",
+    "label": "反义/对比",
     "why": "反义：slaperig 困 ↔ wakker 醒着",
     "meaning": "醒着"
    },
@@ -32523,8 +32523,8 @@
   "bubbles": [
    {
     "nl": "ontevreden",
-    "label": "对照/一对",
-    "why": "反义：on- 把 tevreden 满意 变成 ontevreden 不满意",
+    "label": "反义/对比",
+    "why": "tevreden 满意 ↔ ontevreden 不满意：on- 把意思反过来。",
     "meaning": "不满意"
    },
    {
@@ -35820,8 +35820,8 @@
   "bubbles": [
    {
     "nl": "mogelijk",
-    "label": "同词族",
-    "why": "onmogelijk 里就有 mogelijk，先认 mogelijk 再记 onmogelijk",
+    "label": "反义/对比",
+    "why": "mogelijk 可能 ↔ onmogelijk 不可能：on- 把意思反过来。",
     "meaning": "可能的"
    }
   ]
@@ -37013,7 +37013,7 @@
   "bubbles": [
    {
     "nl": "dorp",
-    "label": "对照",
+    "label": "反义/对比",
     "why": "dorp 小村镇 ↔ stad 大城市",
     "meaning": "村镇"
    },
@@ -37062,7 +37062,7 @@
   "bubbles": [
    {
     "nl": "stad",
-    "label": "对照",
+    "label": "反义/对比",
     "why": "dorp 小村镇 ↔ stad 大城市",
     "meaning": "城市"
    },

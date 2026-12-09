@@ -4136,8 +4136,8 @@
   "bubbles": [
    {
     "nl": "ongemeubileerd",
-    "label": "同词族",
-    "why": "ongemeubileerd 里就有 gemeubileerd，先认 gemeubileerd 再记 ongemeubileerd",
+    "label": "反义/对比",
+    "why": "gemeubileerd 带家具 ↔ ongemeubileerd 不带家具：on- 把意思反过来。",
     "meaning": "不带家具的"
    }
   ]
@@ -4172,8 +4172,8 @@
   "bubbles": [
    {
     "nl": "gemeubileerd",
-    "label": "词里小块",
-    "why": "ongemeubileerd 和 gemeubileerd 都在租房、住房状态、维修和报修这条线上。",
+    "label": "反义/对比",
+    "why": "gemeubileerd 带家具 ↔ ongemeubileerd 不带家具：on- 把意思反过来。",
     "meaning": "带家具的"
    }
   ]
@@ -12133,8 +12133,8 @@
    },
    {
     "nl": "verkeerd",
-    "label": "近义",
-    "why": "fout 和 verkeerd 都是“错”：Dat is fout / verkeerd",
+    "label": "同义词",
+    "why": "都是“错的”：Dat is fout. = Dat is verkeerd.",
     "meaning": "错误的/不对的"
    },
    {
@@ -12180,8 +12180,8 @@
   "bubbles": [
    {
     "nl": "fout",
-    "label": "近义",
-    "why": "fout 和 verkeerd 都是“错”：Dat is fout / verkeerd",
+    "label": "同义词",
+    "why": "都是“错的”：Dat is fout. = Dat is verkeerd.",
     "meaning": "错误"
    }
   ]
@@ -12754,8 +12754,8 @@
   "bubbles": [
    {
     "nl": "eerder",
-    "label": "系列关系",
-    "why": "按动作顺序记：eerst 先做，daarna 之后做，meteen 马上做，straks 稍后做。",
+    "label": "反义/对比",
+    "why": "later（晚点）↔ eerder（更早）：意思正好相反，成对记。",
     "meaning": "更早"
    },
    {
@@ -14330,7 +14330,7 @@
   "bubbles": [
    {
     "nl": "zeker",
-    "label": "对照",
+    "label": "反义/对比",
     "why": "misschien 也许 ↔ zeker 肯定。",
     "meaning": "肯定",
     "added": true
@@ -14571,7 +14571,7 @@
   "bubbles": [
    {
     "nl": "annuleren",
-    "label": "易混词",
+    "label": "近义",
     "why": "annuleren 是较泛的取消；afzeggen 常用于取消预约或约定。",
     "meaning": "取消"
    },
@@ -16064,8 +16064,8 @@
   "bubbles": [
    {
     "nl": "geldig",
-    "label": "词里小块",
-    "why": "ongeldig 里能看见 geldig（有效的） 这一小块。先抓住这块，再记整个词。",
+    "label": "反义/对比",
+    "why": "geldig 有效 ↔ ongeldig 无效：on- 把意思反过来。",
     "meaning": "有效的"
    }
   ]
@@ -19041,8 +19041,8 @@
    },
    {
     "nl": "morgen",
-    "label": "时间对照",
-    "why": "这组按时间轴记：gisteren 昨天 → vandaag 今天 → morgen 明天 → overmorgen 后天。",
+    "label": "反义/对比",
+    "why": "gisteren 昨天 ↔ morgen 明天：一个往回看，一个往前看。",
     "meaning": "早上/明天"
    },
    {
@@ -22361,8 +22361,8 @@
   "bubbles": [
    {
     "nl": "later",
-    "label": "系列关系",
-    "why": "按动作顺序记：eerst 先做，daarna 之后做，meteen 马上做，straks 稍后做。",
+    "label": "反义/对比",
+    "why": "eerder（更早）↔ later（晚点）：意思正好相反，成对记。",
     "meaning": "晚点"
    },
    {
@@ -26069,7 +26069,7 @@
    },
    {
     "nl": "afzeggen",
-    "label": "易混词",
+    "label": "近义",
     "why": "annuleren 是较泛的取消；afzeggen 常用于取消预约或约定。",
     "meaning": "取消"
    }
@@ -28360,8 +28360,8 @@
    },
    {
     "nl": "tevreden",
-    "label": "同词族",
-    "why": "on- 表示“不”：ontevreden = 不 tevreden（不满意）",
+    "label": "反义/对比",
+    "why": "tevreden 满意 ↔ ontevreden 不满意：on- 把意思反过来。",
     "meaning": "满意",
     "added": true
    }
@@ -34561,8 +34561,8 @@
    },
    {
     "nl": "antwoord",
-    "label": "一对",
-    "why": "een vraag stellen 提问 ↔ een antwoord geven 回答",
+    "label": "反义/对比",
+    "why": "een vraag stellen 提问 ↔ een antwoord geven 回答。",
     "meaning": "回答"
    }
   ]

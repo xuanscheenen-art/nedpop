@@ -46,20 +46,20 @@
    },
    {
     "nl": "goedemorgen",
-    "label": "系列关系",
-    "why": "hallo 和 goedemorgen 都是见面/告别入口，按一天里的问候顺序放一起。",
+    "label": "近义",
+    "why": "都是打招呼：goedemorgen 只在上午用，hallo 什么时候都能用。",
     "meaning": "早上好"
    },
    {
     "nl": "goedemiddag",
-    "label": "系列关系",
-    "why": "hallo 和 goedemiddag 都是见面/告别入口，按一天里的问候顺序放一起。",
+    "label": "近义",
+    "why": "都是打招呼：goedemiddag 只在下午用，hallo 什么时候都能用。",
     "meaning": "下午好"
    },
    {
     "nl": "goedenavond",
-    "label": "系列关系",
-    "why": "hallo 和 goedenavond 都是见面/告别入口，按一天里的问候顺序放一起。",
+    "label": "近义",
+    "why": "都是打招呼：goedenavond 只在晚上用，hallo 什么时候都能用。",
     "meaning": "晚上好"
    }
   ]
@@ -799,14 +799,14 @@
    },
    {
     "nl": "hallo",
-    "label": "系列关系",
-    "why": "goedemorgen 和 hallo 都是见面/告别入口，按一天里的问候顺序放一起。",
+    "label": "近义",
+    "why": "都是打招呼：goedemorgen 只在上午用，hallo 什么时候都能用。",
     "meaning": "你好"
    },
    {
     "nl": "dag",
-    "label": "系列关系",
-    "why": "goedemorgen 和 dag 都是见面/告别入口，按一天里的问候顺序放一起。",
+    "label": "近义",
+    "why": "都是打招呼：goedemorgen 只在上午用，Dag! 一整天都能用。",
     "meaning": "天/日子"
    }
   ]
@@ -869,14 +869,14 @@
    },
    {
     "nl": "hallo",
-    "label": "系列关系",
-    "why": "goedemiddag 和 hallo 都是见面/告别入口，按一天里的问候顺序放一起。",
+    "label": "近义",
+    "why": "都是打招呼：goedemiddag 只在下午用，hallo 什么时候都能用。",
     "meaning": "你好"
    },
    {
     "nl": "dag",
-    "label": "系列关系",
-    "why": "goedemiddag 和 dag 都是见面/告别入口，按一天里的问候顺序放一起。",
+    "label": "近义",
+    "why": "都是打招呼：goedemiddag 只在下午用，Dag! 一整天都能用。",
     "meaning": "天/日子"
    }
   ]
@@ -939,14 +939,14 @@
    },
    {
     "nl": "hallo",
-    "label": "系列关系",
-    "why": "goedenavond 和 hallo 都是见面/告别入口，按一天里的问候顺序放一起。",
+    "label": "近义",
+    "why": "都是打招呼：goedenavond 只在晚上用，hallo 什么时候都能用。",
     "meaning": "你好"
    },
    {
     "nl": "dag",
-    "label": "系列关系",
-    "why": "goedenavond 和 dag 都是见面/告别入口，按一天里的问候顺序放一起。",
+    "label": "近义",
+    "why": "都是打招呼：goedenavond 只在晚上用，Dag! 一整天都能用。",
     "meaning": "天/日子"
    }
   ]
@@ -989,8 +989,8 @@
   "bubbles": [
    {
     "nl": "dag",
-    "label": "短语小块",
-    "why": "tot ziens 和 dag 都是告别出口，见面结束时最容易互相带出来。",
+    "label": "近义",
+    "why": "走的时候都能说：Dag! 更随便，Tot ziens! 更客气。",
     "meaning": "天/日子"
    },
    {
@@ -1007,20 +1007,20 @@
    },
    {
     "nl": "hallo",
-    "label": "系列关系",
-    "why": "tot ziens 和 hallo 都是见面/告别入口，按一天里的问候顺序放一起。",
+    "label": "反义/对比",
+    "why": "hallo 见面时说 ↔ tot ziens 告别时说。",
     "meaning": "你好"
    },
    {
     "nl": "goedemorgen",
-    "label": "系列关系",
-    "why": "tot ziens 和 goedemorgen 都是见面/告别入口，按一天里的问候顺序放一起。",
+    "label": "反义/对比",
+    "why": "goedemorgen 见面时说 ↔ tot ziens 告别时说。",
     "meaning": "早上好"
    },
    {
     "nl": "goedemiddag",
-    "label": "系列关系",
-    "why": "tot ziens 和 goedemiddag 都是见面/告别入口，按一天里的问候顺序放一起。",
+    "label": "反义/对比",
+    "why": "goedemiddag 见面时说 ↔ tot ziens 告别时说。",
     "meaning": "下午好"
    }
   ]
@@ -1135,8 +1135,8 @@
   "bubbles": [
    {
     "nl": "dank je",
-    "label": "系列关系",
-    "why": "bedankt 和 dank je 属于“谢谢/回应/抱歉”这一小组，按真实对话来回记。",
+    "label": "同义词",
+    "why": "都是“谢谢”，可以互换：Dank je! = Bedankt!",
     "meaning": "谢谢"
    },
    {
@@ -1220,8 +1220,8 @@
    },
    {
     "nl": "alstublieft",
-    "label": "系列关系",
-    "why": "alsjeblieft 和 alstublieft 属于谢谢、回应、道歉这一组，按对话来回一起认。",
+    "label": "近义",
+    "why": "意思一样，都是“请/给你”：alsjeblieft 对熟人，alstublieft 对陌生人或长辈。",
     "meaning": "请"
    }
   ]
@@ -2091,8 +2091,8 @@
   "bubbles": [
    {
     "nl": "dorp",
-    "label": "系列关系",
-    "why": "stad 和 dorp 都在住址/地点信息里，适合按地址、城市、街道和区域一起记。",
+    "label": "反义/对比",
+    "why": "stad（城市）↔ dorp（村镇）：意思正好相反，成对记。",
     "meaning": "村镇"
    },
    {
@@ -2654,8 +2654,8 @@
    },
    {
     "nl": "wel",
-    "label": "系列关系",
-    "why": "niet 和 wel 是对话里的小功能词，按肯定/否定这一组一起认。",
+    "label": "反义/对比",
+    "why": "niet 否定 ↔ wel 肯定：Ik kom niet. / Ik kom wel.",
     "meaning": "确实/有"
    }
   ]
@@ -4501,8 +4501,8 @@
    },
    {
     "nl": "niet",
-    "label": "系列关系",
-    "why": "wel 和 niet 是对话里的小功能词，按肯定/否定这一组一起认。",
+    "label": "反义/对比",
+    "why": "niet 否定 ↔ wel 肯定：Ik kom niet. / Ik kom wel.",
     "meaning": "不"
    }
   ]
@@ -4998,8 +4998,8 @@
    },
    {
     "nl": "alsjeblieft",
-    "label": "系列关系",
-    "why": "alstublieft 和 alsjeblieft 属于谢谢、回应、道歉这一组，按对话来回一起认。",
+    "label": "近义",
+    "why": "意思一样，都是“请/给你”：alsjeblieft 对熟人，alstublieft 对陌生人或长辈。",
     "meaning": "请/给你"
    }
   ]
@@ -5473,14 +5473,14 @@
   "bubbles": [
    {
     "nl": "verdrietig",
-    "label": "系列关系",
-    "why": "blij 和 verdrietig 都是情绪/状态词，适合按一个人的当下感觉一起认。",
+    "label": "反义/对比",
+    "why": "blij（高兴）↔ verdrietig（难过）：意思正好相反，成对记。",
     "meaning": "难过"
    },
    {
     "nl": "boos",
-    "label": "系列关系",
-    "why": "blij 和 boos 都是情绪/状态词，适合按一个人的当下感觉一起认。",
+    "label": "反义/对比",
+    "why": "blij（高兴）↔ boos（生气）：意思正好相反，成对记。",
     "meaning": "生气"
    },
    {
@@ -7209,8 +7209,8 @@
    },
    {
     "nl": "alleen",
-    "label": "同词族",
-    "why": "samen 是一起，wonen 是居住，samenwonen 是一起住；alleen 是一个人/单独，和 samen 对着记。",
+    "label": "反义/对比",
+    "why": "samen（一起）↔ alleen（独自）：意思正好相反，成对记。",
     "meaning": "独自"
    },
    {
@@ -7293,8 +7293,8 @@
    },
    {
     "nl": "samen",
-    "label": "同词族",
-    "why": "samen 是一起，wonen 是居住，samenwonen 是一起住；alleen 是一个人/单独，和 samen 对着记。",
+    "label": "反义/对比",
+    "why": "alleen（独自）↔ samen（一起）：意思正好相反，成对记。",
     "meaning": "一起"
    },
    {
@@ -8154,8 +8154,8 @@
    },
    {
     "nl": "verkeerd",
-    "label": "系列关系",
-    "why": "fout 和 verkeerd 都在实际问题处理里：哪里不对、是否合适、怎么修正或继续。",
+    "label": "同义词",
+    "why": "都是“错的”：Dat is fout. = Dat is verkeerd.",
     "meaning": "错误的/不对的"
    },
    {
