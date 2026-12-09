@@ -40,8 +40,8 @@
   "bubbles": [
    {
     "nl": "dag",
-    "label": "系列关系",
-    "why": "hallo 和 dag 都是见面/告别入口，按一天里的问候顺序放一起。",
+    "label": "同义词",
+    "why": "Hallo! 和 Dag! 都是见面打招呼；但走的时候只能说 Dag!，不说 Hallo!",
     "meaning": "天/日子"
    },
    {
@@ -119,33 +119,36 @@
     "meaning": "日票"
    },
    {
-    "nl": "morgen",
-    "label": "时间对照",
-    "why": "按时间轴记：gisteren 昨天 → vandaag 今天 → morgen 明天 → overmorgen 后天。",
-    "meaning": "早上/明天"
+    "nl": "maandag",
+    "label": "同组拼词",
+    "why": "maandag = maan（月亮）+ dag = 星期一",
+    "meaning": "周一",
+    "added": true
    },
    {
-    "nl": "gisteren",
-    "label": "时间对照",
-    "why": "按时间轴记：gisteren 昨天 → vandaag 今天 → morgen 明天 → overmorgen 后天。",
-    "meaning": "昨天"
+    "nl": "dinsdag",
+    "label": "同组拼词",
+    "why": "星期几都以 dag 结尾：dinsdag = dins + dag（星期二）",
+    "meaning": "星期二",
+    "added": true
    },
    {
-    "nl": "vandaag",
-    "label": "时间对照",
-    "why": "按时间轴记：gisteren 昨天 → vandaag 今天 → morgen 明天 → overmorgen 后天。",
-    "meaning": "今天"
+    "nl": "zondag",
+    "label": "同组拼词",
+    "why": "zondag = zon（太阳）+ dag = 星期日",
+    "meaning": "星期日",
+    "added": true
    },
    {
     "nl": "hallo",
-    "label": "系列关系",
-    "why": "dag 和 hallo 都是见面/告别入口，按一天里的问候顺序放一起。",
+    "label": "同义词",
+    "why": "Dag! 和 Hallo! 都是见面打招呼；但走的时候只能说 Dag!，不说 Hallo!",
     "meaning": "你好"
    },
    {
     "nl": "goedemorgen",
-    "label": "系列关系",
-    "why": "dag 和 goedemorgen 都是见面/告别入口，按一天里的问候顺序放一起。",
+    "label": "近义",
+    "why": "都是打招呼：goedemorgen 只在上午用，Dag! 一整天都能用。",
     "meaning": "早上好"
    }
   ]
@@ -492,10 +495,11 @@
     "meaning": "出生日期"
    },
    {
-    "nl": "geboorteplaats",
-    "label": "系列关系",
-    "why": "naam 和 geboorteplaats 都是表格/自我介绍里的个人信息项，按姓名、年龄、出生日期、国籍这些栏目一起认。",
-    "meaning": "出生地"
+    "nl": "gebruikersnaam",
+    "label": "同组拼词",
+    "why": "gebruikersnaam = gebruiker（用户）+ s + naam（名字）",
+    "meaning": "用户名",
+    "added": true
    },
    {
     "nl": "straatnaam",
@@ -1793,14 +1797,14 @@
    },
    {
     "nl": "aan",
-    "label": "同词族",
-    "why": "aan/uit 这组常做开/关、穿上/脱下的方向提示；aanzetten/uitzetten 是开关设备，aantrekken/uittrekken 是穿脱衣物。",
+    "label": "反义/对比",
+    "why": "aan ↔ uit：开 ↔ 关、穿上 ↔ 脱下，最典型的一对反义词。",
     "meaning": "在 / 对着 / 开着"
    },
    {
     "nl": "aanzetten",
-    "label": "同词族",
-    "why": "aan/uit 这组常做开/关、穿上/脱下的方向提示；aanzetten/uitzetten 是开关设备，aantrekken/uittrekken 是穿脱衣物。",
+    "label": "反义",
+    "why": "aanzetten（打开设备）↔ uitzetten（关掉）：把 aan 换成 uit，意思就反过来。",
     "meaning": "打开设备"
    },
    {
@@ -1811,8 +1815,8 @@
    },
    {
     "nl": "aantrekken",
-    "label": "同词族",
-    "why": "aan/uit 这组常做开/关、穿上/脱下的方向提示；aanzetten/uitzetten 是开关设备，aantrekken/uittrekken 是穿脱衣物。",
+    "label": "反义",
+    "why": "aantrekken（穿上）↔ uittrekken（脱下）：把 aan 换成 uit，穿就变成脱。",
     "meaning": "穿上"
    },
    {
@@ -1822,16 +1826,18 @@
     "meaning": "在……里"
    },
    {
-    "nl": "op",
-    "label": "系列关系",
-    "why": "uit 和 op 都是位置/方向/关系小词；别只按一个中文死记，要看后面接什么。",
-    "meaning": ""
+    "nl": "uitgang",
+    "label": "同组拼词",
+    "why": "uitgang = uit（出）+ gang（通道）= 出口",
+    "meaning": "出口",
+    "added": true
    },
    {
-    "nl": "van",
-    "label": "系列关系",
-    "why": "uit 和 van 都是位置/方向/关系小词；别只按一个中文死记，要看后面接什么。",
-    "meaning": ""
+    "nl": "uitgaan",
+    "label": "同组拼词",
+    "why": "uitgaan = uit（出）+ gaan（去）= 出去玩",
+    "meaning": "外出娱乐",
+    "added": true
    }
   ]
  },
@@ -2779,16 +2785,18 @@
     "meaning": "英语"
    },
    {
-    "nl": "Chinees",
-    "label": "系列关系",
-    "why": "taal 和 Chinees 都是语言词；和 spreken/leren/begrijpen 这类语言动作一起用。",
-    "meaning": "中文"
+    "nl": "taalcontact",
+    "label": "同组拼词",
+    "why": "taalcontact = taal（语言）+ contact（接触）",
+    "meaning": "语言接触",
+    "added": true
    },
    {
-    "nl": "Duits",
-    "label": "系列关系",
-    "why": "taal 和 Duits 都是语言词；和 spreken/leren/begrijpen 这类语言动作一起用。",
-    "meaning": "德语"
+    "nl": "taalniveau",
+    "label": "同组拼词",
+    "why": "taalniveau = taal（语言）+ niveau（水平）",
+    "meaning": "语言等级",
+    "added": true
    }
   ]
  },
@@ -7003,16 +7011,18 @@
     "meaning": "点击"
    },
    {
-    "nl": "knop",
-    "label": "系列关系",
-    "why": "open 和 knop 都在 app/网页操作里：点击、按钮、链接、打开和关闭。",
-    "meaning": "按钮"
+    "nl": "openstaand",
+    "label": "同组拼词",
+    "why": "openstaand = open（开着）+ staand（站着），账单还“开着” = 未付的",
+    "meaning": "未付的/未处理的",
+    "added": true
    },
    {
-    "nl": "website",
-    "label": "系列关系",
-    "why": "open 和 website 都在 app/网页操作里：点击、按钮、链接、打开和关闭。",
-    "meaning": "网站"
+    "nl": "openbaar",
+    "label": "同词族",
+    "why": "openbaar 来自 open（开着的）：对大家开放的 = 公共的",
+    "meaning": "公共的",
+    "added": true
    }
   ]
  },

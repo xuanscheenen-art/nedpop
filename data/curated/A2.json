@@ -5227,10 +5227,11 @@
     "meaning": "医疗补贴"
    },
    {
-    "nl": "belasting",
-    "label": "因果",
-    "why": "有 inkomen（收入）就要交 belasting（税）",
-    "meaning": "税"
+    "nl": "partnerinkomen",
+    "label": "同组拼词",
+    "why": "partnerinkomen = partner（伴侣）+ inkomen（收入）",
+    "meaning": "伴侣收入",
+    "added": true
    },
    {
     "nl": "belastingaangifte",
@@ -13666,10 +13667,11 @@
     "meaning": "写"
    },
    {
-    "nl": "reageren",
-    "label": "常用搭配",
-    "why": "reageren op een brief = 回复来信",
-    "meaning": "回应"
+    "nl": "motivatiebrief",
+    "label": "同组拼词",
+    "why": "motivatiebrief = motivatie（动机）+ brief（信）",
+    "meaning": "动机信",
+    "added": true
    },
    {
     "nl": "afspraakbrief",
@@ -13951,10 +13953,11 @@
     "meaning": "包裹"
    },
    {
-    "nl": "kopie",
-    "label": "常用搭配",
-    "why": "een kopie sturen = 寄一份复印件",
-    "meaning": "复印件"
+    "nl": "doorsturen",
+    "label": "同组拼词",
+    "why": "doorsturen = door（传过去）+ sturen（发送）= 转发",
+    "meaning": "转发",
+    "added": true
    },
    {
     "nl": "versturen",
@@ -20088,22 +20091,25 @@
     "meaning": "日期"
    },
    {
-    "nl": "tijdstip",
-    "label": "常用搭配",
-    "why": "een afspraak op een ander tijdstip = 换个时间的预约",
-    "meaning": "时间点"
+    "nl": "bankafspraak",
+    "label": "同组拼词",
+    "why": "bankafspraak = bank（银行）+ afspraak（预约）",
+    "meaning": "银行预约",
+    "added": true
    },
    {
-    "nl": "agenda",
-    "label": "常用搭配",
-    "why": "afspraak 记进 agenda",
-    "meaning": "日程本"
+    "nl": "afspraakherinnering",
+    "label": "同组拼词",
+    "why": "afspraakherinnering = afspraak（预约）+ herinnering（提醒）",
+    "meaning": "预约提醒",
+    "added": true
    },
    {
-    "nl": "verplaatsen",
-    "label": "常用搭配",
-    "why": "een afspraak verplaatsen = 改约",
-    "meaning": "改期"
+    "nl": "afspraakcode",
+    "label": "同组拼词",
+    "why": "afspraakcode = afspraak（预约）+ code（码）",
+    "meaning": "预约码",
+    "added": true
    }
   ]
  },
@@ -20173,16 +20179,18 @@
     "meaning": "医疗保险公司"
    },
    {
-    "nl": "polis",
-    "label": "常用搭配",
-    "why": "买了 verzekering 会收到 polis（保单）",
-    "meaning": "保单"
+    "nl": "reisverzekering",
+    "label": "同组拼词",
+    "why": "reisverzekering = reis（旅行）+ verzekering（保险）",
+    "meaning": "旅行保险",
+    "added": true
    },
    {
-    "nl": "polisnummer",
-    "label": "常用搭配",
-    "why": "打保险电话要报 polisnummer",
-    "meaning": "保单号"
+    "nl": "verzekeringspas",
+    "label": "同组拼词",
+    "why": "verzekeringspas = verzekering（保险）+ s + pas（卡）",
+    "meaning": "保险卡",
+    "added": true
    },
    {
     "nl": "aanvullende verzekering",
@@ -20336,10 +20344,11 @@
     "meaning": "客厅"
    },
    {
-    "nl": "bewoner",
-    "label": "同词族",
-    "why": "woon/wonen 是居住线；woning/woonplaats/woonkamer 是住处相关，bewoner 是住的人。",
-    "meaning": "住户"
+    "nl": "woningcorporatie",
+    "label": "同组拼词",
+    "why": "woningcorporatie = woning（住房）+ corporatie（协会）",
+    "meaning": "住房协会",
+    "added": true
    },
    {
     "nl": "huis",

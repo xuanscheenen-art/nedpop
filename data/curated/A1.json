@@ -14986,22 +14986,25 @@
     "meaning": "今天"
    },
    {
-    "nl": "morgen",
-    "label": "时间对照",
-    "why": "按时间轴记：gisteren 昨天 → vandaag 今天 → morgen 明天 → overmorgen 后天。",
-    "meaning": "早上/明天"
+    "nl": "maandag",
+    "label": "同组拼词",
+    "why": "maandag = maan（月亮）+ dag = 星期一",
+    "meaning": "周一",
+    "added": true
    },
    {
-    "nl": "week",
-    "label": "时间单位换算",
-    "why": "7 dagen = 1 week（1 周 = 7 天）。从小到大：minuut < uur < dag < week < maand < jaar。",
-    "meaning": "周"
+    "nl": "dinsdag",
+    "label": "同组拼词",
+    "why": "星期几都以 dag 结尾：dinsdag = dins + dag（星期二）",
+    "meaning": "星期二",
+    "added": true
    },
    {
-    "nl": "maand",
-    "label": "时间单位换算",
-    "why": "ongeveer 30 dagen = 1 maand（1 个月大约 30 天）。从小到大：minuut < uur < dag < week < maand < jaar。",
-    "meaning": "月"
+    "nl": "zondag",
+    "label": "同组拼词",
+    "why": "zondag = zon（太阳）+ dag = 星期日",
+    "meaning": "星期日",
+    "added": true
    }
   ]
  },
@@ -21660,10 +21663,11 @@
     "meaning": "测验"
    },
    {
-    "nl": "groep",
-    "label": "常用搭配",
-    "why": "les in een groep = 小班上课",
-    "meaning": "小组"
+    "nl": "lesmateriaal",
+    "label": "同组拼词",
+    "why": "lesmateriaal = les（课）+ materiaal（材料）= 教材",
+    "meaning": "教材",
+    "added": true
    },
    {
     "nl": "lesgeven",
@@ -37142,16 +37146,18 @@
     "meaning": "英语"
    },
    {
-    "nl": "Chinees",
-    "label": "是一种",
-    "why": "Chinees 是一种 taal",
-    "meaning": "中文"
+    "nl": "taalcontact",
+    "label": "同组拼词",
+    "why": "taalcontact = taal（语言）+ contact（接触）",
+    "meaning": "语言接触",
+    "added": true
    },
    {
-    "nl": "Duits",
-    "label": "是一种",
-    "why": "Duits 是一种 taal",
-    "meaning": "德语"
+    "nl": "taalniveau",
+    "label": "同组拼词",
+    "why": "taalniveau = taal（语言）+ niveau（水平）",
+    "meaning": "语言等级",
+    "added": true
    }
   ]
  },
