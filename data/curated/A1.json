@@ -75,6 +75,13 @@
     "label": "同词族",
     "why": "thuis = 在家，里面有 huis",
     "meaning": "在家"
+   },
+   {
+    "nl": "huisartspraktijk",
+    "label": "同组拼词",
+    "why": "huisartspraktijk = huisarts（家庭医生）+ praktijk（诊所）",
+    "meaning": "家庭医生诊所",
+    "added": true
    }
   ]
  },
@@ -136,6 +143,13 @@
     "label": "同词族",
     "why": "fiets/fietsen 是自行车线；fietser 是骑车人，fietspad/fietsroute/fietsenstalling 都沿着骑车场景扩展。",
     "meaning": "自行车停车处"
+   },
+   {
+    "nl": "fietsroute",
+    "label": "同组拼词",
+    "why": "fietsroute = fiets（自行车）+ route（路线）",
+    "meaning": "自行车路线",
+    "added": true
    }
   ]
  },
@@ -427,6 +441,13 @@
     "label": "对照",
     "why": "water 没味道；sap 是水果榨的",
     "meaning": "果汁"
+   },
+   {
+    "nl": "waterverbruik",
+    "label": "同组拼词",
+    "why": "waterverbruik = water（水）+ verbruik（用量）",
+    "meaning": "用水量",
+    "added": true
    }
   ]
  },
@@ -1317,6 +1338,13 @@
     "label": "时间对照",
     "why": "这组按星期顺序记，比只说“都是时间词”更容易回忆。",
     "meaning": "星期三"
+   },
+   {
+    "nl": "dag",
+    "label": "词里小块",
+    "why": "maandag = maan（月亮）+ dag = 星期一",
+    "meaning": "你好/再见/天",
+    "added": true
    }
   ]
  },
@@ -1592,6 +1620,13 @@
     "label": "同词族",
     "why": "ouders 是 oud（老）来的：比你年长的人。",
     "meaning": "更老的/家长",
+    "added": true
+   },
+   {
+    "nl": "oud",
+    "label": "同词族",
+    "why": "ouder = 更老的人，ouders = 父母",
+    "meaning": "旧的/老的",
     "added": true
    }
   ]
@@ -1898,6 +1933,20 @@
     "why": "partner 可以是 getrouwd 的伴侣，也可以没结婚。",
     "meaning": "已婚的",
     "added": true
+   },
+   {
+    "nl": "partnerinkomen",
+    "label": "同组拼词",
+    "why": "partnerinkomen = partner（伴侣）+ inkomen（收入）",
+    "meaning": "伴侣收入",
+    "added": true
+   },
+   {
+    "nl": "toeslagpartner",
+    "label": "同组拼词",
+    "why": "toeslagpartner = toeslag（补贴）+ partner（伴侣），申请补贴时算进来的伴侣",
+    "meaning": "补贴伴侣",
+    "added": true
    }
   ]
  },
@@ -1956,6 +2005,13 @@
     "label": "同词族",
     "why": "kamer 是房间；badkamer/slaapkamer/woonkamer/huiskamer/wachtkamer 都是前面说明用途、后面落到 kamer。",
     "meaning": "候诊室"
+   },
+   {
+    "nl": "huiskamer",
+    "label": "同组拼词",
+    "why": "huiskamer = huis（家）+ kamer（房间）= 客厅",
+    "meaning": "客厅",
+    "added": true
    }
   ]
  },
@@ -2335,6 +2391,13 @@
     "why": "op een stoel zitten = 坐在椅子上。",
     "meaning": "坐",
     "added": true
+   },
+   {
+    "nl": "rolstoel",
+    "label": "同组拼词",
+    "why": "rolstoel = rol（滚动）+ stoel（椅子）= 轮椅",
+    "meaning": "轮椅",
+    "added": true
    }
   ]
  },
@@ -2463,6 +2526,13 @@
     "label": "常用搭配",
     "why": "thee met melk",
     "meaning": "茶"
+   },
+   {
+    "nl": "sojamelk",
+    "label": "同组拼词",
+    "why": "sojamelk = soja（大豆）+ melk（奶）= 豆奶",
+    "meaning": "豆奶",
+    "added": true
    }
   ]
  },
@@ -2796,6 +2866,13 @@
     "label": "常用搭配",
     "why": "rijst eten",
     "meaning": "米饭"
+   },
+   {
+    "nl": "avondeten",
+    "label": "同组拼词",
+    "why": "avondeten = avond（晚上）+ eten（吃的）= 晚饭",
+    "meaning": "晚饭",
+    "added": true
    }
   ]
  },
@@ -3001,6 +3078,13 @@
     "label": "常用搭配",
     "why": "prijzen vergelijken = 比价",
     "meaning": "比较"
+   },
+   {
+    "nl": "huurprijs",
+    "label": "同组拼词",
+    "why": "huurprijs = huur（租）+ prijs（价格）",
+    "meaning": "租金价格",
+    "added": true
    }
   ]
  },
@@ -3186,6 +3270,27 @@
     "label": "同义词",
     "why": "线上词典把 nemen 和 pakken 放在近义/同义范围里；先按“意思接近，但语气和场景不同”来对照记。",
     "meaning": "拿"
+   },
+   {
+    "nl": "meenemen",
+    "label": "同组拼词",
+    "why": "meenemen = mee（一起）+ nemen（拿）= 带上",
+    "meaning": "带上",
+    "added": true
+   },
+   {
+    "nl": "innemen",
+    "label": "同组拼词",
+    "why": "innemen = in（进）+ nemen（拿）= 服用（药）",
+    "meaning": "服用",
+    "added": true
+   },
+   {
+    "nl": "opnemen",
+    "label": "同组拼词",
+    "why": "opnemen = op + nemen（拿）= 拿起电话 = 接电话",
+    "meaning": "接电话",
+    "added": true
    }
   ]
  },
@@ -3242,6 +3347,13 @@
     "label": "同词族",
     "why": "op + zoeken：查（字典、网上）。",
     "meaning": "查找",
+    "added": true
+   },
+   {
+    "nl": "bezoeken",
+    "label": "同词族",
+    "why": "bezoeken = be- + zoeken（找），去找人 = 拜访",
+    "meaning": "拜访/访问",
     "added": true
    }
   ]
@@ -3329,6 +3441,13 @@
     "label": "反义/对比",
     "why": "goedkoop 和 duur 是明确的反义/对比关系，适合成对记。",
     "meaning": "贵"
+   },
+   {
+    "nl": "goed",
+    "label": "词里小块",
+    "why": "goedkoop = goed（好）+ koop（买）= 好买 = 便宜",
+    "meaning": "好",
+    "added": true
    }
   ]
  },
@@ -3406,6 +3525,13 @@
     "label": "流程",
     "why": "上 bus 先用 OV-kaart inchecken",
     "meaning": "刷卡进站"
+   },
+   {
+    "nl": "buschauffeur",
+    "label": "同组拼词",
+    "why": "buschauffeur = bus（公交）+ chauffeur（司机）",
+    "meaning": "公交司机",
+    "added": true
    }
   ]
  },
@@ -3621,6 +3747,13 @@
     "label": "地点",
     "why": "在 station 买 kaartje",
     "meaning": "车站"
+   },
+   {
+    "nl": "naamkaartje",
+    "label": "同组拼词",
+    "why": "naamkaartje = naam（名字）+ kaartje（小卡片）= 名牌",
+    "meaning": "名牌",
+    "added": true
    }
   ]
  },
@@ -3726,6 +3859,20 @@
     "label": "反义/对比",
     "why": "gaan 是离开/去那边，komen 是朝说话人/这里来；方向相反，应该成对记。",
     "meaning": "来/来自"
+   },
+   {
+    "nl": "uitgaan",
+    "label": "同组拼词",
+    "why": "uitgaan = uit（出）+ gaan（去）= 出去玩",
+    "meaning": "外出娱乐",
+    "added": true
+   },
+   {
+    "nl": "doorgaan",
+    "label": "同组拼词",
+    "why": "doorgaan = door（继续往前）+ gaan（走）= 继续",
+    "meaning": "继续",
+    "added": true
    }
   ]
  },
@@ -3938,6 +4085,34 @@
     "label": "对照",
     "why": "ziek 生病是整个人；pijn 是某个地方疼",
     "meaning": "生病"
+   },
+   {
+    "nl": "buikpijn",
+    "label": "同组拼词",
+    "why": "buikpijn = buik（肚子）+ pijn（疼）",
+    "meaning": "肚子疼",
+    "added": true
+   },
+   {
+    "nl": "hoofdpijn",
+    "label": "同组拼词",
+    "why": "hoofdpijn = hoofd（头）+ pijn（疼）= 头疼",
+    "meaning": "头疼",
+    "added": true
+   },
+   {
+    "nl": "keelpijn",
+    "label": "同组拼词",
+    "why": "keelpijn = keel（喉咙）+ pijn（疼）",
+    "meaning": "喉咙痛",
+    "added": true
+   },
+   {
+    "nl": "pijnstiller",
+    "label": "同组拼词",
+    "why": "pijnstiller = pijn（疼）+ stiller（让它安静的东西）= 止痛药",
+    "meaning": "止痛药",
+    "added": true
    }
   ]
  },
@@ -4110,6 +4285,13 @@
     "label": "反向",
     "why": "生病了 ziekmelden；好了再 beter melden",
     "meaning": "请病假"
+   },
+   {
+    "nl": "beterschap",
+    "label": "同词族",
+    "why": "beterschap 来自 beter（好一点），对病人说 Beterschap! = 早日康复",
+    "meaning": "早日康复",
+    "added": true
    }
   ]
  },
@@ -4286,6 +4468,20 @@
     "label": "同义词",
     "why": "线上词典把 rust 和 pauze 放在近义/同义范围里；先按“意思接近，但语气和场景不同”来对照记。",
     "meaning": "休息"
+   },
+   {
+    "nl": "rusten",
+    "label": "词族联想",
+    "why": "de rust 是休息（名词），rusten 是休息（动词）",
+    "meaning": "休息",
+    "added": true
+   },
+   {
+    "nl": "rustig",
+    "label": "同词族",
+    "why": "rust（安静/休息）+ -ig 变形容词 = rustig（安静的）",
+    "meaning": "安静",
+    "added": true
    }
   ]
  },
@@ -4719,6 +4915,13 @@
     "label": "同组拼词",
     "why": "kleding（衣服）+ kast。",
     "meaning": "衣柜",
+    "added": true
+   },
+   {
+    "nl": "meterkast",
+    "label": "同组拼词",
+    "why": "meterkast = meter（电表）+ kast（柜子）",
+    "meaning": "电表柜",
     "added": true
    }
   ]
@@ -5314,6 +5517,13 @@
     "label": "同义词",
     "why": "线上词典把 stuk 和 kapot 放在近义/同义范围里；先按“意思接近，但语气和场景不同”来对照记。",
     "meaning": "坏了"
+   },
+   {
+    "nl": "werkstuk",
+    "label": "同组拼词",
+    "why": "werkstuk = werk（作业）+ stuk（一份）= 作业报告",
+    "meaning": "作业报告",
+    "added": true
    }
   ]
  },
@@ -6000,6 +6210,13 @@
     "label": "地点",
     "why": "在 kassa 付钱（betalen）",
     "meaning": "收银台"
+   },
+   {
+    "nl": "terugbetalen",
+    "label": "同组拼词",
+    "why": "terugbetalen = terug（回）+ betalen（付）= 把钱付回去",
+    "meaning": "退还/偿还",
+    "added": true
    }
   ]
  },
@@ -6172,6 +6389,34 @@
     "label": "身体位置",
     "why": "hoofd 下面是 keel（喉咙）",
     "meaning": "喉咙"
+   },
+   {
+    "nl": "hoofdpijn",
+    "label": "同组拼词",
+    "why": "hoofdpijn = hoofd（头）+ pijn（疼）= 头疼",
+    "meaning": "头疼",
+    "added": true
+   },
+   {
+    "nl": "hoofdzin",
+    "label": "同组拼词",
+    "why": "hoofdzin = hoofd（主要）+ zin（句子）= 主句",
+    "meaning": "主句",
+    "added": true
+   },
+   {
+    "nl": "hoofdzaak",
+    "label": "同组拼词",
+    "why": "hoofdzaak = hoofd（主要）+ zaak（事）= 要点",
+    "meaning": "要点",
+    "added": true
+   },
+   {
+    "nl": "hoofdgedachte",
+    "label": "同组拼词",
+    "why": "hoofdgedachte = hoofd（主要）+ gedachte（想法）= 主旨",
+    "meaning": "主旨",
+    "added": true
    }
   ]
  },
@@ -6423,6 +6668,13 @@
     "label": "整体-部分",
     "why": "一只 hand 有五根 vinger",
     "meaning": "手指"
+   },
+   {
+    "nl": "handleiding",
+    "label": "同组拼词",
+    "why": "handleiding = hand（手）+ leiding（指导）= 说明书",
+    "meaning": "说明书",
+    "added": true
    }
   ]
  },
@@ -6793,6 +7045,13 @@
     "label": "需要",
     "why": "ziek 生病要多 rusten",
     "meaning": "生病"
+   },
+   {
+    "nl": "rust",
+    "label": "词族联想",
+    "why": "de rust 是休息（名词），rusten 是休息（动词）",
+    "meaning": "休息",
+    "added": true
    }
   ]
  },
@@ -7162,6 +7421,13 @@
     "label": "时间对照",
     "why": "dinsdag 后面接 woensdag，一周顺序会帮你开口。",
     "meaning": "星期三"
+   },
+   {
+    "nl": "dag",
+    "label": "词里小块",
+    "why": "星期几都以 dag 结尾：dinsdag = dins + dag（星期二）",
+    "meaning": "你好/再见/天",
+    "added": true
    }
   ]
  },
@@ -7214,6 +7480,13 @@
     "label": "时间对照",
     "why": "woensdag 后一天是 donderdag。",
     "meaning": "星期四"
+   },
+   {
+    "nl": "dag",
+    "label": "词里小块",
+    "why": "woensdag = woens + dag = 星期三",
+    "meaning": "你好/再见/天",
+    "added": true
    }
   ]
  },
@@ -7267,6 +7540,13 @@
     "label": "时间对照",
     "why": "donderdag 后面是 vrijdag，接近周末。",
     "meaning": "周五"
+   },
+   {
+    "nl": "dag",
+    "label": "词里小块",
+    "why": "donderdag = donder（雷神）+ dag = 星期四",
+    "meaning": "你好/再见/天",
+    "added": true
    }
   ]
  },
@@ -7320,6 +7600,13 @@
     "label": "时间对照",
     "why": "这组按星期顺序记，比只说“都是时间词”更容易回忆。",
     "meaning": "周五"
+   },
+   {
+    "nl": "dag",
+    "label": "词里小块",
+    "why": "zaterdag = zater + dag = 星期六",
+    "meaning": "你好/再见/天",
+    "added": true
    }
   ]
  },
@@ -7446,6 +7733,13 @@
     "label": "同词族",
     "why": "ontbijt/ontbijten 是早餐名词和动作；lunch/lunchen 是午餐，avondeten/diner 是晚餐，maaltijd 是一餐。",
     "meaning": "餐"
+   },
+   {
+    "nl": "ontbijten",
+    "label": "词族联想",
+    "why": "het ontbijt 是早餐（名词），ontbijten 是吃早饭（动词）",
+    "meaning": "吃早饭",
+    "added": true
    }
   ]
  },
@@ -7511,6 +7805,13 @@
     "label": "同词族",
     "why": "ontbijt/ontbijten 是早餐名词和动作；lunch/lunchen 是午餐，avondeten/diner 是晚餐，maaltijd 是一餐。",
     "meaning": "餐"
+   },
+   {
+    "nl": "lunchen",
+    "label": "词族联想",
+    "why": "de lunch 是午餐（名词），lunchen 是吃午饭（动词）",
+    "meaning": "吃午饭",
+    "added": true
    }
   ]
  },
@@ -11731,6 +12032,13 @@
     "label": "同词族",
     "why": "bloeddruk 里就有 bloed，先认 bloed 再记 bloeddruk",
     "meaning": "血压"
+   },
+   {
+    "nl": "bloedonderzoek",
+    "label": "同组拼词",
+    "why": "bloedonderzoek = bloed（血）+ onderzoek（检查）= 验血",
+    "meaning": "验血",
+    "added": true
    }
   ]
  },
@@ -13560,6 +13868,13 @@
     "label": "系列关系",
     "why": "按动作顺序记：eerst 先做，daarna 之后做，meteen 马上做，straks 稍后做。",
     "meaning": "更早"
+   },
+   {
+    "nl": "daar",
+    "label": "词里小块",
+    "why": "daarna = daar（那）+ na（之后）= 那之后",
+    "meaning": "那里",
+    "added": true
    }
   ]
  },
@@ -13678,6 +13993,13 @@
     "label": "同词族",
     "why": "laatst 和 laatste 都带着 laatst（最近 / 最后）这块意思，像一组亲戚词。",
     "meaning": "最后"
+   },
+   {
+    "nl": "laat",
+    "label": "同词族",
+    "why": "laat（晚）→ laatst（最晚 = 最近/最后）",
+    "meaning": "晚",
+    "added": true
    }
   ]
  },
@@ -14320,6 +14642,13 @@
     "label": "升级",
     "why": "bezoek 是来访；住下过夜就是 logeren",
     "meaning": "借宿"
+   },
+   {
+    "nl": "museumbezoek",
+    "label": "同组拼词",
+    "why": "museumbezoek = museum（博物馆）+ bezoek（参观）",
+    "meaning": "参观博物馆",
+    "added": true
    }
   ]
  },
@@ -14448,6 +14777,13 @@
     "label": "常用搭配",
     "why": "iemand uitnodigen voor een vakantie",
     "meaning": "假期"
+   },
+   {
+    "nl": "uit",
+    "label": "词里小块",
+    "why": "uitnodigen 里有 uit（出）：发出邀请",
+    "meaning": "从/来自",
+    "added": true
    }
   ]
  },
@@ -15383,6 +15719,13 @@
     "label": "对照/一对",
     "why": "baby 是很小的 kind",
     "meaning": "婴儿"
+   },
+   {
+    "nl": "kleinkind",
+    "label": "同组拼词",
+    "why": "kleinkind = klein（小）+ kind（孩子）= 孙辈",
+    "meaning": "孙辈",
+    "added": true
    }
   ]
  },
@@ -15597,6 +15940,20 @@
     "label": "同义词",
     "why": "werk 是工作这件事/工作内容，baan 更像一个职位/一份工作；求职语境里常互通但角度不同。",
     "meaning": "工作"
+   },
+   {
+    "nl": "werkdag",
+    "label": "同组拼词",
+    "why": "werkdag = werk（工作）+ dag（天）",
+    "meaning": "工作日",
+    "added": true
+   },
+   {
+    "nl": "huiswerk",
+    "label": "同组拼词",
+    "why": "huiswerk = huis（家）+ werk（工作）= 带回家做的 = 作业",
+    "meaning": "作业",
+    "added": true
    }
   ]
  },
@@ -15662,6 +16019,20 @@
     "label": "同词族",
     "why": "school 和 schoolvakantie 都带着 school（学校）这块意思，像一组亲戚词。",
     "meaning": "学校假期"
+   },
+   {
+    "nl": "basisschool",
+    "label": "同组拼词",
+    "why": "basisschool = basis（基础）+ school（学校）= 小学",
+    "meaning": "小学",
+    "added": true
+   },
+   {
+    "nl": "taalschool",
+    "label": "同组拼词",
+    "why": "taalschool = taal（语言）+ school（学校）",
+    "meaning": "语言学校",
+    "added": true
    }
   ]
  },
@@ -15928,6 +16299,20 @@
     "label": "整体-部分",
     "why": "adres = straat + huisnummer + postcode + plaats",
     "meaning": "门牌号"
+   },
+   {
+    "nl": "postadres",
+    "label": "同组拼词",
+    "why": "postadres = post（邮件）+ adres（地址），收信用的地址",
+    "meaning": "通讯地址",
+    "added": true
+   },
+   {
+    "nl": "e-mailadres",
+    "label": "同组拼词",
+    "why": "e-mailadres = e-mail（邮件）+ adres（地址）",
+    "meaning": "邮箱地址",
+    "added": true
    }
   ]
  },
@@ -16411,6 +16796,13 @@
     "why": "下 regen 要带 paraplu。",
     "meaning": "雨伞",
     "added": true
+   },
+   {
+    "nl": "regenbui",
+    "label": "同组拼词",
+    "why": "regenbui = regen（雨）+ bui（一阵）= 阵雨",
+    "meaning": "阵雨",
+    "added": true
    }
   ]
  },
@@ -16565,6 +16957,13 @@
     "label": "反义/对比",
     "why": "warm 和 koud 是明确的反义/对比关系，适合成对记。",
     "meaning": "冷"
+   },
+   {
+    "nl": "warmte",
+    "label": "同词族",
+    "why": "warm（热的）+ -te 变名词 = warmte（热量）",
+    "meaning": "热",
+    "added": true
    }
   ]
  },
@@ -16997,6 +17396,20 @@
     "label": "同词族",
     "why": "werk 是工作核心；werken 是做工作，werkplek/werkervaring/werkkleding/samenwerken/inwerken 都沿着工作线扩展。",
     "meaning": "工作经验"
+   },
+   {
+    "nl": "inwerken",
+    "label": "同组拼词",
+    "why": "inwerken = in（进）+ werken（工作）= 带新人进入工作 = 培训上岗",
+    "meaning": "培训上岗",
+    "added": true
+   },
+   {
+    "nl": "samenwerken",
+    "label": "同组拼词",
+    "why": "samenwerken = samen（一起）+ werken（工作）= 合作",
+    "meaning": "合作",
+    "added": true
    }
   ]
  },
@@ -17136,6 +17549,13 @@
     "label": "常用搭配",
     "why": "先 wakker worden，再 opstaan。",
     "meaning": "醒着",
+    "added": true
+   },
+   {
+    "nl": "staan",
+    "label": "词里小块",
+    "why": "opstaan = op（向上）+ staan（站）= 起床",
+    "meaning": "站",
     "added": true
    }
   ]
@@ -17562,6 +17982,13 @@
     "label": "整体-部分",
     "why": "adres 的第一行就是 straat + huisnummer",
     "meaning": "地址"
+   },
+   {
+    "nl": "milieustraat",
+    "label": "同组拼词",
+    "why": "milieustraat = milieu（环境）+ straat（街），扔大件垃圾的回收站",
+    "meaning": "垃圾回收站",
+    "added": true
    }
   ]
  },
@@ -17604,6 +18031,13 @@
     "label": "同词族",
     "why": "plein 和 pleincentrum 都带着 plein（广场 / 空地）这块意思，像一组亲戚词。",
     "meaning": "中心广场"
+   },
+   {
+    "nl": "schoolplein",
+    "label": "同组拼词",
+    "why": "schoolplein = school（学校）+ plein（广场）= 校园操场",
+    "meaning": "校园操场",
+    "added": true
    }
   ]
  },
@@ -17663,6 +18097,13 @@
     "label": "系列关系",
     "why": "位置词：naast（旁边）、tegenover（对面）。",
     "meaning": "对面",
+    "added": true
+   },
+   {
+    "nl": "daarnaast",
+    "label": "同组拼词",
+    "why": "daarnaast = daar（那）+ naast（旁边）= 除此之外",
+    "meaning": "此外",
     "added": true
    }
   ]
@@ -18250,6 +18691,13 @@
     "label": "同词族",
     "why": "informatie 和 informatiebrief 都带着 informatie（信息）这块意思，像一组亲戚词。",
     "meaning": "信息信"
+   },
+   {
+    "nl": "informatiepunt",
+    "label": "同组拼词",
+    "why": "informatiepunt = informatie（信息）+ punt（点）",
+    "meaning": "信息点",
+    "added": true
    }
   ]
  },
@@ -18362,6 +18810,34 @@
     "label": "常用搭配",
     "why": "een zin zeggen = 说一句话",
     "meaning": "说"
+   },
+   {
+    "nl": "bijzin",
+    "label": "同组拼词",
+    "why": "bijzin = bij（附加）+ zin（句子）= 从句",
+    "meaning": "从句",
+    "added": true
+   },
+   {
+    "nl": "hoofdzin",
+    "label": "同组拼词",
+    "why": "hoofdzin = hoofd（主要）+ zin（句子）= 主句",
+    "meaning": "主句",
+    "added": true
+   },
+   {
+    "nl": "zinsbouw",
+    "label": "同组拼词",
+    "why": "zinsbouw = zin（句子）+ s + bouw（结构）",
+    "meaning": "句子结构",
+    "added": true
+   },
+   {
+    "nl": "zinsvolgorde",
+    "label": "同组拼词",
+    "why": "zinsvolgorde = zin（句子）+ s + volgorde（顺序）= 语序",
+    "meaning": "语序",
+    "added": true
    }
   ]
  },
@@ -18426,6 +18902,27 @@
     "label": "常用搭配",
     "why": "词卡里就有这个搭配：de tekst lezen",
     "meaning": "读"
+   },
+   {
+    "nl": "leestekst",
+    "label": "同组拼词",
+    "why": "leestekst = lees（读）+ tekst（文本）",
+    "meaning": "阅读文本",
+    "added": true
+   },
+   {
+    "nl": "lesboektekst",
+    "label": "同组拼词",
+    "why": "lesboektekst = les（课）+ boek（书）+ tekst（文本）",
+    "meaning": "教材文本",
+    "added": true
+   },
+   {
+    "nl": "luistertekst",
+    "label": "同组拼词",
+    "why": "luistertekst = luister（听）+ tekst（文本）",
+    "meaning": "听力文本",
+    "added": true
    }
   ]
  },
@@ -18480,6 +18977,34 @@
     "label": "对照",
     "why": "gesprek 是说话；sturen 是发消息",
     "meaning": "发送"
+   },
+   {
+    "nl": "oudergesprek",
+    "label": "同组拼词",
+    "why": "oudergesprek = ouder（家长）+ gesprek（谈话）",
+    "meaning": "家长会谈",
+    "added": true
+   },
+   {
+    "nl": "intakegesprek",
+    "label": "同组拼词",
+    "why": "intakegesprek = intake（入门）+ gesprek（谈话）= 初次面谈",
+    "meaning": "初次面谈",
+    "added": true
+   },
+   {
+    "nl": "klantgesprek",
+    "label": "同组拼词",
+    "why": "klantgesprek = klant（客户）+ gesprek（谈话）",
+    "meaning": "客户谈话",
+    "added": true
+   },
+   {
+    "nl": "sollicitatiegesprek",
+    "label": "同组拼词",
+    "why": "sollicitatiegesprek = sollicitatie（求职）+ gesprek（谈话）= 面试",
+    "meaning": "求职面试",
+    "added": true
    }
   ]
  },
@@ -20330,6 +20855,20 @@
     "label": "同词族",
     "why": "centrum 和 buurtcentrum 都带着 centrum（中心）这块意思，像一组亲戚词。",
     "meaning": "社区中心"
+   },
+   {
+    "nl": "pleincentrum",
+    "label": "同组拼词",
+    "why": "pleincentrum = plein（广场）+ centrum（中心）",
+    "meaning": "中心广场",
+    "added": true
+   },
+   {
+    "nl": "gezondheidscentrum",
+    "label": "同组拼词",
+    "why": "gezondheidscentrum = gezondheid（健康）+ s + centrum（中心）",
+    "meaning": "健康中心",
+    "added": true
    }
   ]
  },
@@ -20715,6 +21254,13 @@
     "label": "词里小块",
     "why": "uitgang 里能看见 gang 这一小块，意思是“走廊”。先抓住这块，再记整词。",
     "meaning": "走廊"
+   },
+   {
+    "nl": "nooduitgang",
+    "label": "同组拼词",
+    "why": "nooduitgang = nood（紧急）+ uitgang（出口）",
+    "meaning": "紧急出口",
+    "added": true
    }
   ]
  },
@@ -21004,6 +21550,13 @@
     "label": "问答",
     "why": "问 Hoe vaak?（多久一次）可以答 altijd",
     "meaning": "多频繁"
+   },
+   {
+    "nl": "tijd",
+    "label": "词里小块",
+    "why": "altijd = al（所有）+ tijd（时间）= 所有时间 = 总是",
+    "meaning": "时间",
+    "added": true
    }
   ]
  },
@@ -21938,6 +22491,27 @@
     "why": "les + geven：给课，就是教。",
     "meaning": "教课",
     "added": true
+   },
+   {
+    "nl": "gymles",
+    "label": "同组拼词",
+    "why": "gymles = gym（体操）+ les（课）= 体育课",
+    "meaning": "体育课",
+    "added": true
+   },
+   {
+    "nl": "zwemles",
+    "label": "同组拼词",
+    "why": "zwemles = zwem（游泳）+ les（课）",
+    "meaning": "游泳课",
+    "added": true
+   },
+   {
+    "nl": "lesboektekst",
+    "label": "同组拼词",
+    "why": "lesboektekst = les（课）+ boek（书）+ tekst（文本）",
+    "meaning": "教材文本",
+    "added": true
    }
   ]
  },
@@ -22062,6 +22636,13 @@
     "label": "常用搭配",
     "why": "een cursus op A1-niveau",
     "meaning": "水平/等级"
+   },
+   {
+    "nl": "taalcursus",
+    "label": "同组拼词",
+    "why": "taalcursus = taal（语言）+ cursus（课程）",
+    "meaning": "语言课程",
+    "added": true
    }
   ]
  },
@@ -22772,6 +23353,13 @@
     "label": "易混词",
     "why": "denken 是认为，不等于确定知道。",
     "meaning": "知道"
+   },
+   {
+    "nl": "meedenken",
+    "label": "同组拼词",
+    "why": "meedenken = mee（一起）+ denken（想）",
+    "meaning": "一起想办法",
+    "added": true
    }
   ]
  },
@@ -22832,6 +23420,13 @@
     "label": "词里小块",
     "why": "mee + nemen：一起拿走。",
     "meaning": "一起",
+    "added": true
+   },
+   {
+    "nl": "nemen",
+    "label": "词里小块",
+    "why": "meenemen = mee（一起）+ nemen（拿）= 带上",
+    "meaning": "拿/买",
     "added": true
    }
   ]
@@ -22979,6 +23574,13 @@
     "label": "反义/对比",
     "why": "rustig 和 druk 是场景状态对比。",
     "meaning": "忙"
+   },
+   {
+    "nl": "rust",
+    "label": "同词族",
+    "why": "rust（安静/休息）+ -ig 变形容词 = rustig（安静的）",
+    "meaning": "休息",
+    "added": true
    }
   ]
  },
@@ -23097,6 +23699,13 @@
     "nl": "dus",
     "label": "对照/一对",
     "why": "同义：都是“所以”，后面都接动词在前：Daarom/Dus ga ik…"
+   },
+   {
+    "nl": "daar",
+    "label": "词里小块",
+    "why": "daarom = daar（那）+ om（为了）= 因为那个 = 所以",
+    "meaning": "那里",
+    "added": true
    }
   ]
  },
@@ -23573,6 +24182,27 @@
     "label": "同词族",
     "why": "buurt 和 buurtbewoner 都带着 buurt（街区 / 邻里）这块意思，像一组亲戚词。",
     "meaning": "居民"
+   },
+   {
+    "nl": "buurtkrant",
+    "label": "同组拼词",
+    "why": "buurtkrant = buurt（社区）+ krant（报纸）",
+    "meaning": "社区报",
+    "added": true
+   },
+   {
+    "nl": "buurtgenoot",
+    "label": "同组拼词",
+    "why": "buurtgenoot = buurt（社区）+ genoot（同伴）= 街坊",
+    "meaning": "邻里/街坊",
+    "added": true
+   },
+   {
+    "nl": "buurtbemiddeling",
+    "label": "同组拼词",
+    "why": "buurtbemiddeling = buurt（社区）+ bemiddeling（调解）",
+    "meaning": "邻里调解",
+    "added": true
    }
   ]
  },
@@ -25183,6 +25813,20 @@
     "label": "同义词",
     "why": "线上词典把 bak 和 container 放在近义/同义范围里；先按“意思接近，但语气和场景不同”来对照记。",
     "meaning": "容器/垃圾桶"
+   },
+   {
+    "nl": "glasbak",
+    "label": "同组拼词",
+    "why": "glasbak = glas（玻璃）+ bak（箱），扔玻璃瓶的回收箱",
+    "meaning": "玻璃回收箱",
+    "added": true
+   },
+   {
+    "nl": "papierbak",
+    "label": "同组拼词",
+    "why": "papierbak = papier（纸）+ bak（箱），扔纸的回收箱",
+    "meaning": "纸类回收箱",
+    "added": true
    }
   ]
  },
@@ -26831,6 +27475,13 @@
     "why": "museum 里看 kunst。",
     "meaning": "艺术",
     "added": true
+   },
+   {
+    "nl": "museumbezoek",
+    "label": "同组拼词",
+    "why": "museumbezoek = museum（博物馆）+ bezoek（参观）",
+    "meaning": "参观博物馆",
+    "added": true
    }
   ]
  },
@@ -27818,6 +28469,13 @@
     "label": "同义词",
     "why": "proberen 是尝试，passen 是试穿/合适；买衣服时 passen 是一种具体的 proberen。",
     "meaning": "尝试"
+   },
+   {
+    "nl": "aanpassen",
+    "label": "同组拼词",
+    "why": "aanpassen = aan + passen（合适）= 调整到合适",
+    "meaning": "调整",
+    "added": true
    }
   ]
  },
@@ -27955,6 +28613,13 @@
     "label": "先后顺序",
     "why": "一天的顺序：opstaan → douchen → aankleden → ontbijten → … → lunchen",
     "meaning": "吃早饭"
+   },
+   {
+    "nl": "trekken",
+    "label": "词里小块",
+    "why": "aantrekken = aan + trekken（拉）= 把衣服拉上身 = 穿上",
+    "meaning": "拉",
+    "added": true
    }
   ]
  },
@@ -28027,6 +28692,13 @@
     "label": "先后",
     "why": "先 uittrekken 脱衣服，再 douchen",
     "meaning": "洗澡"
+   },
+   {
+    "nl": "trekken",
+    "label": "词里小块",
+    "why": "uittrekken = uit（出）+ trekken（拉）= 把衣服拉下来 = 脱下",
+    "meaning": "拉",
+    "added": true
    }
   ]
  },
@@ -28088,6 +28760,13 @@
     "label": "同词族",
     "why": "af + drogen：擦干。",
     "meaning": "擦干",
+    "added": true
+   },
+   {
+    "nl": "droogte",
+    "label": "同词族",
+    "why": "droog（干的）+ -te 变名词 = droogte（干旱）",
+    "meaning": "干旱",
     "added": true
    }
   ]
@@ -28195,6 +28874,20 @@
     "label": "反向",
     "why": "brengen 送过去 ↔ halen 取回来：kinderen naar school brengen / van school halen",
     "meaning": "带来/送"
+   },
+   {
+    "nl": "herhalen",
+    "label": "同词族",
+    "why": "herhalen = her-（再）+ halen（拿）= 再拿一遍 = 重复",
+    "meaning": "重复",
+    "added": true
+   },
+   {
+    "nl": "afhalen",
+    "label": "同组拼词",
+    "why": "afhalen = af + halen（取）= 自己去取",
+    "meaning": "自取",
+    "added": true
    }
   ]
  },
@@ -28301,6 +28994,20 @@
     "label": "同义词",
     "why": "线上词典把 leggen 和 zetten 放在近义/同义范围里；先按“意思接近，但语气和场景不同”来对照记。",
     "meaning": "放置"
+   },
+   {
+    "nl": "uitleggen",
+    "label": "同组拼词",
+    "why": "uitleggen = uit（出）+ leggen（放），把事情摆出来 = 解释",
+    "meaning": "解释",
+    "added": true
+   },
+   {
+    "nl": "overleggen",
+    "label": "同组拼词",
+    "why": "overleggen = over + leggen（放），把事情摊开放到桌上 = 商量",
+    "meaning": "商量",
+    "added": true
    }
   ]
  },
@@ -28559,6 +29266,20 @@
     "label": "常用搭配",
     "why": "zalf gebruiken = 抹药膏",
     "meaning": "药膏"
+   },
+   {
+    "nl": "gebruik",
+    "label": "词族联想",
+    "why": "het gebruik 是用法（名词），gebruiken 是使用（动词）",
+    "meaning": "使用",
+    "added": true
+   },
+   {
+    "nl": "hergebruiken",
+    "label": "同词族",
+    "why": "hergebruiken = her-（再）+ gebruiken（使用）= 重复使用",
+    "meaning": "重复使用",
+    "added": true
    }
   ]
  },
@@ -28675,6 +29396,13 @@
     "label": "反义/对比",
     "why": "hoog 和 laag 是明确的反义/对比关系，适合成对记。",
     "meaning": "低的"
+   },
+   {
+    "nl": "omhoog",
+    "label": "同组拼词",
+    "why": "omhoog = om + hoog（高）= 向上",
+    "meaning": "向上",
+    "added": true
    }
   ]
  },
@@ -28717,6 +29445,13 @@
     "label": "反义/对比",
     "why": "laag 和 hoog 是明确的反义/对比关系，适合成对记。",
     "meaning": "高的"
+   },
+   {
+    "nl": "omlaag",
+    "label": "同组拼词",
+    "why": "omlaag = om + laag（低）= 向下，和 omhoog 相对",
+    "meaning": "向下",
+    "added": true
    }
   ]
  },
@@ -28809,6 +29544,20 @@
     "label": "反义/对比",
     "why": "kort 和 lang 是明确的反义/对比关系，适合成对记。",
     "meaning": "长的/高的"
+   },
+   {
+    "nl": "korting",
+    "label": "同词族",
+    "why": "korting 来自 kort（短）：价格被“剪短” = 折扣",
+    "meaning": "折扣",
+    "added": true
+   },
+   {
+    "nl": "kortom",
+    "label": "同组拼词",
+    "why": "kortom = kort（短）+ om = 简短地说 = 总之",
+    "meaning": "总之",
+    "added": true
    }
   ]
  },
@@ -29081,6 +29830,20 @@
     "label": "用途",
     "why": "用 zeep 洗 schoon",
     "meaning": "肥皂"
+   },
+   {
+    "nl": "schoonmaken",
+    "label": "同组拼词",
+    "why": "schoonmaken = schoon（干净）+ maken（做）= 打扫",
+    "meaning": "打扫",
+    "added": true
+   },
+   {
+    "nl": "schoonmaak",
+    "label": "同组拼词",
+    "why": "schoonmaak = schoon（干净）+ maak（做）= 清洁",
+    "meaning": "清洁",
+    "added": true
    }
   ]
  },
@@ -29979,6 +30742,20 @@
     "why": "toets 也是“按键”：toetsen + bord。",
     "meaning": "键盘",
     "added": true
+   },
+   {
+    "nl": "oefentoets",
+    "label": "同组拼词",
+    "why": "oefentoets = oefen（练习）+ toets（测试）",
+    "meaning": "练习测试",
+    "added": true
+   },
+   {
+    "nl": "intaketoets",
+    "label": "同组拼词",
+    "why": "intaketoets = intake（入学）+ toets（测试）",
+    "meaning": "入学测试",
+    "added": true
    }
   ]
  },
@@ -30033,6 +30810,13 @@
     "label": "同词族",
     "why": "examen 和 examenvoorbereiding 都带着 examen（考试）这块意思，像一组亲戚词。",
     "meaning": "考试准备"
+   },
+   {
+    "nl": "praktijkexamen",
+    "label": "同组拼词",
+    "why": "praktijkexamen = praktijk（实操）+ examen（考试）",
+    "meaning": "实操考试",
+    "added": true
    }
   ]
  },
@@ -30155,6 +30939,41 @@
     "why": "opdracht + gever（给的人）。",
     "meaning": "委托人",
     "added": true
+   },
+   {
+    "nl": "oefenopdracht",
+    "label": "同组拼词",
+    "why": "oefenopdracht = oefen（练习）+ opdracht（任务）",
+    "meaning": "练习任务",
+    "added": true
+   },
+   {
+    "nl": "spreekopdracht",
+    "label": "同组拼词",
+    "why": "spreekopdracht = spreek（说）+ opdracht（任务）",
+    "meaning": "口语任务",
+    "added": true
+   },
+   {
+    "nl": "schrijfopdracht",
+    "label": "同组拼词",
+    "why": "schrijfopdracht = schrijf（写）+ opdracht（任务）",
+    "meaning": "写作任务",
+    "added": true
+   },
+   {
+    "nl": "huiswerkopdracht",
+    "label": "同组拼词",
+    "why": "huiswerkopdracht = huiswerk（作业）+ opdracht（任务）",
+    "meaning": "家庭作业任务",
+    "added": true
+   },
+   {
+    "nl": "praktijkopdracht",
+    "label": "同组拼词",
+    "why": "praktijkopdracht = praktijk（实践）+ opdracht（任务）",
+    "meaning": "实践任务",
+    "added": true
    }
   ]
  },
@@ -30222,6 +31041,13 @@
     "label": "易混词",
     "why": "groep 也指小学年级：groep 3。",
     "meaning": "班级",
+    "added": true
+   },
+   {
+    "nl": "woordgroep",
+    "label": "同组拼词",
+    "why": "woordgroep = woord（词）+ groep（组）= 词组",
+    "meaning": "词组",
     "added": true
    }
   ]
@@ -30399,6 +31225,34 @@
     "label": "上下级",
     "why": "leiding 管 winkelmedewerker",
     "meaning": "店员"
+   },
+   {
+    "nl": "omleiding",
+    "label": "同组拼词",
+    "why": "omleiding = om（绕）+ leiding（引导）= 绕行",
+    "meaning": "绕行",
+    "added": true
+   },
+   {
+    "nl": "inleiding",
+    "label": "同组拼词",
+    "why": "inleiding = in（进）+ leiding（引导）= 引言",
+    "meaning": "开头/引言",
+    "added": true
+   },
+   {
+    "nl": "opleiding",
+    "label": "同组拼词",
+    "why": "opleiding = op + leiding（带领）= 教育/培训",
+    "meaning": "教育/培训",
+    "added": true
+   },
+   {
+    "nl": "begeleiding",
+    "label": "同词族",
+    "why": "begeleiding = be- + geleiding，里面有 leiding（带领）= 陪同/指导",
+    "meaning": "陪同/指导",
+    "added": true
    }
   ]
  },
@@ -31295,6 +32149,20 @@
     "why": "词卡里就有：op vakantie gaan。",
     "meaning": "去度假",
     "added": true
+   },
+   {
+    "nl": "schoolvakantie",
+    "label": "同组拼词",
+    "why": "schoolvakantie = school（学校）+ vakantie（假期）",
+    "meaning": "学校假期",
+    "added": true
+   },
+   {
+    "nl": "vakantiegeld",
+    "label": "同组拼词",
+    "why": "vakantiegeld = vakantie（假期）+ geld（钱）",
+    "meaning": "假期津贴",
+    "added": true
    }
   ]
  },
@@ -31379,6 +32247,27 @@
     "label": "反义/对比",
     "why": "trekken 是拉，duwen 是推，公共标识里常成对出现。",
     "meaning": "推"
+   },
+   {
+    "nl": "aantrekken",
+    "label": "同组拼词",
+    "why": "aantrekken = aan + trekken（拉）= 把衣服拉上身 = 穿上",
+    "meaning": "穿上",
+    "added": true
+   },
+   {
+    "nl": "uittrekken",
+    "label": "同组拼词",
+    "why": "uittrekken = uit（出）+ trekken（拉）= 把衣服拉下来 = 脱下",
+    "meaning": "脱下",
+    "added": true
+   },
+   {
+    "nl": "vertrekken",
+    "label": "同词族",
+    "why": "vertrekken = ver- + trekken（拉），拉走 = 出发",
+    "meaning": "出发",
+    "added": true
    }
   ]
  },
@@ -31575,6 +32464,13 @@
     "why": "把 vies 的变 schoon。",
     "meaning": "脏的",
     "added": true
+   },
+   {
+    "nl": "maken",
+    "label": "词里小块",
+    "why": "schoonmaken = schoon（干净）+ maken（做）= 打扫",
+    "meaning": "做",
+    "added": true
    }
   ]
  },
@@ -31685,6 +32581,13 @@
     "label": "同词族",
     "why": "af + wassen = 洗碗",
     "meaning": "洗"
+   },
+   {
+    "nl": "afwas",
+    "label": "词族联想",
+    "why": "de afwas 是要洗的碗（名词），afwassen 是洗碗这个动作",
+    "meaning": "洗碗",
+    "added": true
    }
   ]
  },
@@ -32237,6 +33140,13 @@
     "label": "反义",
     "why": "aanzetten 打开 ↔ uitzetten 关掉",
     "meaning": "关闭设备"
+   },
+   {
+    "nl": "zetten",
+    "label": "词里小块",
+    "why": "aanzetten = aan（开着）+ zetten（放）= 打开设备",
+    "meaning": "放置",
+    "added": true
    }
   ]
  },
@@ -32297,6 +33207,13 @@
     "label": "同词族",
     "why": "aan/uit 这组常做开/关、穿上/脱下的方向提示；aanzetten/uitzetten 是开关设备，aantrekken/uittrekken 是穿脱衣物。",
     "meaning": "穿上"
+   },
+   {
+    "nl": "zetten",
+    "label": "词里小块",
+    "why": "uitzetten = uit（关着）+ zetten（放）= 关掉设备",
+    "meaning": "放置",
+    "added": true
    }
   ]
  },
@@ -34297,6 +35214,13 @@
     "label": "操作",
     "why": "在 menu 里选，跳到别的 pagina",
     "meaning": "菜单"
+   },
+   {
+    "nl": "gemeentepagina",
+    "label": "同组拼词",
+    "why": "gemeentepagina = gemeente（市政）+ pagina（页面）",
+    "meaning": "市政页面",
+    "added": true
    }
   ]
  },
@@ -34547,6 +35471,13 @@
     "why": "有 geluid ↔ stil。",
     "meaning": "安静的",
     "added": true
+   },
+   {
+    "nl": "geluidsoverlast",
+    "label": "同组拼词",
+    "why": "geluidsoverlast = geluid（声音）+ s + overlast（扰民）",
+    "meaning": "噪音扰民",
+    "added": true
    }
   ]
  },
@@ -34587,6 +35518,20 @@
     "label": "同词族",
     "why": "beeld 是画面/图像，beeldfragment 是视频或听力材料里的片段。",
     "meaning": "视频片段"
+   },
+   {
+    "nl": "voorbeeld",
+    "label": "同组拼词",
+    "why": "voorbeeld = voor（前面）+ beeld（图像），摆在前面给你看的样子 = 例子",
+    "meaning": "例子",
+    "added": true
+   },
+   {
+    "nl": "bijvoorbeeld",
+    "label": "同组拼词",
+    "why": "bijvoorbeeld = bij（在）+ voorbeeld（例子），“举个例子”",
+    "meaning": "例如",
+    "added": true
    }
   ]
  },
@@ -34651,6 +35596,13 @@
     "label": "流程",
     "why": "用 wachtwoord 登录，用完 uitloggen",
     "meaning": "密码"
+   },
+   {
+    "nl": "uit",
+    "label": "词里小块",
+    "why": "uitloggen = uit（出）+ loggen（登录）= 退出登录",
+    "meaning": "从/来自",
+    "added": true
    }
   ]
  },
@@ -34752,6 +35704,20 @@
     "label": "同组拼词",
     "why": "kilo + meter。",
     "meaning": "公里",
+    "added": true
+   },
+   {
+    "nl": "meterkast",
+    "label": "同组拼词",
+    "why": "meterkast = meter（电表）+ kast（柜子）",
+    "meaning": "电表柜",
+    "added": true
+   },
+   {
+    "nl": "meterstand",
+    "label": "同组拼词",
+    "why": "meterstand = meter（表）+ stand（读数）",
+    "meaning": "表读数",
     "added": true
    }
   ]
@@ -35062,6 +36028,13 @@
     "label": "系列关系",
     "why": "tweede 和 laatste 都在“第几个/最后一个”的顺序线上。",
     "meaning": "最后"
+   },
+   {
+    "nl": "twee",
+    "label": "同词族",
+    "why": "twee（二）+ -de = tweede（第二）",
+    "meaning": "二",
+    "added": true
    }
   ]
  },
@@ -35158,6 +36131,13 @@
     "label": "系列关系",
     "why": "laatste 和 derde 都在“第几个/最后一个”的顺序线上。",
     "meaning": "第三"
+   },
+   {
+    "nl": "laat",
+    "label": "同词族",
+    "why": "laat（晚）→ laatste（最晚的 = 最后一个）",
+    "meaning": "晚",
+    "added": true
    }
   ]
  },
@@ -35262,6 +36242,13 @@
     "label": "对照",
     "why": "links 是左边；rechtsaf 是向右转",
     "meaning": "左边"
+   },
+   {
+    "nl": "rechts",
+    "label": "词里小块",
+    "why": "rechtsaf = rechts（右）+ af = 向右转",
+    "meaning": "右边",
+    "added": true
    }
   ]
  },
@@ -35302,6 +36289,13 @@
     "label": "反义/对比",
     "why": "omhoog 和 omlaag 是明确的反义/对比关系，适合成对记。",
     "meaning": "向下"
+   },
+   {
+    "nl": "hoog",
+    "label": "词里小块",
+    "why": "omhoog = om + hoog（高）= 向上",
+    "meaning": "高的",
+    "added": true
    }
   ]
  },
@@ -35342,6 +36336,13 @@
     "label": "反义/对比",
     "why": "omlaag 和 omhoog 是明确的反义/对比关系，适合成对记。",
     "meaning": "向上"
+   },
+   {
+    "nl": "laag",
+    "label": "词里小块",
+    "why": "omlaag = om + laag（低）= 向下，和 omhoog 相对",
+    "meaning": "低的",
+    "added": true
    }
   ]
  },
@@ -35440,6 +36441,41 @@
     "label": "同词族",
     "why": "terug 是“回去/回来/退回”这块；terugkomen/terugbellen/terugbetalen/terugbrengen/teruggave 都沿着 terug 扩展。",
     "meaning": "回电话"
+   },
+   {
+    "nl": "terugbetalen",
+    "label": "同组拼词",
+    "why": "terugbetalen = terug（回）+ betalen（付）",
+    "meaning": "退还/偿还",
+    "added": true
+   },
+   {
+    "nl": "terugstorten",
+    "label": "同组拼词",
+    "why": "terugstorten = terug（回）+ storten（汇款）= 退款到账户",
+    "meaning": "退回款项",
+    "added": true
+   },
+   {
+    "nl": "terugbetaling",
+    "label": "同组拼词",
+    "why": "terugbetaling = terug（回）+ betaling（付款）= 退款",
+    "meaning": "退款/退还",
+    "added": true
+   },
+   {
+    "nl": "terugbelverzoek",
+    "label": "同组拼词",
+    "why": "terugbelverzoek = terug（回）+ bel（打电话）+ verzoek（请求）= 请对方回电",
+    "meaning": "回电请求",
+    "added": true
+   },
+   {
+    "nl": "teruggave",
+    "label": "同组拼词",
+    "why": "teruggave = terug（回）+ gave（给），税务局还给你的钱 = 退税",
+    "meaning": "退税",
+    "added": true
    }
   ]
  },
@@ -35612,6 +36648,27 @@
     "label": "常用搭配",
     "why": "aan het bureau op een stoel zitten。",
     "meaning": "椅子",
+    "added": true
+   },
+   {
+    "nl": "politiebureau",
+    "label": "同组拼词",
+    "why": "politiebureau = politie（警察）+ bureau（办公处）= 警察局",
+    "meaning": "警察局",
+    "added": true
+   },
+   {
+    "nl": "uitzendbureau",
+    "label": "同组拼词",
+    "why": "uitzendbureau = uitzend（派出去）+ bureau（办公处）= 派遣公司",
+    "meaning": "派遣公司",
+    "added": true
+   },
+   {
+    "nl": "consultatiebureau",
+    "label": "同组拼词",
+    "why": "consultatiebureau = consultatie（咨询）+ bureau（办公处），给小孩做体检的地方",
+    "meaning": "儿童保健中心",
     "added": true
    }
   ]
@@ -36069,6 +37126,13 @@
     "label": "反义/对比",
     "why": "handig 和 lastig 是明确的反义/对比关系，适合成对记。",
     "meaning": "麻烦的"
+   },
+   {
+    "nl": "hand",
+    "label": "同词族",
+    "why": "handig 来自 hand（手）：顺手的 = 方便的",
+    "meaning": "手",
+    "added": true
    }
   ]
  },
@@ -36492,6 +37556,13 @@
     "label": "常用搭配",
     "why": "eten klaarmaken = 做饭。",
     "meaning": "饭",
+    "added": true
+   },
+   {
+    "nl": "maken",
+    "label": "词里小块",
+    "why": "klaarmaken = klaar（准备好）+ maken（做）",
+    "meaning": "做",
     "added": true
    }
   ]
@@ -37003,6 +38074,13 @@
     "label": "同义词",
     "why": "线上词典把 persoon 和 mens 放在近义/同义范围里；先按“意思接近，但语气和场景不同”来对照记。",
     "meaning": "人"
+   },
+   {
+    "nl": "contactpersoon",
+    "label": "同组拼词",
+    "why": "contactpersoon = contact（联系）+ persoon（人）= 联系人",
+    "meaning": "联系人",
+    "added": true
    }
   ]
  },
@@ -37103,6 +38181,13 @@
     "label": "邻国",
     "why": "België 在 Nederland 南边，北部也说荷兰语",
     "meaning": "比利时"
+   },
+   {
+    "nl": "land",
+    "label": "词里小块",
+    "why": "Nederland = neder（低）+ land（地）= 低地国家",
+    "meaning": "国家",
+    "added": true
    }
   ]
  },

@@ -504,6 +504,13 @@
     "label": "系列关系",
     "why": "naam 和 geboorteplaats 都是表格/自我介绍里的个人信息项，按姓名、年龄、出生日期、国籍这些栏目一起认。",
     "meaning": "出生地"
+   },
+   {
+    "nl": "straatnaam",
+    "label": "同组拼词",
+    "why": "straatnaam = straat（街）+ naam（名字）",
+    "meaning": "街名",
+    "added": true
    }
   ]
  },
@@ -621,6 +628,34 @@
     "label": "反义/对比",
     "why": "gaan 是离开/去那边，komen 是朝说话人/这里来；方向相反，应该成对记。",
     "meaning": "去"
+   },
+   {
+    "nl": "inkomen",
+    "label": "同组拼词",
+    "why": "inkomen = in（进）+ komen（来）= 进来的钱 = 收入",
+    "meaning": "收入",
+    "added": true
+   },
+   {
+    "nl": "aankomen",
+    "label": "同组拼词",
+    "why": "aankomen = aan + komen（来）= 到达",
+    "meaning": "到达",
+    "added": true
+   },
+   {
+    "nl": "langskomen",
+    "label": "同组拼词",
+    "why": "langskomen = langs（顺路）+ komen（来）= 过来一趟",
+    "meaning": "过来",
+    "added": true
+   },
+   {
+    "nl": "terugkomen",
+    "label": "同组拼词",
+    "why": "terugkomen = terug（回）+ komen（来）= 回来",
+    "meaning": "回来",
+    "added": true
    }
   ]
  },
@@ -2167,6 +2202,13 @@
     "label": "系列关系",
     "why": "land 和 België 都是国家/来源地词；填表或说“我来自……”时会在同一组选项里遇到。",
     "meaning": "比利时"
+   },
+   {
+    "nl": "buitenland",
+    "label": "同组拼词",
+    "why": "buitenland = buiten（外面）+ land（国家）= 国外",
+    "meaning": "国外",
+    "added": true
    }
   ]
  },
@@ -2352,6 +2394,20 @@
     "label": "系列关系",
     "why": "spreken 和 zeggen 都是语言动作：听、说、读、写、理解，按技能组一起认。",
     "meaning": "说"
+   },
+   {
+    "nl": "afspreken",
+    "label": "同组拼词",
+    "why": "afspreken = af + spreken（说），说定了 = 约定",
+    "meaning": "约定",
+    "added": true
+   },
+   {
+    "nl": "bespreken",
+    "label": "同词族",
+    "why": "bespreken = be- + spreken（说）= 讨论",
+    "meaning": "讨论",
+    "added": true
    }
   ]
  },
@@ -3364,6 +3420,41 @@
     "label": "同词族",
     "why": "tien 的数字词族线索：tien 是十几数的核心；elf/twaalf 是特殊形，dertien 开始更像“数字 + tien”。",
     "meaning": "十三"
+   },
+   {
+    "nl": "zestien",
+    "label": "同组拼词",
+    "why": "zestien = zes（六）+ tien（十）",
+    "meaning": "十六",
+    "added": true
+   },
+   {
+    "nl": "achttien",
+    "label": "同组拼词",
+    "why": "13–19 都是“几 + tien”：achttien = acht（八）+ tien（十）",
+    "meaning": "十八",
+    "added": true
+   },
+   {
+    "nl": "veertien",
+    "label": "同组拼词",
+    "why": "veertien = veer（= vier 四）+ tien（十）",
+    "meaning": "十四",
+    "added": true
+   },
+   {
+    "nl": "vijftien",
+    "label": "同组拼词",
+    "why": "vijftien = vijf（五）+ tien（十）",
+    "meaning": "十五",
+    "added": true
+   },
+   {
+    "nl": "negentien",
+    "label": "同组拼词",
+    "why": "negentien = negen（九）+ tien（十）",
+    "meaning": "十九",
+    "added": true
    }
   ]
  },
@@ -3906,6 +3997,20 @@
     "label": "词里小块",
     "why": "twintig 是整十数；-tig 负责“几十”这层结构，遇到变形再特别记。",
     "meaning": "整十后缀：几十"
+   },
+   {
+    "nl": "eenentwintig",
+    "label": "同组拼词",
+    "why": "eenentwintig = een（一）+ en（和）+ twintig（二十）= 二十一，个位在前",
+    "meaning": "二十一",
+    "added": true
+   },
+   {
+    "nl": "tweeëntwintig",
+    "label": "同组拼词",
+    "why": "tweeëntwintig = twee（二）+ en（和）+ twintig（二十）= 二十二",
+    "meaning": "二十二",
+    "added": true
    }
   ]
  },
@@ -4000,6 +4105,41 @@
     "label": "反义/对比",
     "why": "dat 和 dit 是明确的反义/对比关系，适合成对记。",
     "meaning": "这个"
+   },
+   {
+    "nl": "omdat",
+    "label": "同组拼词",
+    "why": "omdat = om + dat = 因为（后面接从句）",
+    "meaning": "因为",
+    "added": true
+   },
+   {
+    "nl": "nadat",
+    "label": "同组拼词",
+    "why": "nadat = na（之后）+ dat = 在……之后",
+    "meaning": "在……之后",
+    "added": true
+   },
+   {
+    "nl": "zodat",
+    "label": "同组拼词",
+    "why": "zodat = zo（这样）+ dat = 以便",
+    "meaning": "以便",
+    "added": true
+   },
+   {
+    "nl": "doordat",
+    "label": "同组拼词",
+    "why": "doordat = door（通过）+ dat，引出原因 = 由于",
+    "meaning": "由于",
+    "added": true
+   },
+   {
+    "nl": "voordat",
+    "label": "同组拼词",
+    "why": "voordat = voor（之前）+ dat = 在……之前",
+    "meaning": "在……之前",
+    "added": true
    }
   ]
  },
@@ -4638,6 +4778,13 @@
     "label": "同词族",
     "why": "kaart 是卡/票这条线；kaartje 是小票/票，dagkaart、ov-chipkaart、instapkaart、prijskaartje、kaartautomaat 都从 kaart 扩出去。",
     "meaning": "公共交通卡"
+   },
+   {
+    "nl": "zorgkaart",
+    "label": "同组拼词",
+    "why": "zorgkaart = zorg（医疗）+ kaart（卡）",
+    "meaning": "医疗卡",
+    "added": true
    }
   ]
  },
@@ -4699,6 +4846,13 @@
     "label": "系列关系",
     "why": "geld 和 prijs 都在超市收银/付款这条线上：价签、优惠、总计、小票、钱包和买卖双方。",
     "meaning": "价格"
+   },
+   {
+    "nl": "vakantiegeld",
+    "label": "同组拼词",
+    "why": "vakantiegeld = vakantie（假期）+ geld（钱）",
+    "meaning": "假期津贴",
+    "added": true
    }
   ]
  },
@@ -4773,6 +4927,13 @@
     "label": "反义/对比",
     "why": "vraag 是问题，antwoord 是答案；课堂、表格、邮件里都是一组来回。",
     "meaning": "回答"
+   },
+   {
+    "nl": "detailvraag",
+    "label": "同组拼词",
+    "why": "detailvraag = detail（细节）+ vraag（题）",
+    "meaning": "细节题",
+    "added": true
    }
   ]
  },
@@ -4835,6 +4996,13 @@
     "label": "系列关系",
     "why": "probleem 和 vergeten 都在实际问题处理里：哪里不对、是否合适、怎么修正或继续。",
     "meaning": "忘记"
+   },
+   {
+    "nl": "betalingsprobleem",
+    "label": "同组拼词",
+    "why": "betalingsprobleem = betaling（付款）+ s + probleem（问题）",
+    "meaning": "付款问题",
+    "added": true
    }
   ]
  },
@@ -5206,6 +5374,20 @@
     "label": "系列关系",
     "why": "zeggen 和 schrijven 都是语言动作：听、说、读、写、理解，按技能组一起认。",
     "meaning": "写"
+   },
+   {
+    "nl": "afzeggen",
+    "label": "同组拼词",
+    "why": "afzeggen = af + zeggen（说）= 说不来了 = 取消",
+    "meaning": "取消",
+    "added": true
+   },
+   {
+    "nl": "opzeggen",
+    "label": "同组拼词",
+    "why": "opzeggen = op + zeggen（说）= 终止合同",
+    "meaning": "终止/取消",
+    "added": true
    }
   ]
  },
@@ -5420,6 +5602,13 @@
     "label": "易混词",
     "why": "区别：kijken 是主动看，zien 是看见/看到结果。",
     "meaning": "看见"
+   },
+   {
+    "nl": "nakijken",
+    "label": "同组拼词",
+    "why": "nakijken = na（之后）+ kijken（看）= 回头再看一遍 = 检查",
+    "meaning": "检查",
+    "added": true
    }
   ]
  },
@@ -6368,6 +6557,13 @@
     "label": "系列关系",
     "why": "kind 和 zoon 都是亲属/家庭词，放在一张家庭关系图里更好记。",
     "meaning": "儿子"
+   },
+   {
+    "nl": "kleinkind",
+    "label": "同组拼词",
+    "why": "kleinkind = klein（小）+ kind（孩子）= 孙辈",
+    "meaning": "孙辈",
+    "added": true
    }
   ]
  },
@@ -6769,6 +6965,20 @@
     "label": "系列关系",
     "why": "schrijven 和 zeggen 都是语言动作：听、说、读、写、理解，按技能组一起认。",
     "meaning": "说"
+   },
+   {
+    "nl": "inschrijven",
+    "label": "同组拼词",
+    "why": "inschrijven = in（进）+ schrijven（写）= 把名字写进去 = 登记",
+    "meaning": "登记",
+    "added": true
+   },
+   {
+    "nl": "uitschrijven",
+    "label": "同组拼词",
+    "why": "uitschrijven = uit（出）+ schrijven（写）= 把名字划出去 = 注销登记",
+    "meaning": "注销登记",
+    "added": true
    }
   ]
  },
@@ -7222,6 +7432,27 @@
     "label": "同词族",
     "why": "samen 是一起；samenvatten 是把内容合在一起总结，samenwerken 是一起工作，samenleving 是共同生活的社会。",
     "meaning": "总结"
+   },
+   {
+    "nl": "samenleving",
+    "label": "同组拼词",
+    "why": "samenleving = samen（一起）+ leving（生活）= 社会",
+    "meaning": "社会",
+    "added": true
+   },
+   {
+    "nl": "samenwerken",
+    "label": "同组拼词",
+    "why": "samenwerken = samen（一起）+ werken（工作）= 合作",
+    "meaning": "合作",
+    "added": true
+   },
+   {
+    "nl": "samenvatting",
+    "label": "同组拼词",
+    "why": "samenvatting = samen（一起）+ vatting（抓住），把内容抓到一起 = 摘要",
+    "meaning": "摘要",
+    "added": true
    }
   ]
  },
@@ -7295,6 +7526,13 @@
     "label": "同词族",
     "why": "samen 是一起，wonen 是居住，samenwonen 是一起住；alleen 是一个人/单独，和 samen 对着记。",
     "meaning": "同住"
+   },
+   {
+    "nl": "alleenstaand",
+    "label": "同组拼词",
+    "why": "alleenstaand = alleen（独自）+ staand（站着的），一个人过 = 单身",
+    "meaning": "单身的",
+    "added": true
    }
   ]
  },
@@ -7581,6 +7819,20 @@
     "label": "易混词",
     "why": "maken 更像“制作/安排”，doen 更像“做一件事”。",
     "meaning": "做"
+   },
+   {
+    "nl": "klaarmaken",
+    "label": "同组拼词",
+    "why": "klaarmaken = klaar（准备好）+ maken（做）",
+    "meaning": "准备",
+    "added": true
+   },
+   {
+    "nl": "schoonmaken",
+    "label": "同组拼词",
+    "why": "schoonmaken = schoon（干净）+ maken（做）= 打扫",
+    "meaning": "打扫",
+    "added": true
    }
   ]
  },
@@ -7671,6 +7923,13 @@
     "label": "反义/对比",
     "why": "klein 和 groot 是明确的反义/对比关系，适合成对记。",
     "meaning": "大的"
+   },
+   {
+    "nl": "kleinkind",
+    "label": "同组拼词",
+    "why": "kleinkind = klein（小）+ kind（孩子）= 孙辈",
+    "meaning": "孙辈",
+    "added": true
    }
   ]
  },
@@ -7823,6 +8082,13 @@
     "label": "反义/对比",
     "why": "oud 和 nieuw 是明确的反义/对比关系，适合成对记。",
     "meaning": "新的"
+   },
+   {
+    "nl": "ouders",
+    "label": "同词族",
+    "why": "ouder = 更老的人，ouders = 父母",
+    "meaning": "父母",
+    "added": true
    }
   ]
  },
@@ -8011,7 +8277,15 @@
    "nl": "Ik ben klaar.",
    "zh": "我准备好了/我完成了。"
   },
-  "bubbles": []
+  "bubbles": [
+   {
+    "nl": "klaarmaken",
+    "label": "同组拼词",
+    "why": "klaarmaken = klaar（准备好）+ maken（做）= 准备好",
+    "meaning": "准备",
+    "added": true
+   }
+  ]
  },
  {
   "id": "word-juist",
@@ -8127,6 +8401,13 @@
     "label": "系列关系",
     "why": "fout 和 vergeten 都在实际问题处理里：哪里不对、是否合适、怎么修正或继续。",
     "meaning": "忘记"
+   },
+   {
+    "nl": "taalfout",
+    "label": "同组拼词",
+    "why": "taalfout = taal（语言）+ fout（错误）",
+    "meaning": "语言错误",
+    "added": true
    }
   ]
  },
@@ -8244,6 +8525,20 @@
     "label": "同词族",
     "why": "wacht/wachten 是等；gewacht 是等过，wachtwoord/wachtruimte/wachtrij 都从 wacht 这块扩展。",
     "meaning": "队列"
+   },
+   {
+    "nl": "wachttijd",
+    "label": "同组拼词",
+    "why": "wachttijd = wacht（等）+ tijd（时间）",
+    "meaning": "等待时间",
+    "added": true
+   },
+   {
+    "nl": "wachtkamer",
+    "label": "同组拼词",
+    "why": "wachtkamer = wacht（等）+ kamer（房间）= 候诊室",
+    "meaning": "候诊室",
+    "added": true
    }
   ],
   "exactFormOnly": true
@@ -8306,6 +8601,13 @@
     "label": "同义词",
     "why": "线上词典把 persoon 和 mens 放在近义/同义范围里；先按“意思接近，但语气和场景不同”来对照记。",
     "meaning": "人"
+   },
+   {
+    "nl": "contactpersoon",
+    "label": "同组拼词",
+    "why": "contactpersoon = contact（联系）+ persoon（人）= 联系人",
+    "meaning": "联系人",
+    "added": true
    }
   ]
  },
@@ -8690,6 +8992,13 @@
     "label": "同词族",
     "why": "naamkaartje 和 achternaam 都带着 naam（名字）这块意思，像一组亲戚词。",
     "meaning": "姓"
+   },
+   {
+    "nl": "kaartje",
+    "label": "词里小块",
+    "why": "naamkaartje = naam（名字）+ kaartje（小卡片）= 名牌",
+    "meaning": "票",
+    "added": true
    }
   ]
  },
@@ -8869,6 +9178,13 @@
     "label": "词族联想",
     "why": "app 是名词，apps 才是复数；appen 是“发消息”。",
     "meaning": "发 app 消息"
+   },
+   {
+    "nl": "DigiD-app",
+    "label": "同组拼词",
+    "why": "DigiD-app = DigiD + app（应用），登录政府网站用的那个 app",
+    "meaning": "DigiD 应用",
+    "added": true
    }
   ]
  },
@@ -9919,6 +10235,20 @@
     "label": "反义/对比",
     "why": "geven 是给出去，krijgen 是收到/得到；同一件东西的方向相反。",
     "meaning": "得到"
+   },
+   {
+    "nl": "doorgeven",
+    "label": "同组拼词",
+    "why": "doorgeven = door（传过去）+ geven（给）= 转告",
+    "meaning": "转告",
+    "added": true
+   },
+   {
+    "nl": "overgeven",
+    "label": "同组拼词",
+    "why": "overgeven = over + geven（给），但意思是“呕吐”，别按字面猜",
+    "meaning": "呕吐",
+    "added": true
    }
   ]
  },
@@ -10021,6 +10351,27 @@
     "label": "同义词",
     "why": "线上词典把 zetten 和 leggen 放在近义/同义范围里；先按“意思接近，但语气和场景不同”来对照记。",
     "meaning": "放平"
+   },
+   {
+    "nl": "aanzetten",
+    "label": "同组拼词",
+    "why": "aanzetten = aan（开着）+ zetten（放）= 打开设备",
+    "meaning": "打开设备",
+    "added": true
+   },
+   {
+    "nl": "uitzetten",
+    "label": "同组拼词",
+    "why": "uitzetten = uit（关着）+ zetten（放）= 关掉设备",
+    "meaning": "关闭设备",
+    "added": true
+   },
+   {
+    "nl": "verzetten",
+    "label": "同词族",
+    "why": "verzetten = ver-（挪）+ zetten（放）= 改期",
+    "meaning": "改期",
+    "added": true
    }
   ]
  },
@@ -10143,7 +10494,15 @@
    "nl": "Sta hier.",
    "zh": "站在这里。"
   },
-  "bubbles": []
+  "bubbles": [
+   {
+    "nl": "opstaan",
+    "label": "同组拼词",
+    "why": "opstaan = op（向上）+ staan（站）= 起床",
+    "meaning": "起床",
+    "added": true
+   }
+  ]
  },
  {
   "id": "public-a0-a0-survival-tiny-extra-9-veel",
