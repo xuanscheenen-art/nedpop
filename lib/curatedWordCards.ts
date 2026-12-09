@@ -1,5 +1,6 @@
 import a0Cards from "@/data/curated/A0.json";
 import a1Cards from "@/data/curated/A1.json";
+import a2Cards from "@/data/curated/A2.json";
 import type { WordItem } from "@/types/vocabulary";
 import type { WordAssociation } from "@/lib/wordAssociations";
 import type { MemoryRelationType } from "@/lib/relationEngine";
@@ -22,7 +23,7 @@ export type CuratedWordCard = {
 };
 
 const cards = new Map<string, CuratedWordCard>();
-for (const card of [...a0Cards, ...a1Cards] as CuratedWordCard[]) cards.set(card.id, card);
+for (const card of [...a0Cards, ...a1Cards, ...a2Cards] as CuratedWordCard[]) cards.set(card.id, card);
 
 export function curatedWordCardFor(wordId: string | undefined) {
   return wordId ? cards.get(wordId) : undefined;
