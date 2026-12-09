@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useState } from "react";
 import type { MouseEvent } from "react";
 import { BookOpenText, CheckCircle2, Clock3, ExternalLink, FileText, Headphones, Mic, ShieldCheck, Volume2 } from "lucide-react";
@@ -187,6 +188,20 @@ export default function ExamPracticePage() {
                       <p className="mt-2 text-sm font-bold leading-7 text-ocean">{section.examFact[language]}</p>
                     </div>
                   </div>
+
+                  {section.id === "knm" ? (
+                    <Link
+                      href="/knm"
+                      className="mt-5 flex flex-col gap-2 rounded-2xl bg-ink p-4 text-white transition hover:bg-ocean sm:flex-row sm:items-center sm:justify-between"
+                    >
+                      <span className="text-sm font-black leading-6">
+                        {language === "zh"
+                          ? "做样卷前先过一遍：NedPop KNM 速记手册（8 大主题 + 易混淆 + 练习题）"
+                          : "Review first: NedPop KNM cheat sheet (8 themes, look-alikes, practice)"}
+                      </span>
+                      <span className="text-sm font-black text-orange-200">{language === "zh" ? "打开 →" : "Open →"}</span>
+                    </Link>
+                  ) : null}
 
                   <div className="mt-5 flex items-center justify-between gap-3">
                     <p className="text-sm font-black tracking-[0.16em] text-pop">
