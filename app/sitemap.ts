@@ -68,5 +68,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.7,
     },
+    {
+      url: `${baseUrl}/knm`,
+      lastModified: new Date("2026-12-09T00:00:00.000Z"),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
   ];
 }
