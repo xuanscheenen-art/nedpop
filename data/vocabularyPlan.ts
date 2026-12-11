@@ -1,6 +1,7 @@
 import { smartWords } from "@/data/smartWords";
 import { dutchSyllabus } from "@/data/dutchSyllabus";
 import { publicVocabularyAdditions } from "@/data/publicVocabularyAdditions";
+import { a2ExampleSeeds } from "@/data/a2ExampleSeeds";
 import { generateExamplesForWord, type GeneratedExample } from "@/lib/exampleSentenceGenerator";
 import { inferWordType, infinitiveForWord } from "@/lib/exampleTemplates";
 import { meaningForUsableSentence, primaryUsableSentenceFor, usableSentenceLinesFor } from "@/lib/vocabularySentences";
@@ -3416,4 +3417,10 @@ export const wordDayPacks: WordDayPack[] = [
   ...makeDayPacks("B1", b1StageItems),
 ];
 
-export const wordItems: WordItem[] = [...a0Items, ...a1Items, ...a2StageItems, ...b1StageItems];
+const withA2ExampleSeed = (item: WordItem): WordItem => {
+  const seed = a2ExampleSeeds[item.id];
+  if (!seed || item.exampleSentence.dutch.trim()) return item;
+  return { ...item, exampleSentence: { dutch: seed.dutch, meaning: lt(seed.zh, seed.en) } };
+};
+
+export const wordItems: WordItem[] = [...a0Items, ...a1Items, ...a2StageItems, ...b1StageItems].map(withA2ExampleSeed);
