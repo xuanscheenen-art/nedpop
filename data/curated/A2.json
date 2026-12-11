@@ -968,8 +968,8 @@
   "bubbles": [
    {
     "nl": "afmelden",
-    "label": "同词族",
-    "why": "melden 是报告/通知；melding 是通知，aanmelden/afmelden 是登记进出，foutmelding/ziekmelding 是具体通知。",
+    "label": "反义/对比",
+    "why": "aanmelden 报名/登记 ↔ afmelden 取消报名/请假：aan 换成 af，意思就反过来。",
     "meaning": "取消登记"
    },
    {
@@ -1048,8 +1048,8 @@
   "bubbles": [
    {
     "nl": "aanmelden",
-    "label": "同词族",
-    "why": "melden 是报告/通知；melding 是通知，aanmelden/afmelden 是登记进出，foutmelding/ziekmelding 是具体通知。",
+    "label": "反义/对比",
+    "why": "aanmelden 报名/登记 ↔ afmelden 取消报名/请假：aan 换成 af，意思就反过来。",
     "meaning": "报名/登记"
    },
    {
@@ -7465,8 +7465,8 @@
   "bubbles": [
    {
     "nl": "ongeschikt",
-    "label": "同词族",
-    "why": "geschikt 是合适，ongeschikt 是不合适；schikt 在 afspraak/tijd 场景里是“合不合适”。",
+    "label": "反义/对比",
+    "why": "geschikt 合适 ↔ ongeschikt 不合适：on- 把意思反过来：Deze baan is (on)geschikt voor mij.",
     "meaning": "不合适的"
    },
    {
@@ -7507,8 +7507,8 @@
   "bubbles": [
    {
     "nl": "geschikt",
-    "label": "词里小块",
-    "why": "ongeschikt 和 geschikt 都在性格、习惯、能力或态度这条线上。",
+    "label": "反义/对比",
+    "why": "geschikt 合适 ↔ ongeschikt 不合适：on- 把意思反过来：Deze baan is (on)geschikt voor mij.",
     "meaning": "合适的"
    },
    {
@@ -10598,7 +10598,7 @@
    {
     "nl": "loon",
     "label": "同义词",
-    "why": "线上词典把 salaris 和 loon 放在近义/同义范围里；先按“意思接近，但语气和场景不同”来对照记。",
+    "why": "都是“工资”：salaris 多指办公室工作的月薪，loon 多按小时或周算；合同和工资单上两个都会见到。",
     "meaning": "薪资"
    }
   ]
@@ -11121,8 +11121,8 @@
    },
    {
     "nl": "aanmaning",
-    "label": "同义词",
-    "why": "线上词典把 herinnering 和 aanmaning 放在近义/同义范围里；先按“意思接近，但语气和场景不同”来对照记。",
+    "label": "近义",
+    "why": "都是催你付钱的信：herinnering 是第一次温和提醒，aanmaning 更严厉，再不付就要加收费用。",
     "meaning": "催款信"
    },
    {
@@ -14286,7 +14286,7 @@
    {
     "nl": "onduidelijk",
     "label": "反义/对比",
-    "why": "duidelijk 和 onduidelijk 是明确的反义/对比关系，适合成对记。",
+    "why": "duidelijk 清楚 ↔ onduidelijk 不清楚：on- 把意思反过来：Dat is mij (on)duidelijk.",
     "meaning": "不清楚"
    },
    {
@@ -21448,7 +21448,7 @@
    {
     "nl": "salaris",
     "label": "同义词",
-    "why": "线上词典把 loon 和 salaris 放在近义/同义范围里；先按“意思接近，但语气和场景不同”来对照记。",
+    "why": "都是“工资”：salaris 多指办公室工作的月薪，loon 多按小时或周算；合同和工资单上两个都会见到。",
     "meaning": "薪水"
    },
    {
@@ -24262,7 +24262,7 @@
    {
     "nl": "waarborgsom",
     "label": "同义词",
-    "why": "线上词典把 borg 和 waarborgsom 放在近义/同义范围里；先按“意思接近，但语气和场景不同”来对照记。",
+    "why": "都是“押金”：租房广告常写 borg，合同里常写 waarborgsom，意思一样。",
     "meaning": "押金"
    },
    {
@@ -25263,8 +25263,8 @@
   "bubbles": [
    {
     "nl": "aanwezig",
-    "label": "同词族",
-    "why": "aanwezig/afwezig 是在场/缺席；-heid 把状态变成名词 aanwezigheid/afwezigheid。",
+    "label": "反义/对比",
+    "why": "aanwezig 在场 ↔ afwezig 缺席：aan 换成 af，意思就反过来；加 -heid 变名词 aanwezigheid ↔ afwezigheid。",
     "meaning": "在场的"
    },
    {
@@ -25325,8 +25325,8 @@
   "bubbles": [
    {
     "nl": "afwezig",
-    "label": "同词族",
-    "why": "aanwezig/afwezig 是在场/缺席；-heid 把状态变成名词 aanwezigheid/afwezigheid。",
+    "label": "反义/对比",
+    "why": "aanwezig 在场 ↔ afwezig 缺席：aan 换成 af，意思就反过来；加 -heid 变名词 aanwezigheid ↔ afwezigheid。",
     "meaning": "缺席的"
    },
    {
@@ -29053,8 +29053,8 @@
   "bubbles": [
    {
     "nl": "duidelijk",
-    "label": "词里小块",
-    "why": "onduidelijk 里能看见 duidelijk（清楚的） 这一小块。先抓住这块，再记整个词。",
+    "label": "反义/对比",
+    "why": "duidelijk 清楚 ↔ onduidelijk 不清楚：on- 把意思反过来：Dat is mij (on)duidelijk.",
     "meaning": "清楚的"
    },
    {
@@ -29880,8 +29880,8 @@
   "bubbles": [
    {
     "nl": "annuleren",
-    "label": "同义词",
-    "why": "线上词典把 annulering 和 annuleren 放在近义/同义范围里；先按“意思接近，但语气和场景不同”来对照记。",
+    "label": "同词族",
+    "why": "annuleren 是动词“取消”，加 -ing 变名词：Ik wil annuleren. → De annulering is gelukt.",
     "meaning": "取消"
    },
    {
@@ -30646,8 +30646,8 @@
    },
    {
     "nl": "aanwezigheid",
-    "label": "同词族",
-    "why": "aanwezig/afwezig 是在场/缺席；-heid 把状态变成名词 aanwezigheid/afwezigheid。",
+    "label": "反义/对比",
+    "why": "aanwezig 在场 ↔ afwezig 缺席：aan 换成 af，意思就反过来；加 -heid 变名词 aanwezigheid ↔ afwezigheid。",
     "meaning": "出勤"
    },
    {
@@ -32840,7 +32840,7 @@
    {
     "nl": "arbeidscontract",
     "label": "同义词",
-    "why": "线上词典把 arbeidsovereenkomst 和 arbeidscontract 放在近义/同义范围里；先按“意思接近，但语气和场景不同”来对照记。",
+    "why": "完全同义，都是“劳动合同”：arbeidsovereenkomst 是法律文件里的正式说法，日常多说 arbeidscontract。",
     "meaning": "劳动合同"
    },
    {
