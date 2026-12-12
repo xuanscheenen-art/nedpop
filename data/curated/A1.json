@@ -21730,13 +21730,13 @@
    {
     "nl": "leraar",
     "label": "同义词",
-    "why": "线上词典把 docent 和 leraar 放在近义/同义范围里；先按“意思接近，但语气和场景不同”来对照记。",
+    "why": "都是“老师”：leraar 多用在中小学，docent 多用在大学、语言班和职业学校。",
     "meaning": "老师"
    },
    {
     "nl": "meester",
-    "label": "同义词",
-    "why": "线上词典把 docent 和 meester 放在近义/同义范围里；先按“意思接近，但语气和场景不同”来对照记。",
+    "label": "近义",
+    "why": "meester 是小学生对男老师的叫法（女老师叫 juf）；成人课堂里的老师叫 docent。",
     "meaning": "男老师"
    },
    {
@@ -24511,8 +24511,8 @@
   "bubbles": [
    {
     "nl": "hoofd",
-    "label": "同义词",
-    "why": "线上词典把 kop 和 hoofd 放在近义/同义范围里；先按“意思接近，但语气和场景不同”来对照记。",
+    "label": "近义",
+    "why": "kop 口语里也指“脑袋”，比 hoofd 随便；报纸上的 kop 是“标题”，就是文章的“头”。",
     "meaning": "头"
    },
    {
@@ -34239,7 +34239,7 @@
    },
    {
     "nl": "aanmelden",
-    "label": "反向",
+    "label": "反义/对比",
     "why": "aanmelden 登录/注册 ↔ uitloggen 退出",
     "meaning": "登记/报名"
    },
