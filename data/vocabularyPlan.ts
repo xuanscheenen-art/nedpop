@@ -2,6 +2,7 @@ import { smartWords } from "@/data/smartWords";
 import { dutchSyllabus } from "@/data/dutchSyllabus";
 import { publicVocabularyAdditions } from "@/data/publicVocabularyAdditions";
 import { a2ExampleSeeds } from "@/data/a2ExampleSeeds";
+import { b1ExampleSeeds } from "@/data/b1ExampleSeeds";
 import { generateExamplesForWord, type GeneratedExample } from "@/lib/exampleSentenceGenerator";
 import { inferWordType, infinitiveForWord } from "@/lib/exampleTemplates";
 import { meaningForUsableSentence, primaryUsableSentenceFor, usableSentenceLinesFor } from "@/lib/vocabularySentences";
@@ -3418,7 +3419,7 @@ export const wordDayPacks: WordDayPack[] = [
 ];
 
 const withA2ExampleSeed = (item: WordItem): WordItem => {
-  const seed = a2ExampleSeeds[item.id];
+  const seed = a2ExampleSeeds[item.id] ?? b1ExampleSeeds[item.id];
   if (!seed || item.exampleSentence.dutch.trim()) return item;
   return { ...item, exampleSentence: { dutch: seed.dutch, meaning: lt(seed.zh, seed.en) } };
 };
